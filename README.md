@@ -10,9 +10,10 @@ This is the official website for TraderBenny — a professional trading educatio
 
 - Pure HTML, CSS, and vanilla JavaScript
 - No build process required
-- All images embedded as base64 (single-file deployment)
+- Single-file site: all pages, styles, scripts and illustrations live in `index.html` (the only separate asset is `og-image.png`, the link-preview image)
 - Mobile-responsive design
-- SEO optimized with Open Graph, Twitter Cards, and Schema.org structured data
+- SEO: canonical URL `https://traderbenny.com/`, Open Graph and Twitter Cards with a preview image, Schema.org structured data, sitemap and robots.txt
+- Each page has its own address (see Page links), its own title, and works with the browser's Back/Forward buttons; Google Analytics counts each page view
 
 ## Deployment
 
@@ -36,30 +37,41 @@ This site is deployed via **GitHub Pages**.
 ## File Structure
 
 ```
-traderbenny-site/
+TraderBenny/
 ├── index.html          # Main site (all pages, all assets)
-├── README.md           # This file
+├── 404.html            # Not-found page
+├── og-image.png        # Preview image for shared links (1200 × 630)
 ├── robots.txt          # Search engine instructions
 ├── sitemap.xml         # Sitemap for SEO
-├── .gitignore          # Git ignore rules
-└── CNAME               # (Add this for custom domain)
+├── CNAME               # Custom domain: traderbenny.com
+├── DEPLOYMENT.md       # Deployment guide
+└── README.md           # This file
 ```
 
 ## Pages
 
-- **Home** — Headline, links to the three topics and a wide market chart
+- **Home** — Headline, links to the three topics, a wide market chart, and the Trading mentorship section (Prague, in person) with a Prague illustration
 - **Market Structure** — Swings (what counts as a swing, impulse & pullback), trend (HH/HL, LH/LL, strong vs. weak trends, pullback depth, the last higher low), breakouts & trend changes (breaks that hold or fail, retests, closes vs. wicks), ranges (edges & middle, leaving a range, narrowing ranges), timeframes, structure in practice, common mistakes and a glossary, with examples
 - **Volume Profile & AMT** — Auction Market Theory (balance/imbalance, initiative/responsive, other timeframe, acceptance/rejection, excess & failed auctions), Market Profile (TPO, initial balance, value area calculation, single prints, poor highs/lows, profile shapes), Volume Profile (POC, VAH/VAL, HVN, LVN), day to day (value migration, the open, re-entry into value, naked POCs, composite & developing profiles, a pre-session map), common mistakes and a glossary, with examples
 - **Order Flow** — How price moves (order book, tape, liquidity), reading the footprint (delta, diagonal & stacked imbalances, candle POC, unfinished auctions), absorption, exhaustion & trapped traders, cumulative delta, order flow in context, common mistakes and a glossary, with a worked example for almost every item
 - **My Story** — Benny's personal trading journey
 - **Mentorship** — In-person mentorship program with contact form
 
+## Page links
+
+Every page can be linked to directly:
+
+- Home: https://traderbenny.com/
+- Market Structure: https://traderbenny.com/#market-structure
+- Volume Profile & AMT: https://traderbenny.com/#volume-profile-amt
+- Order Flow: https://traderbenny.com/#order-flow
+- My Story: https://traderbenny.com/#my-story
+- Mentorship: https://traderbenny.com/#mentorship
+- Mentorship application form: https://traderbenny.com/#apply
+
 ## Notes
 
-- The contact form on the Mentorship page is currently UI-only. To make it functional, connect it to a service like:
-  - [Formspree](https://formspree.io/)
-  - [EmailJS](https://www.emailjs.com/)
-  - [Netlify Forms](https://www.netlify.com/products/forms/) (if deploying on Netlify)
+- The application form on the Mentorship page sends submissions through [Formspree](https://formspree.io/). It is the only contact channel on the site.
 
 ## License
 

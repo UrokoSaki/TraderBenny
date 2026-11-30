@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.traderbenny.com/sitemap.xml
+Sitemap: https://traderbenny.com/sitemap.xml
