@@ -10,7 +10,8 @@ This is the official website for TraderBenny — a professional trading educatio
 
 - Pure HTML, CSS, and vanilla JavaScript
 - No build process required
-- Single-file site: all pages, styles, scripts and illustrations live in `index.html` (the only separate asset is `og-image.png`, the link-preview image)
+- Single-file site: all pages, styles, scripts and illustrations live in `index.html`; the only separate assets are the self-hosted fonts in `fonts/` and `og-image.png`, the link-preview image
+- Privacy: fonts are self-hosted (no requests to Google Fonts), and Google Analytics loads only after a visitor accepts the cookie banner; the Privacy Policy page and the "Cookie settings" link are in every footer
 - Mobile-responsive design
 - SEO: canonical URL `https://traderbenny.com/`, Open Graph and Twitter Cards with a preview image, Schema.org structured data, sitemap and robots.txt
 - Each page has its own address (see Page links), its own title, and works with the browser's Back/Forward buttons; Google Analytics counts each page view
@@ -41,6 +42,7 @@ TraderBenny/
 ├── index.html          # Main site (all pages, all assets)
 ├── 404.html            # Not-found page
 ├── og-image.png        # Preview image for shared links (1200 × 630)
+├── fonts/              # Inter, Space Grotesk, Space Mono (WOFF2, SIL Open Font License)
 ├── robots.txt          # Search engine instructions
 ├── sitemap.xml         # Sitemap for SEO
 ├── CNAME               # Custom domain: traderbenny.com
@@ -56,6 +58,7 @@ TraderBenny/
 - **Order Flow** — How price moves (order book, tape, liquidity), reading the footprint (delta, diagonal & stacked imbalances, candle POC, unfinished auctions), absorption, exhaustion & trapped traders, cumulative delta, order flow in context, common mistakes and a glossary, with a worked example for almost every item
 - **My Story** — Benny's personal trading journey
 - **Mentorship** — In-person mentorship program with contact form
+- **Privacy Policy** — What the site collects, why, who processes it, and visitors' rights (linked from every footer)
 
 ## Page links
 
@@ -68,6 +71,7 @@ Every page can be linked to directly:
 - My Story: https://traderbenny.com/#my-story
 - Mentorship: https://traderbenny.com/#mentorship
 - Mentorship application form: https://traderbenny.com/#apply
+- Privacy Policy: https://traderbenny.com/#privacy
 
 ## Notes
 

@@ -39,9 +39,21 @@
 
 <!-- ── Performance ── -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+  /* Fonts are served from this site (no requests to Google Fonts) */
+  @font-face { font-family: 'Inter'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(fonts/inter-latin-wght-normal.woff2) format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Inter'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(fonts/inter-latin-ext-wght-normal.woff2) format('woff2-variations'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Inter'; font-style: italic; font-display: swap; font-weight: 100 900; src: url(fonts/inter-latin-wght-italic.woff2) format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Inter'; font-style: italic; font-display: swap; font-weight: 100 900; src: url(fonts/inter-latin-ext-wght-italic.woff2) format('woff2-variations'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Space Grotesk'; font-style: normal; font-display: swap; font-weight: 300 700; src: url(fonts/space-grotesk-latin-wght-normal.woff2) format('woff2-variations'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Space Grotesk'; font-style: normal; font-display: swap; font-weight: 300 700; src: url(fonts/space-grotesk-latin-ext-wght-normal.woff2) format('woff2-variations'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Space Mono'; font-style: normal; font-display: swap; font-weight: 400; src: url(fonts/space-mono-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Space Mono'; font-style: normal; font-display: swap; font-weight: 700; src: url(fonts/space-mono-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Space Mono'; font-style: normal; font-display: swap; font-weight: 400; src: url(fonts/space-mono-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Space Mono'; font-style: normal; font-display: swap; font-weight: 700; src: url(fonts/space-mono-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+</style>
 
 <!-- ── Structured Data (Google) ── -->
 <script type="application/ld+json">
@@ -605,15 +617,56 @@
     .page-cta .btn-ghost { margin-left: auto !important; }
     .page-cta .cta-row .btn { margin: 0 !important; }
   }
+
+  /* ══ PRIVACY: legal page, consent banner, footer links ══ */
+  .legal { max-width: 760px; padding: 56px 6vw 88px; }
+  .legal h2 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; margin: 44px 0 12px; }
+  .legal h2:first-child { margin-top: 0; }
+  .legal p { font-size: 0.98rem; line-height: 1.8; color: var(--softer); }
+  .legal p + p { margin-top: 12px; }
+  .legal a, .legal .linklike { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+  .legal code { font-family: var(--mono); font-size: 0.86em; color: var(--text); }
+  .content-hero .legal-date { margin-top: 10px; font-size: 0.86rem; color: var(--muted); }
+  .linklike { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+  .footer-legal { margin-left: 18px; white-space: nowrap; }
+  .footer-legal a, .footer-legal .linklike { color: var(--muted); text-decoration: none; }
+  .footer-legal a + .linklike { margin-left: 14px; }
+  .footer-legal a:hover, .footer-legal .linklike:hover { color: var(--blue); }
+  .consent { position: fixed; left: 24px; bottom: 24px; z-index: 300; max-width: 430px; padding: 18px 20px;
+             background: var(--surface); border: 1px solid var(--border-strong); border-radius: 12px; box-shadow: 0 16px 40px rgba(0,0,0,0.45); }
+  .consent[hidden] { display: none; }
+  .consent p { font-size: 0.88rem; line-height: 1.6; color: var(--softer); }
+  .consent a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+  .consent-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; }
+  .consent-actions .btn { margin: 0 !important; padding: 10px 20px; }
+  @media (max-width: 860px) {
+    .legal { padding: 40px 5vw 64px; }
+    .footer-legal { display: block; margin: 6px 0 0; }
+  }
+  @media (max-width: 560px) {
+    .consent { left: 12px; right: 12px; bottom: 12px; max-width: none; }
+    .consent-actions .btn { flex: 1; }
+  }
+  @media print { .consent { display: none !important; } }
 </style>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DTKHLQEE5T"></script>
+<!-- Google Analytics (GA4): loaded only after the visitor accepts analytics cookies -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-DTKHLQEE5T');
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+  function tbLoadAnalytics() {
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (window.__tbGa) return;
+    window.__tbGa = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DTKHLQEE5T';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-DTKHLQEE5T');
+  }
+  try { if (localStorage.getItem('tb-consent') === 'granted') tbLoadAnalytics(); } catch (e) {}
 </script>
 
 </head>
@@ -917,7 +970,7 @@
 
   <footer class="site-footer">
     <div class="footer-bottom">
-      <p>© 2026 TraderBenny</p>
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
       <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
     </div>
   </footer>
@@ -2378,7 +2431,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 TraderBenny</p>
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
       <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
     </div>
   </footer>
@@ -3876,7 +3929,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 TraderBenny</p>
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
       <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
     </div>
   </footer>
@@ -5374,7 +5427,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 TraderBenny</p>
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
       <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
     </div>
   </footer>
@@ -5696,7 +5749,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 TraderBenny</p>
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
       <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
     </div>
   </footer>
@@ -5778,12 +5831,76 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 TraderBenny</p>
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
+      <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
+    </div>
+  </footer>
+</div>
+<!-- ════ PRIVACY ════ -->
+<div id="page-privacy" class="page">
+  <div class="content-hero">
+    <h1>Privacy Policy</h1>
+    <p>What this site collects, why, who handles it, and your rights.</p>
+    <p class="legal-date">Last updated: 30 November 2026</p>
+  </div>
+
+  <div class="legal">
+    <h2>Who is responsible</h2>
+    <p>TraderBenny is run by Benny in Prague, Czech Republic, who is responsible for the personal data collected on this site. To ask anything about your data, send a message through the application form on the <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a> page.</p>
+
+    <h2>The application form</h2>
+    <p>When you apply for the mentorship, the form sends your name, email address, trading experience and message to Formspree, Inc., which delivers them to me by email and stores them on servers in the United States (Amazon Web Services). Formspree relies on the European Commission’s Standard Contractual Clauses for transfers outside the EU.</p>
+    <p>I use these details only to reply to your application and talk with you about the mentorship. The legal basis is the steps you ask for before entering into an agreement (Article 6(1)(b) GDPR). I keep applications for up to 12 months after our last contact, unless you join the mentorship.</p>
+
+    <h2>Analytics cookies</h2>
+    <p>Only if you accept analytics cookies, the site loads Google Analytics 4 (Google Ireland Limited) to count visits and see which pages are read. It sets two cookies, <code>_ga</code> and <code>_ga_DTKHLQEE5T</code>, which last up to two years.</p>
+    <p>Google Analytics records the pages you view, your approximate location (city or country), your device and browser type, and the site you came from. It does not store your IP address. Data may be processed by Google LLC in the United States, which is certified under the EU–U.S. Data Privacy Framework. The legal basis is your consent (Article 6(1)(a) GDPR).</p>
+    <p>If you decline, Google Analytics is not loaded at all. Your choice is saved in your browser’s local storage so the banner doesn’t come back, and it isn’t sent anywhere. You can change it at any time: <button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button>.</p>
+
+    <h2>Hosting and fonts</h2>
+    <p>The site is hosted on GitHub Pages (GitHub, Inc., United States). Like any web server, it receives your IP address when you visit, and GitHub may keep it in its security logs. The legal basis is a legitimate interest in running a secure website (Article 6(1)(f) GDPR).</p>
+    <p>Fonts are served from this site, not from a font service, so loading a page doesn’t send your data to anyone else.</p>
+
+    <h2>Sharing</h2>
+    <p>I don’t sell your data or use it for advertising. It is shared only with the services named above, which process it for this site.</p>
+
+    <h2>Your rights</h2>
+    <p>You can ask for a copy of your data, ask me to correct or delete it, object to or restrict how it is used, and ask for it in a portable format. Where you gave consent, you can withdraw it at any time.</p>
+    <p>If you think your data is handled unlawfully, you can complain to the Czech Office for Personal Data Protection (Úřad pro ochranu osobních údajů), Pplk. Sochora 27, 170 00 Praha 7, <a href="https://uoou.gov.cz/" rel="noopener" target="_blank">uoou.gov.cz</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date at the top changes with it.</p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+        <p>Trading education and in-person mentorship in Prague.</p>
+      </div>
+      <div class="footer-nav" role="navigation" aria-label="Footer">
+        <a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a>
+        <a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
+        <a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a>
+        <a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a>
+        <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="#privacy" onclick="showPage('privacy'); return false;">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
       <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
     </div>
   </footer>
 </div>
 </main>
+
+<div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
+  <p>This site uses Google Analytics cookies to see which pages are useful. They are only set if you accept. <a href="#privacy" onclick="showPage('privacy'); return false;">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn-ghost" onclick="tbConsent('denied')">Decline</button>
+    <button type="button" class="btn btn-ghost" onclick="tbConsent('granted')">Accept</button>
+  </div>
+</div>
 
 <script>
   function toggleMenu() {
@@ -5880,14 +5997,15 @@
     });
   }
 
-  const PAGE_ROUTES = { home: '', structure: 'market-structure', profile: 'volume-profile-amt', orderflow: 'order-flow', mystory: 'my-story', mentorship: 'mentorship' };
+  const PAGE_ROUTES = { home: '', structure: 'market-structure', profile: 'volume-profile-amt', orderflow: 'order-flow', mystory: 'my-story', mentorship: 'mentorship', privacy: 'privacy' };
   const PAGE_TITLES = {
     home: 'TraderBenny — Trading Education & Mentorship in Prague',
     structure: 'Market Structure — TraderBenny',
     profile: 'Volume Profile & AMT — TraderBenny',
     orderflow: 'Order Flow — TraderBenny',
     mystory: 'My Story — TraderBenny',
-    mentorship: 'Trading Mentorship in Prague — TraderBenny'
+    mentorship: 'Trading Mentorship in Prague — TraderBenny',
+    privacy: 'Privacy Policy — TraderBenny'
   };
   function goApply() {
     showPage('mentorship');
@@ -5939,6 +6057,28 @@
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.addEventListener('popstate', () => routeFromAddress(false));
   routeFromAddress(true);
+
+  function tbConsent(choice) {
+    try { localStorage.setItem('tb-consent', choice); } catch (e) {}
+    document.getElementById('consent').hidden = true;
+    if (choice === 'granted') { tbLoadAnalytics(); return; }
+    gtag('consent', 'update', { analytics_storage: 'denied' });
+    const domain = location.hostname.replace(/^www\./, '');
+    ['_ga', '_ga_DTKHLQEE5T'].forEach(n => {
+      document.cookie = n + '=; Max-Age=0; path=/';
+      document.cookie = n + '=; Max-Age=0; path=/; domain=.' + domain;
+    });
+  }
+  function tbShowConsent() {
+    const c = document.getElementById('consent');
+    c.hidden = false;
+    c.querySelector('button').focus();
+  }
+  (function () {
+    let v = null;
+    try { v = localStorage.getItem('tb-consent'); } catch (e) {}
+    if (!v) document.getElementById('consent').hidden = false;
+  })();
 </script>
 </body>
 </html>
