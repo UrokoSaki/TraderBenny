@@ -180,7 +180,7 @@
   .tag-blue   { color: var(--blue); }
   .tag-purple { color: var(--purple); }
   .tag-red    { color: var(--red); }
-  .content-hero h2 {
+  .content-hero h1, .content-hero h2 {
     font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 700;
     letter-spacing: -0.022em; line-height: 1.1; margin-bottom: 18px;
   }
@@ -217,7 +217,7 @@
     font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.16em;
     text-transform: uppercase; display: block; margin-bottom: 10px;
   }
-  .section-head h3 { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.015em; }
+  .section-head h2, .section-head h3 { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.015em; }
 
   .content-body {
     padding: 70px 6vw;
@@ -227,23 +227,23 @@
   .content-body.single { grid-template-columns: 1fr; max-width: 740px; }
   .concept-item { margin-bottom: 40px; }
   .concept-item:last-child { margin-bottom: 0; }
-  .concept-item h4 {
+  .concept-item h3, .concept-item h4 {
     font-size: 0.95rem; font-weight: 700; margin-bottom: 10px;
     display: flex; align-items: center; gap: 10px;
   }
-  .concept-item h4::before {
+  .concept-item h3::before, .concept-item h4::before {
     content: ''; display: block; width: 16px; height: 2px; flex-shrink: 0;
   }
-  .h4-blue h4::before, .h4-blue::before   { background: var(--blue); }
-  .h4-purple h4::before, .h4-purple::before { background: var(--purple); }
-  .h4-red h4::before, .h4-red::before     { background: var(--red); }
+  .h4-blue h3::before, .h4-blue h4::before, .h4-blue::before   { background: var(--blue); }
+  .h4-purple h3::before, .h4-purple h4::before, .h4-purple::before { background: var(--purple); }
+  .h4-red h3::before, .h4-red h4::before, .h4-red::before     { background: var(--red); }
   .concept-item p { font-size: 0.93rem; color: var(--softer); line-height: 1.8; }
 
   /* ── CTA STRIP ── */
   .page-cta {
     padding: 70px 6vw; text-align: center; background: var(--surface);
   }
-  .page-cta h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 10px; letter-spacing: -0.01em; }
+  .page-cta h2, .page-cta h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 10px; letter-spacing: -0.01em; }
   .page-cta p { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
   .btn {
     display: inline-block; padding: 12px 26px; border-radius: 4px;
@@ -370,7 +370,7 @@
 
     /* Typography scale down */
     h1 { font-size: clamp(1.9rem, 8vw, 2.8rem) !important; }
-    h2 { font-size: clamp(1.6rem, 6vw, 2.2rem) !important; }
+    .content-hero h2 { font-size: clamp(1.6rem, 6vw, 2.2rem) !important; }
   }
 
   @media (max-width: 480px) {
@@ -452,7 +452,7 @@
   .home-hero p { color: var(--muted); }
   
   .content-hero { background: var(--bg); }
-  .content-hero h2 { letter-spacing: -0.03em; }
+  .content-hero h1, .content-hero h2 { letter-spacing: -0.03em; }
   .diagram-block svg { background: var(--bg); border-color: var(--border); box-shadow: none; border-radius: 10px; }
   .story-step::after { border-color: #424955; }
   .footer-bottom .footer-disc { color: #9AA1AB; }
@@ -596,6 +596,15 @@
   }
 
   #apply { scroll-margin-top: 60px; }
+
+  /* ══ ACCESSIBILITY & PHONE FIXES ══ */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  main:focus { outline: none; }
+  @media (max-width: 860px) {
+    .content-hero h1 { font-size: clamp(1.6rem, 6vw, 2.2rem) !important; }
+    .page-cta .btn-ghost { margin-left: auto !important; }
+    .page-cta .cta-row .btn { margin: 0 !important; }
+  }
 </style>
 
 <!-- Google tag (gtag.js) -->
@@ -609,7 +618,7 @@
 
 </head>
 <body>
-<a href="#page-home" class="skip-link">Skip to content</a>
+<a href="#main" class="skip-link" onclick="var m = document.getElementById('main'); m.setAttribute('tabindex', '-1'); m.focus(); return false;">Skip to content</a>
 
 <!-- NAV -->
 <nav role="navigation" aria-label="Main navigation">
@@ -622,7 +631,7 @@
     <li><a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a></li>
     <li><a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a></li>
   </ul>
-  <button class="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
+  <button class="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMenu()">
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -638,6 +647,7 @@
 </div>
 
 <!-- ══════════════════════════════════ HOME ══════════════════════════════════ -->
+<main id="main">
 <div id="page-home" class="page active">
 
   <div class="home-hero hero-horizon">
@@ -917,7 +927,7 @@
 <div id="page-structure" class="page">
 
   <div class="content-hero">
-    <h2>Market Structure</h2>
+    <h1>Market Structure</h1>
     <p>Market Structure is the direction of the market, read from price itself — the swings it makes, the trend those swings build, and the points where that trend breaks or stalls into a range.</p>
     <p class="personal">If the structure isn't clear, I'm not trading. Simple as that. — Benny</p>
   </div>
@@ -1139,11 +1149,11 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-blue">Swings</span>
-      <h3>Everything starts with the swings.</h3>
+      <h2>Everything starts with the swings.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Swing Highs &amp; Lows</h4>
+        <h3>Swing Highs &amp; Lows</h3>
         <p>Everything in structure starts with the swings. A swing high is a peak with lower highs on both sides of it; a swing low is the opposite. They mark the points where one side ran out of steam and the other took over. I only mark the swings that matter on my timeframe — if I'm marking every wiggle, I'm reading noise, not structure.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="Swing highs and swing lows marked on a candle chart" xmlns="http://www.w3.org/2000/svg">
@@ -1216,7 +1226,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>What Counts as a Swing</h4>
+        <h3>What Counts as a Swing</h3>
         <p>A simple, objective rule helps: a swing high is a candle whose high is above the highs of the few candles on each side of it, and a swing low is the opposite. Many traders use two or three candles on each side. Bigger numbers mark only the major swings; smaller numbers mark more of them. Pick one and use it the same way every time, so you're not redrawing the structure to fit what you want to see.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="The same move marked twice: every small turn, and only the swings that matter" xmlns="http://www.w3.org/2000/svg">
@@ -1259,7 +1269,7 @@
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Impulse &amp; Pullback</h4>
+        <h3>Impulse &amp; Pullback</h3>
         <p>Trends move in two kinds of legs. Impulses go with the trend: strong, fast, with big candles. Pullbacks go against it: slower and smaller, often with overlapping candles. In a healthy trend, each impulse is clearly bigger than the pullback that follows. When pullbacks start to look as strong as the impulses, the trend is losing its grip.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="Impulses with the trend are longer and faster than the pullbacks against it" xmlns="http://www.w3.org/2000/svg">
@@ -1332,11 +1342,11 @@
   <div class="content-body anchor" id="ms-trend">
     <div class="section-head">
       <span class="tag-blue">Trend</span>
-      <h3>Higher highs, higher lows.</h3>
+      <h2>Higher highs, higher lows.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Trend: HH/HL &amp; LH/LL</h4>
+        <h3>Trend: HH/HL &amp; LH/LL</h3>
         <p>An uptrend is a sequence of higher highs and higher lows — buyers keep pushing to new highs and defending higher levels on every pullback. A downtrend is the mirror image: lower highs and lower lows. As long as that sequence holds, the trend is intact, and that's the direction I want to be trading.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="An uptrend: higher highs and higher lows, labelled" xmlns="http://www.w3.org/2000/svg">
@@ -1409,7 +1419,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Strong vs. Weak Trends</h4>
+        <h3>Strong vs. Weak Trends</h3>
         <p>Not all trends are equal. A strong trend makes big impulses and shallow pullbacks, and each new high clears the last one easily. A weakening trend still makes higher highs, but by smaller margins, with deeper and longer pullbacks in between. The sequence is intact, but the push behind it is fading: a time to be more careful, not more aggressive.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="A strong trend with long impulses and shallow pullbacks, against a weakening trend" xmlns="http://www.w3.org/2000/svg">
@@ -1440,7 +1450,7 @@
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Pullback Depth</h4>
+        <h3>Pullback Depth</h3>
         <p>How much of the impulse a pullback gives back says a lot about the trend. A shallow pullback, a third or less, shows buyers who don't want to wait. Around half is normal. A pullback that gives back most of the impulse shows the trend is struggling, and one that gives back all of it puts the last higher low, and the trend, at risk.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="A pullback measured against the impulse before it: here it gives back half" xmlns="http://www.w3.org/2000/svg">
@@ -1499,7 +1509,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>The Last Higher Low</h4>
+        <h3>The Last Higher Low</h3>
         <p>In an uptrend, the most important level on the chart is the last higher low: the price where buyers last stepped in strongly enough to start a new push. As long as price stays above it, the trend is intact. If it breaks, the sequence of higher lows is over and the trend is in question. In a downtrend, the last lower high does the same job.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="The last higher low as the line that keeps an uptrend intact" xmlns="http://www.w3.org/2000/svg">
@@ -1571,11 +1581,11 @@
   <div class="content-body anchor" id="ms-breaks">
     <div class="section-head">
       <span class="tag-blue">Breaks</span>
-      <h3>When the sequence changes.</h3>
+      <h2>When the sequence changes.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Breakouts &amp; Trend Changes</h4>
+        <h3>Breakouts &amp; Trend Changes</h3>
         <p>When price breaks the last swing high in an uptrend — or the last swing low in a downtrend — the trend is confirmed and continuing. The first warning of a trend change is the opposite: price breaking the last swing point against the trend, like a downtrend finally taking out its last lower high. I use that first break to stop adding to a position, and a new higher low and higher high to flip my bias entirely.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 224" role="img" aria-label="A downtrend breaks its last lower high, then makes a higher low and a higher high" xmlns="http://www.w3.org/2000/svg">
@@ -1665,7 +1675,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>A Break That Holds vs. One That Fails</h4>
+        <h3>A Break That Holds vs. One That Fails</h3>
         <p>Breaking a swing point is only the first step; what matters is what price does next. A break that holds closes beyond the level and keeps going. A break that fails pokes through, can't stay there and closes back inside, and the traders who bought the break are left on the wrong side. Failed breaks often lead to a fast move the other way.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 206" role="img" aria-label="A breakout that holds against a breakout that fails" xmlns="http://www.w3.org/2000/svg">
@@ -1738,7 +1748,7 @@
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Retests</h4>
+        <h3>Retests</h3>
         <p>After a clean break, price often comes back to the level it broke. In a healthy break, the old high now acts as support: buyers defend it and the move continues. If price falls back through it instead, the break has failed.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="After breaking a high, price comes back to it and the old high holds as support" xmlns="http://www.w3.org/2000/svg">
@@ -1801,7 +1811,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Closes vs. Wicks</h4>
+        <h3>Closes vs. Wicks</h3>
         <p>Decide what counts as a break before it happens. A wick through a level shows that price tried and was pushed back; a candle that closes beyond it shows the market accepted that price, at least for that candle. Many traders only count closes on their own timeframe, which filters out most of the probes.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 196" role="img" aria-label="A wick through a level compared with a candle that closes beyond it" xmlns="http://www.w3.org/2000/svg">
@@ -1834,11 +1844,11 @@
   <div class="content-body anchor" id="ms-range">
     <div class="section-head">
       <span class="tag-blue">Range</span>
-      <h3>When there's no trend.</h3>
+      <h2>When there's no trend.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Trend vs. Range</h4>
+        <h3>Trend vs. Range</h3>
         <p>Not every chart has a trend. When price stops making new highs and new lows and starts rotating between the same levels, structure is telling me the market is ranging — in auction terms, it's in balance. That changes how I trade it completely — and it's where Auction Market Theory and Volume Profile come in.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="An uptrend that turns into a range between a high and a low that keep holding" xmlns="http://www.w3.org/2000/svg">
@@ -1927,7 +1937,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Edges &amp; the Middle</h4>
+        <h3>Edges &amp; the Middle</h3>
         <p>A range has two edges and a middle. Reactions happen at the edges, where one side has stepped in before. The middle is where trading is choppiest, with no advantage for either side. Most range trading comes down to waiting for the edges and staying out of the middle.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="A range with its two edges and the choppy middle between them" xmlns="http://www.w3.org/2000/svg">
@@ -2008,7 +2018,7 @@
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Leaving a Range</h4>
+        <h3>Leaving a Range</h3>
         <p>A range ends with a break that holds: price closes outside it, stays there, and the old edge turns into support or resistance. A break that comes straight back inside is a failed break, and it often runs to the other side of the range: the same failed auction described on the Volume Profile &amp; AMT page.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="Price leaves a range: it closes above the range high, holds there and keeps going" xmlns="http://www.w3.org/2000/svg">
@@ -2074,7 +2084,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Ranges That Narrow</h4>
+        <h3>Ranges That Narrow</h3>
         <p>Sometimes the highs inside a range keep getting lower while the lows keep getting higher. Both sides are giving ground and the range is squeezing. When price finally leaves a squeeze like that, the move is often fast, so the direction of the break matters more than usual.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="A range that narrows: lower highs and higher lows, then a fast break" xmlns="http://www.w3.org/2000/svg">
@@ -2153,11 +2163,11 @@
   <div class="content-body anchor" id="ms-tf">
     <div class="section-head">
       <span class="tag-blue">Timeframes</span>
-      <h3>Structure inside structure.</h3>
+      <h2>Structure inside structure.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Higher Timeframe First</h4>
+        <h3>Higher Timeframe First</h3>
         <p>The same market can be in an uptrend and a downtrend at once, depending on the timeframe. A downtrend on the 15-minute chart may be nothing more than a pullback inside an uptrend on the daily. Start with the higher timeframe to know which way the bigger auction is going, then use the lower one to time the trade.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="A pullback on the daily chart is a downtrend on the 15-minute chart" xmlns="http://www.w3.org/2000/svg">
@@ -2225,7 +2235,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Choosing Your Timeframes</h4>
+        <h3>Choosing Your Timeframes</h3>
         <p>Three timeframes, each with one job, is a common way to work: the highest for direction, the middle one for the setup, the lowest for the entry. Keep the steps between them wide enough that each one shows something new, but not so wide that they stop relating to each other.</p>
         <figure class="ex">
           <table><thead><tr><th>Style</th><th>Direction</th><th>Setup</th><th>Entry</th></tr></thead><tbody><tr><td>Intraday</td><td>Daily</td><td>1 hour</td><td>5 minutes</td></tr><tr><td>Swing</td><td>Weekly</td><td>Daily</td><td>4 hours</td></tr></tbody></table>
@@ -2235,7 +2245,7 @@
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>When Timeframes Disagree</h4>
+        <h3>When Timeframes Disagree</h3>
         <p>When the higher timeframe trends up and the lower one trends down, the lower one is usually just pulling back. The question is whether that pullback stays above the higher timeframe's last higher low. If it does, the bigger trend is intact; if it doesn't, the higher timeframe is changing too.</p>
         <p class="ex-note"><b>For example:</b> the daily is in an uptrend and the 15-minute chart is making lower highs and lower lows. Until the daily's last higher low breaks, that's a pullback, not a new downtrend. Many traders wait for the 15-minute chart to make a higher low again before buying.</p>
       </div>
@@ -2245,11 +2255,11 @@
   <div class="content-body anchor" id="ms-practice">
     <div class="section-head">
       <span class="tag-blue">Putting it together</span>
-      <h3>Reading structure on a chart.</h3>
+      <h2>Reading structure on a chart.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>A Structure Routine</h4>
+        <h3>A Structure Routine</h3>
         <p>Read the structure the same way every time, before the session starts:</p>
         <ol>
           <li>Is the higher timeframe trending or ranging?</li>
@@ -2263,7 +2273,7 @@
         </figure>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Structure, Value &amp; Order Flow</h4>
+        <h3>Structure, Value &amp; Order Flow</h3>
         <p>Structure is the first layer, not the only one. It tells you which way the market is going. The profile tells you where the important prices are along the way, and order flow tells you whether someone is acting at those prices right now. Each answers a different question, and the best trades are where all three agree.</p>
         <figure class="ex">
           <table><thead><tr><th>Layer</th><th>The question it answers</th></tr></thead><tbody><tr><td>Market Structure</td><td>Which way is the market going?</td></tr><tr><td>Volume Profile &amp; AMT</td><td>Where are the important prices?</td></tr><tr><td>Order Flow</td><td>Is someone acting at those prices right now?</td></tr></tbody></table>
@@ -2273,7 +2283,7 @@
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Where the Idea Is Wrong</h4>
+        <h3>Where the Idea Is Wrong</h3>
         <p>Every structure trade comes with a level that proves it wrong. For a long in an uptrend, that's usually the last higher low: if price breaks it, the trend you were trading isn't there anymore. Knowing that level before you enter tells you where your risk is, and keeps you from holding on to an idea the chart has already rejected.</p>
         <p class="ex-note"><b>For example:</b> a long at 103.80 in an uptrend whose last higher low is 102.90. If 102.90 breaks, the reason for the trade is gone, whatever happens next.</p>
       </div>
@@ -2283,33 +2293,33 @@
   <div class="content-body anchor" id="ms-mistakes">
     <div class="section-head">
       <span class="tag-blue">Common mistakes</span>
-      <h3>What trips people up.</h3>
+      <h2>What trips people up.</h2>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Marking Every Wiggle</h4>
+        <h3>Marking Every Wiggle</h3>
         <p>If everything is a swing, nothing is. Too many marks hide the structure instead of showing it. Use one rule for what counts as a swing, and stick to the timeframe you trade.</p>
         <p class="ex-note"><b>For example:</b> a three-candle dip inside a strong 1-hour uptrend isn't a lower low on the 1-hour chart. It's noise until it breaks a swing that matters.</p>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Calling the Turn Too Early</h4>
+        <h3>Calling the Turn Too Early</h3>
         <p>One break against the trend is a warning, not a new trend. A new uptrend needs a higher low and a higher high after the break, and a new downtrend the opposite, before it's confirmed.</p>
         <p class="ex-note"><b>For example:</b> a downtrend breaks its last lower high, then drops straight to a new low the next day. Anyone who called a new uptrend on the first break was early.</p>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Ignoring the Higher Timeframe</h4>
+        <h3>Ignoring the Higher Timeframe</h3>
         <p>A clean setup on a small timeframe can point straight against the bigger trend. If you don't know what the higher timeframe is doing, you don't know what you're trading against.</p>
         <p class="ex-note"><b>For example:</b> selling a lower high on the 5-minute chart while the daily is pushing to new highs means fighting the bigger auction for a small move.</p>
       </div>
     </div>
     <div>
       <div class="concept-item h4-blue">
-        <h4>Trading the Middle of a Range</h4>
+        <h3>Trading the Middle of a Range</h3>
         <p>The middle of a range has no edge: it's too far from either side for a clear reaction. Most bad range trades start there.</p>
         <p class="ex-note"><b>For example:</b> buying in the middle of a range because it's going up often means buying just under the sellers waiting at the range high.</p>
       </div>
       <div class="concept-item h4-blue">
-        <h4>Treating a Wick as a Break</h4>
+        <h3>Treating a Wick as a Break</h3>
         <p>A wick through a level is a test, not a break. Deciding in advance that only closes count saves a lot of trades that were never real breaks.</p>
         <p class="ex-note"><b>For example:</b> a long wick above the range high that closes back inside is a failed break, not a breakout.</p>
       </div>
@@ -2319,7 +2329,7 @@
   <div class="content-body anchor" id="ms-glossary">
     <div class="section-head">
       <span class="tag-blue">Glossary</span>
-      <h3>Structure terms.</h3>
+      <h2>Structure terms.</h2>
     </div>
     <dl class="glossary">
       <div><dt>Breakout</dt><dd>Price moving beyond a swing high or low, or beyond the edge of a range.</dd></div>
@@ -2346,10 +2356,10 @@
   </div>
 
   <div class="page-cta">
-    <h3>More topics</h3>
+    <h2>More topics</h2>
     <div class="cta-row">
-      <button class="btn btn-ghost" onclick="showPage('profile')">Volume Profile &amp; AMT</button>
-      <button class="btn btn-ghost" onclick="showPage('orderflow')">Order Flow</button>
+      <button type="button" class="btn btn-ghost" onclick="showPage('profile')">Volume Profile &amp; AMT</button>
+      <button type="button" class="btn btn-ghost" onclick="showPage('orderflow')">Order Flow</button>
     </div>
   </div>
 
@@ -2378,7 +2388,7 @@
 <div id="page-profile" class="page">
 
   <div class="content-hero">
-    <h2>Volume Profile &amp; AMT</h2>
+    <h1>Volume Profile &amp; AMT</h1>
     <p>Auction Market Theory explains how a market works: a two-sided auction that's always either balancing around value or moving to find new value. Market Profile and Volume Profile make that auction visible — where the market spent its time, where it traded the most, and which prices it accepted or rejected.</p>
     <p class="personal">These are the levels I draw every morning before the session. They're often the most important lines on my chart. — Benny</p>
   </div>
@@ -2486,11 +2496,11 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-purple">Auction Market Theory</span>
-      <h3>How the auction works.</h3>
+      <h2>How the auction works.</h2>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Balance &amp; Imbalance</h4>
+        <h3>Balance &amp; Imbalance</h3>
         <p>Markets spend most of their time in balance — rotating inside a range around an accepted value, with buyers and sellers roughly in agreement. Then new information hits, one side takes control, and the market goes into imbalance: a directional move searching for new value. In balance I fade the edges back toward value. In imbalance I go with the move. Confusing the two is one of the most expensive mistakes a trader can make.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 232" role="img" aria-label="A volume profile for each of six days: three overlapping days of balance, then three days of value moving higher" xmlns="http://www.w3.org/2000/svg">
@@ -2584,7 +2594,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Initiative vs. Responsive Activity</h4>
+        <h3>Initiative vs. Responsive Activity</h3>
         <p>Responsive traders buy below value and sell above it — they expect price to come back. Initiative traders buy above value and sell below it — they believe value itself is moving. When responsive activity wins, the market rotates back into the range. When initiative activity shows up and gets accepted, a new trend is starting. Knowing which side is in control tells me whether to fade a move or join it.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="Today opens above yesterday's value: responsive selling brings it back, initiative buying holds above" xmlns="http://www.w3.org/2000/svg">
@@ -2607,14 +2617,14 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>The Other Timeframe Trader</h4>
+        <h3>The Other Timeframe Trader</h3>
         <p>Not all participants are equal. Short-term traders create most of the noise; the Other Timeframe — funds and large players with longer horizons — is what moves value. Their orders are too big to fill at one price, so they leave footprints: initiative activity, one-sided auctions, value migrating session after session. When I see the Other Timeframe in control, I stop fading and start following.</p>
         <p class="ex-note"><b>For example:</b> a session opens and drives higher without ever returning to its opening price, each half-hour making a higher low. Short-term traders don't trade like that; it's a larger player working a big order through the whole day.</p>
       </div>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Acceptance vs. Rejection</h4>
+        <h3>Acceptance vs. Rejection</h3>
         <p>Time is the test. When price moves into a new area and stays there — building time and volume — the market is accepting it, and value is migrating. When price spikes into an area and leaves fast, leaving a tail behind, that's rejection: the auction found the other side and shut the door. A breakout without acceptance is just a probe — I want to see the market build value outside the range before I trust it.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="Acceptance builds time above the value area high; rejection spikes above it and comes straight back" xmlns="http://www.w3.org/2000/svg">
@@ -2636,7 +2646,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Excess, Poor Highs &amp; Failed Auctions</h4>
+        <h3>Excess, Poor Highs &amp; Failed Auctions</h3>
         <p>A finished auction ends with excess — a sharp rejection that leaves a tail, proof that the other side showed up in size. A flat, poor high or low with no excess is an unfinished auction, and the market tends to come back to finish the job. And when price breaks out of balance but can't get accepted outside it, that's a failed auction — often the start of a fast move back through the range to the other side.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 212" role="img" aria-label="A failed auction: a breakout above balance that cannot hold and runs through the range to the other side" xmlns="http://www.w3.org/2000/svg">
@@ -2870,11 +2880,11 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-purple">Market Profile</span>
-      <h3>Time at price.</h3>
+      <h2>Time at price.</h2>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Time at Price (TPO)</h4>
+        <h3>Time at Price (TPO)</h3>
         <p>Market Profile splits the session into 30-minute periods and gives each one a letter. Every price traded during a period gets that period's letter. Stack the letters at each price and the shape of the day appears: where the market spent its time, and where it barely stopped.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 182" role="img" aria-label="Three 30-minute periods, each printed with its letter, merged into a profile" xmlns="http://www.w3.org/2000/svg">
@@ -2913,7 +2923,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Initial Balance</h4>
+        <h3>Initial Balance</h3>
         <p>The Initial Balance is the range of the first hour — the first two periods. It shows how far the early participants were willing to push price. When the market later breaks out of it and holds outside — a range extension — it usually means a bigger, longer-term player has stepped in.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 236" role="img" aria-label="The Initial Balance from periods A and B, and a range extension above it in period E" xmlns="http://www.w3.org/2000/svg">
@@ -2962,7 +2972,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Value Area &amp; POC in Time</h4>
+        <h3>Value Area &amp; POC in Time</h3>
         <p>The same levels as in Volume Profile, measured in time: the POC is the price with the most letters, and the Value Area holds about 70% of them. Where today's value sits compared with yesterday's shows who is in control — higher value favors buyers, lower value favors sellers, overlapping value means balance.</p>
         <figure class="ex">
           <table><thead><tr><th class="num">Price</th><th class="num">TPOs</th><th>Added in step</th></tr></thead><tbody><tr class=""><td class="num">102.00</td><td class="num">2</td><td></td></tr><tr class="va"><td class="num">101.75</td><td class="num">4</td><td>3</td></tr><tr class="va"><td class="num">101.50</td><td class="num">6</td><td>3</td></tr><tr class="va"><td class="num">101.25</td><td class="num">8</td><td>1 · POC</td></tr><tr class="va"><td class="num">101.00</td><td class="num">7</td><td>2</td></tr><tr class="va"><td class="num">100.75</td><td class="num">5</td><td>2</td></tr><tr class=""><td class="num">100.50</td><td class="num">3</td><td></td></tr><tr class=""><td class="num">100.25</td><td class="num">1</td><td></td></tr></tbody></table>
@@ -2972,7 +2982,7 @@
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Single Prints &amp; Tails</h4>
+        <h3>Single Prints &amp; Tails</h3>
         <p>Single prints are prices traded in only one period — the trace of a fast, one-sided move. Inside the profile they mark a thin area the market often comes back to test. At the extremes of the day they form tails: excess, the sign that the other side responded strongly and ended the auction there.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 230" role="img" aria-label="Single prints in the middle of a profile and a tail at its high" xmlns="http://www.w3.org/2000/svg">
@@ -3022,7 +3032,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Poor Highs &amp; Lows</h4>
+        <h3>Poor Highs &amp; Lows</h3>
         <p>A high or low without a tail — flat, with several letters at the same extreme — means the auction there isn't finished. Poor highs and lows tend to be revisited, which makes them useful reference points and targets.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 186" role="img" aria-label="A high that ends in a tail against a poor high where several periods stopped at the same price" xmlns="http://www.w3.org/2000/svg">
@@ -3074,7 +3084,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Profile Shapes</h4>
+        <h3>Profile Shapes</h3>
         <p>The shape of the profile tells the story of the session. A D shape is balance: two-sided trade around a central value. A P shape — thin at the bottom, wide at the top — often comes from short covering. A b shape is the opposite: long liquidation, with value building near the lows.</p>
       </div>
     </div>
@@ -3344,11 +3354,11 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-purple">Volume Profile</span>
-      <h3>Volume at price.</h3>
+      <h2>Volume at price.</h2>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Market Profile vs. Volume Profile</h4>
+        <h3>Market Profile vs. Volume Profile</h3>
         <p>Both map value. Market Profile measures how long the market spent at each price; Volume Profile measures how much actually traded there. Most of the time they agree — and when they don't, the difference is information in itself.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 236" role="img" aria-label="Time and volume at the same prices: mostly in agreement, with two clear differences" xmlns="http://www.w3.org/2000/svg">
@@ -3390,7 +3400,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Point of Control (POC)</h4>
+        <h3>Point of Control (POC)</h3>
         <p>The price level with the highest traded volume in the session. Think of it as the market's fairest price — the level both buyers and sellers agreed on the most. During low-activity periods, price gravitates back to the POC. When price moves away and doesn't return, a new trend is developing.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 204" role="img" aria-label="Price drifts back to the POC in the quiet middle of the session, then leaves it for good" xmlns="http://www.w3.org/2000/svg">
@@ -3407,14 +3417,14 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Value Area — VAH &amp; VAL</h4>
+        <h3>Value Area — VAH &amp; VAL</h3>
         <p>The price range containing 70% of the session's total volume. The Value Area High (VAH) and Low (VAL) are my most important daily levels. A move out of value either gets rejected back in, or — when it holds — signals that a new value area is forming at a different price.</p>
         <p class="ex-note"><b>For example:</b> if a session traded 100,000 contracts, the value area is the range around the POC where about 70,000 of them traded. Its top is the VAH and its bottom the VAL.</p>
       </div>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>High Volume Nodes (HVN)</h4>
+        <h3>High Volume Nodes (HVN)</h3>
         <p>Dense areas of the profile where a large amount of volume was traded. Price moves slowly through HVNs — both sides were comfortable here. I use them as targets when I'm in a trade, because I know price will slow down and consolidate when it reaches them.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 212" role="img" aria-label="Price slows down and rotates once it reaches a high volume node" xmlns="http://www.w3.org/2000/svg">
@@ -3475,7 +3485,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Low Volume Nodes (LVN)</h4>
+        <h3>Low Volume Nodes (LVN)</h3>
         <p>The thin areas of the profile — "air pockets" where price moved through quickly and barely traded. When price enters an LVN it tends to move fast. I use these to set realistic targets and understand how far a move can travel before hitting real resistance.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 212" role="img" aria-label="Price moves fast through a low volume node to the next high volume node" xmlns="http://www.w3.org/2000/svg">
@@ -3540,11 +3550,11 @@
   <div class="content-body anchor" id="pf-daily">
     <div class="section-head">
       <span class="tag-purple">Day to day</span>
-      <h3>From yesterday's value to today's map.</h3>
+      <h2>From yesterday's value to today's map.</h2>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Value Migration</h4>
+        <h3>Value Migration</h3>
         <p>Compare where value is today with where it was yesterday. Value higher than yesterday's, with little overlap, means buyers are in control and the market is accepting higher prices; value lower means sellers are. Value overlapping yesterday's means the two sides still agree on price: balance. Following value over several sessions is the simplest way to see who is winning the auction.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="Today's volume profile against yesterday's: higher, overlapping and lower value" xmlns="http://www.w3.org/2000/svg">
@@ -3639,7 +3649,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>The Open and Yesterday's Value</h4>
+        <h3>The Open and Yesterday's Value</h3>
         <p>Where the session opens against yesterday's value area sets the tone for the day. An open inside value says the market is still comfortable there, and the edges of value tend to hold. An open outside value asks a question: will the market accept these new prices or reject them? The first hour usually answers it.</p>
         <figure class="ex">
           <div class="scroll"><table><thead><tr><th>Where it opens</th><th>What it says</th><th>What to watch</th></tr></thead><tbody><tr><td>Inside yesterday's value</td><td>The market is comfortable at these prices</td><td>Rotation between the VAH and the VAL</td></tr><tr><td>Outside value, and it holds</td><td>New prices are being accepted</td><td>Value building outside, maybe a trend day</td></tr><tr><td>Outside value, then back inside</td><td>The open was rejected</td><td>A move back through value</td></tr></tbody></table></div>
@@ -3647,7 +3657,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Re-entry into Value</h4>
+        <h3>Re-entry into Value</h3>
         <p>When price opens outside yesterday's value, comes back inside and holds there for two 30-minute periods, it often travels all the way through value to the other side. Profile traders call this the 80% rule. Treat it as a tendency, not a law: a reason to look for a trade, not the trade itself.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 222" role="img" aria-label="Price opens below value, gets back inside, holds for two periods and travels to the value area high" xmlns="http://www.w3.org/2000/svg">
@@ -3669,7 +3679,7 @@
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Naked POCs</h4>
+        <h3>Naked POCs</h3>
         <p>A naked, or virgin, POC is a previous session's point of control that price hasn't traded at since. It's a price both sides once agreed on, and markets often come back to it. Many traders keep the last few naked POCs on the chart as targets and reference points, and remove each one once it's been touched.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="A naked POC from day one stays on the chart until price trades back to it on day three" xmlns="http://www.w3.org/2000/svg">
@@ -3703,7 +3713,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Composite &amp; Developing Profiles</h4>
+        <h3>Composite &amp; Developing Profiles</h3>
         <p>A composite profile merges many sessions into one, so the high and low volume areas of the past weeks or months show up as a single map. A developing profile does the opposite: it updates live, so you can watch today's POC and value area form and shift. The composite shows where the important prices are; the developing profile shows where today's value is heading.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 216" role="img" aria-label="A composite profile of many sessions next to a developing value area that moves during the day" xmlns="http://www.w3.org/2000/svg">
@@ -3764,7 +3774,7 @@
         </figure>
       </div>
       <div class="concept-item h4-purple">
-        <h4>A Map Before the Session</h4>
+        <h3>A Map Before the Session</h3>
         <p>Before the open, mark the levels the market is most likely to react to, so you're not drawing lines while price is moving. A simple map looks like this:</p>
         <figure class="ex">
           <table><thead><tr><th>Level</th><th>Why it matters</th></tr></thead><tbody><tr><td>Yesterday's VAH, VAL and POC</td><td>Where the market most recently agreed on value</td></tr><tr><td>Naked POCs</td><td>Prices accepted before and not revisited since</td></tr><tr><td>Composite HVNs and LVNs</td><td>Where price tends to slow down, and where it tends to move fast</td></tr><tr><td>Overnight high and low</td><td>The edges of trade before the session opens</td></tr><tr><td>Initial Balance, once it forms</td><td>How far the first hour was willing to go</td></tr></tbody></table>
@@ -3777,33 +3787,33 @@
   <div class="content-body anchor" id="pf-mistakes">
     <div class="section-head">
       <span class="tag-purple">Common mistakes</span>
-      <h3>What trips people up.</h3>
+      <h2>What trips people up.</h2>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Treating Every Line as Equal</h4>
+        <h3>Treating Every Line as Equal</h3>
         <p>Profiles produce a lot of lines. Yesterday's value area, or a price where several references line up, matters far more than a small node from weeks ago. Rank your levels before the session so you know which ones deserve your attention.</p>
         <p class="ex-note"><b>For example:</b> yesterday's VAL with a naked POC just below it is a far stronger area than a small node from a session three weeks ago.</p>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Trading the Break Before Acceptance</h4>
+        <h3>Trading the Break Before Acceptance</h3>
         <p>A move outside value is only a probe until the market builds time there. Buying the first tick above the VAH means buying before the auction has answered the question.</p>
         <p class="ex-note"><b>For example:</b> price pokes two ticks above the VAH for one minute and drops back in. Anyone who bought that "breakout" is now a trapped buyer inside value.</p>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Fading a Trend Day</h4>
+        <h3>Fading a Trend Day</h3>
         <p>Fading the edges works in balance. On a day when one side is in control from the open, value keeps moving with price, and fades get run over.</p>
         <p class="ex-note"><b>For example:</b> on a day that opens and drives up, every fade at a new high gets run over. Single prints under price and value moving up all day say imbalance, not balance.</p>
       </div>
     </div>
     <div>
       <div class="concept-item h4-purple">
-        <h4>Mixing Session Settings</h4>
+        <h3>Mixing Session Settings</h3>
         <p>Profiles built from the day session and from the full 24-hour session can put the POC and the value area at very different prices. Choose one way to build your levels and stay with it.</p>
         <p class="ex-note"><b>For example:</b> a profile that includes the overnight session can put the POC at a completely different price than the day-session profile. Many profile traders build their main levels from the day session; whichever you choose, keep it.</p>
       </div>
       <div class="concept-item h4-purple">
-        <h4>Ignoring the Bigger Picture</h4>
+        <h3>Ignoring the Bigger Picture</h3>
         <p>A daily level can look strong and still sit in an empty part of the larger auction. Check where today's levels sit on the composite profile before trusting them.</p>
         <p class="ex-note"><b>For example:</b> buying the day's VAL when the composite profile shows a large low volume node just below it means the floor under that trade is thin.</p>
       </div>
@@ -3813,7 +3823,7 @@
   <div class="content-body anchor" id="pf-glossary">
     <div class="section-head">
       <span class="tag-purple">Glossary</span>
-      <h3>Profile and auction terms.</h3>
+      <h2>Profile and auction terms.</h2>
     </div>
     <dl class="glossary">
       <div><dt>Acceptance</dt><dd>Price staying in a new area long enough to build time and volume there.</dd></div>
@@ -3844,10 +3854,10 @@
   </div>
 
   <div class="page-cta">
-    <h3>More topics</h3>
+    <h2>More topics</h2>
     <div class="cta-row">
-      <button class="btn btn-ghost" onclick="showPage('structure')">Market Structure</button>
-      <button class="btn btn-ghost" onclick="showPage('orderflow')">Order Flow</button>
+      <button type="button" class="btn btn-ghost" onclick="showPage('structure')">Market Structure</button>
+      <button type="button" class="btn btn-ghost" onclick="showPage('orderflow')">Order Flow</button>
     </div>
   </div>
 
@@ -3876,7 +3886,7 @@
 <div id="page-orderflow" class="page">
 
   <div class="content-hero">
-    <h2>Order Flow</h2>
+    <h1>Order Flow</h1>
     <p>Order flow is the auction in real time: every trade, who started it, and at what price. A price chart shows where the market went. Order flow shows who pushed it there, how hard they pushed, and whether anyone pushed back.</p>
     <p class="personal">When everything lines up and the order flow confirms it — that's the trade. Not before. — Benny</p>
   </div>
@@ -4076,11 +4086,11 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-red">The basics</span>
-      <h3>How price actually moves.</h3>
+      <h2>How price actually moves.</h2>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Market vs. Limit Orders</h4>
+        <h3>Market vs. Limit Orders</h3>
         <p>A limit order waits in the order book at a price you choose. It provides liquidity and it's passive: it only trades when someone comes to it. A market order trades immediately at the best price available. It takes liquidity and it's aggressive. Every trade is one of each, an aggressive order meeting a passive one, which is why order flow always comes back to one question: who was the aggressor?</p>
         <figure class="ex">
           <svg viewBox="0 0 460 160" role="img" aria-label="A limit buy waits in the book at its price; a market buy fills at once against the best offer" xmlns="http://www.w3.org/2000/svg">
@@ -4115,7 +4125,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Bid, Ask &amp; the Spread</h4>
+        <h3>Bid, Ask &amp; the Spread</h3>
         <p>The bid is the highest price buyers are currently waiting to pay. The ask, or offer, is the lowest price sellers are waiting to accept. The gap between them is the spread. A buyer in a hurry lifts the ask; a seller in a hurry hits the bid. Trades at the ask are counted as buying and trades at the bid as selling, and that split is the raw material of every footprint chart.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="Trades at the ask count as buying, trades at the bid as selling" xmlns="http://www.w3.org/2000/svg">
@@ -4144,13 +4154,13 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>How a Market Order Moves Price</h4>
+        <h3>How a Market Order Moves Price</h3>
         <p>For price to tick up, every contract offered at the best ask has to go: either aggressive buyers take them, or the sellers pull their orders. In the example above, a market buy for 120 contracts fills all 40 at 101.25 and all 55 at 101.50, then 25 of the 30 at 101.75, and the last trade prints two ticks higher. A move needs aggression on one side, and too little resting liquidity on the other side to stop it.</p>
       </div>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>The Order Book (DOM)</h4>
+        <h3>The Order Book (DOM)</h3>
         <p>The DOM, or depth of market, shows the limit orders resting at each price above and below the market. It shows intentions, not commitments: resting orders can be pulled or moved at any moment, and large orders are often split into icebergs that only show part of their size. Use the book as information to confirm, not as a reason to trade on its own.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 196" role="img" aria-label="An iceberg bid: the book shows 20 contracts but 340 trade at that price" xmlns="http://www.w3.org/2000/svg">
@@ -4193,7 +4203,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>The Tape (Time &amp; Sales)</h4>
+        <h3>The Tape (Time &amp; Sales)</h3>
         <p>Time &amp; Sales lists every trade as it happens: the time, the price, the size, and whether it went off at the bid or the ask. Unlike the order book, the tape shows what actually traded; these trades already happened. Watch the speed of the tape and the size of the prints. A sudden burst of large trades at one price is someone with size acting right now.</p>
         <figure class="ex">
           <div class="scroll"><table><thead><tr><th>Time</th><th class="num">Price</th><th class="num">Size</th><th>Side</th></tr></thead><tbody><tr><td class="mono">10:42:18.120</td><td class="num">101.25</td><td class="num">2</td><td class="buy">Ask</td></tr><tr><td class="mono">10:42:18.410</td><td class="num">101.25</td><td class="num">1</td><td class="buy">Ask</td></tr><tr><td class="mono">10:42:19.003</td><td class="num">101.00</td><td class="num">3</td><td class="sell">Bid</td></tr><tr class="hot"><td class="mono">10:42:19.250</td><td class="num">101.25</td><td class="num">85</td><td class="buy">Ask</td></tr><tr class="hot"><td class="mono">10:42:19.251</td><td class="num">101.25</td><td class="num">120</td><td class="buy">Ask</td></tr><tr class="hot"><td class="mono">10:42:19.253</td><td class="num">101.50</td><td class="num">64</td><td class="buy">Ask</td></tr><tr class="hot"><td class="mono">10:42:19.260</td><td class="num">101.50</td><td class="num">90</td><td class="buy">Ask</td></tr><tr><td class="mono">10:42:20.900</td><td class="num">101.50</td><td class="num">2</td><td class="sell">Bid</td></tr></tbody></table></div>
@@ -4201,7 +4211,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Volume vs. Liquidity</h4>
+        <h3>Volume vs. Liquidity</h3>
         <p>Volume is what traded; liquidity is what's waiting to trade. A market can trade heavy volume and barely move when liquidity is deep, or jump several ticks on light volume when the book is thin. It's the same reason price travels quickly through low volume areas on the profile and slows down at high volume areas.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 252" role="img" aria-label="The same kind of order moves price very differently in a deep book and a thin book" xmlns="http://www.w3.org/2000/svg">
@@ -4491,11 +4501,11 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-red">The footprint chart</span>
-      <h3>Inside every candle.</h3>
+      <h2>Inside every candle.</h2>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>What the Footprint Shows</h4>
+        <h3>What the Footprint Shows</h3>
         <p>A footprint chart opens up every candle into its price levels. Each level shows two numbers: on the left, the volume that traded at the bid (aggressive sellers); on the right, the volume that traded at the ask (aggressive buyers). Read across a row to compare sellers and buyers at one price, and down the candle to see where the volume actually happened.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 188" role="img" aria-label="One footprint candle: volume at the bid and at the ask at every price" xmlns="http://www.w3.org/2000/svg">
@@ -4540,7 +4550,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Delta</h4>
+        <h3>Delta</h3>
         <p>Delta is ask volume minus bid volume: aggressive buying minus aggressive selling, for one price or for a whole candle. Positive delta means buyers were the aggressive side; negative delta means sellers were. On its own, delta tells you who pushed. Next to price, it tells you whether the push worked. Heavy negative delta on a candle that still closes up is a warning for sellers: they pressed hard and still lost. I watch delta at my key levels more than anything else.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 176" role="img" aria-label="A candle with delta of minus 454 that still closes higher" xmlns="http://www.w3.org/2000/svg">
@@ -4584,7 +4594,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Diagonal Imbalances</h4>
+        <h3>Diagonal Imbalances</h3>
         <p>Buyers trade at the ask and sellers at the bid, so the fair comparison is diagonal: the ask at one price against the bid one tick below it. When one side is at least three times the other (300% is a common setting), the level is marked as a buy or sell imbalance. It shows where one side wasn't just active, but overwhelming.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 150" role="img" aria-label="Diagonal imbalances: each ask compared with the bid one tick below" xmlns="http://www.w3.org/2000/svg">
@@ -4630,7 +4640,7 @@
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Stacked Imbalances</h4>
+        <h3>Stacked Imbalances</h3>
         <p>Three or more imbalances in a row on the same side are called stacked imbalances. They mark an area where one side was in control across several prices at once: initiative, not noise. When price comes back to that area, the same side often defends it; when price trades straight through it instead, that side has given up. I use them as both precision entry zones and profit targets, depending on the context of the trade.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 196" role="img" aria-label="Three stacked buy imbalances form a zone that buyers defend on the retest" xmlns="http://www.w3.org/2000/svg">
@@ -4683,7 +4693,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>The Candle's POC</h4>
+        <h3>The Candle's POC</h3>
         <p>Every footprint candle has its own point of control, the price where most of its volume traded. It shows where the real business of the candle happened. A long candle with its POC at one end tells you the volume was there and the rest of the candle was a fast, thin move. A heavy cluster at the extreme of a push that price can't extend from often marks where the other side stepped in.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 216" role="img" aria-label="Where the candle point of control sits: at the bottom of a fast move, or at the top of a push that stalls" xmlns="http://www.w3.org/2000/svg">
@@ -4755,7 +4765,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Finished &amp; Unfinished Auctions</h4>
+        <h3>Finished &amp; Unfinished Auctions</h3>
         <p>Look at the very top and bottom of a candle. Normally the high shows a zero on the bid side and the low a zero on the ask side: the auction ran until one side had nobody left to trade with. That's a finished auction. When both numbers are above zero at the high or the low, the auction there is unfinished, and price often comes back to test it, much like a poor high or low on the profile.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 156" role="img" aria-label="A finished auction shows zero at the bid on the high; an unfinished one shows trades on both sides" xmlns="http://www.w3.org/2000/svg">
@@ -4809,11 +4819,11 @@
   <div class="content-body anchor" id="of-patterns">
     <div class="section-head">
       <span class="tag-red">Patterns</span>
-      <h3>Who's winning the fight.</h3>
+      <h2>Who's winning the fight.</h2>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Absorption</h4>
+        <h3>Absorption</h3>
         <p>Absorption is aggression that doesn't move price. Sellers keep hitting the bid at a level, the footprint shows heavy selling and strongly negative delta, and still price won't go lower. Someone with size is sitting there with passive buy orders, taking everything the sellers throw at them. At support or at the edge of value, that's often the first sign a turn is being built, and price lifting away from the level is the confirmation. At a high it works in reverse: buyers keep lifting the offer and price won't go higher.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 236" role="img" aria-label="Absorption at a level: heavy selling into 100.50 while price holds, then a lift-off" xmlns="http://www.w3.org/2000/svg">
@@ -4857,7 +4867,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Exhaustion</h4>
+        <h3>Exhaustion</h3>
         <p>Exhaustion is the opposite of absorption. No large passive order stops the move; the aggressive side simply runs out. At the extreme of the push, volume thins to almost nothing: a few contracts at the high, then nothing more. The move ends not with a fight, but with silence. After a long, fast move, exhaustion is often the first sign the push is done for now.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 196" role="img" aria-label="Exhaustion: buying at the ask fades price by price up to the high" xmlns="http://www.w3.org/2000/svg">
@@ -4904,7 +4914,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Trapped Traders</h4>
+        <h3>Trapped Traders</h3>
         <p>When traders buy aggressively near a high, with big positive delta and buy imbalances at the top, and price then falls back below where they bought, they're trapped. Every tick lower puts them deeper into a loss, and their stop losses are sell orders, so their exits add fuel to the move against them. The same happens in reverse to sellers caught short at a low.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 240" role="img" aria-label="Trapped buyers: heavy buying at the high, then price falls below where they bought" xmlns="http://www.w3.org/2000/svg">
@@ -4946,7 +4956,7 @@
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Effort vs. Result</h4>
+        <h3>Effort vs. Result</h3>
         <p>Most order flow reads come down to one comparison: how much aggression went into a move, and how far price actually went. Big effort with little result means the other side is absorbing it. Little effort with a big result means the path was thin and nobody stood in the way. Keep asking that question and the footprint starts to make sense.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 232" role="img" aria-label="Effort against result: big delta with a small move, and small delta with a big move" xmlns="http://www.w3.org/2000/svg">
@@ -4968,7 +4978,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Initiative vs. Responsive Activity</h4>
+        <h3>Initiative vs. Responsive Activity</h3>
         <p>This comes straight from Auction Market Theory. Responsive activity is the market reacting to price that has moved away from value: buyers stepping in below value, sellers selling above it. Initiative activity pushes price into new territory against value: buying above value, selling below it. Order flow shows you which one you're looking at, and initiative that holds is how the market moves from one balance area to the next.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 214" role="img" aria-label="Responsive buying below value against initiative buying above value" xmlns="http://www.w3.org/2000/svg">
@@ -5126,19 +5136,19 @@
   <div class="content-body">
     <div class="section-head">
       <span class="tag-red">Cumulative delta</span>
-      <h3>The session's running total.</h3>
+      <h2>The session's running total.</h2>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Cumulative Delta (CVD)</h4>
+        <h3>Cumulative Delta (CVD)</h3>
         <p>Cumulative volume delta keeps a running total of every candle's delta, usually reset at the start of each session. A rising line means buyers have been the more aggressive side overall; a falling line means sellers have. It turns hundreds of footprint candles into one line you can read at a glance.</p>
         <figure class="ex">
-          <table><thead><tr><th></th><th class="num">Delta</th><th class="num">Cumulative delta</th></tr></thead><tbody><tr><td>Candle 1</td><td class="num buy">+120</td><td class="num buy">+120</td></tr><tr><td>Candle 2</td><td class="num sell">−40</td><td class="num buy">+80</td></tr><tr><td>Candle 3</td><td class="num buy">+300</td><td class="num buy">+380</td></tr><tr><td>Candle 4</td><td class="num sell">−80</td><td class="num buy">+300</td></tr></tbody></table>
+          <table><thead><tr><th><span class="sr-only">Candle</span></th><th class="num">Delta</th><th class="num">Cumulative delta</th></tr></thead><tbody><tr><td>Candle 1</td><td class="num buy">+120</td><td class="num buy">+120</td></tr><tr><td>Candle 2</td><td class="num sell">−40</td><td class="num buy">+80</td></tr><tr><td>Candle 3</td><td class="num buy">+300</td><td class="num buy">+380</td></tr><tr><td>Candle 4</td><td class="num sell">−80</td><td class="num buy">+300</td></tr></tbody></table>
           <figcaption><b>Example:</b> four candles with deltas of +120, −40, +300 and −80. Cumulative delta adds them up as it goes: +120, +80, +380, +300. Two candles were net selling, but buyers have still been the more aggressive side overall.</figcaption>
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Confirmation</h4>
+        <h3>Confirmation</h3>
         <p>In a healthy move, price and cumulative delta agree: new highs in price come with new highs in delta. That says the move is driven by real aggression, not just by the other side stepping out of the way.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="Confirmation: price and cumulative delta make new highs together" xmlns="http://www.w3.org/2000/svg">
@@ -5162,11 +5172,11 @@
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Divergence</h4>
+        <h3>Divergence</h3>
         <p>The classic warning: price makes a higher high while cumulative delta makes a lower high, as in the chart above. Buyers are still lifting price, but with less aggression each time. It isn't a trade on its own. It's a reason to watch the next level very closely, and to look for absorption or exhaustion there.</p>
       </div>
       <div class="concept-item h4-red">
-        <h4>Absorption in the Line</h4>
+        <h3>Absorption in the Line</h3>
         <p>Sometimes cumulative delta keeps falling while price holds flat or even edges up. Sellers are hitting the bid hard, but price won't give way. That's absorption seen across many candles instead of one. When it happens near the low of a range, it's the sellers who are at risk.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 200" role="img" aria-label="Price holds near the low of a range while cumulative delta keeps falling" xmlns="http://www.w3.org/2000/svg">
@@ -5189,11 +5199,11 @@
   <div class="content-body anchor" id="of-context">
     <div class="section-head">
       <span class="tag-red">Putting it together</span>
-      <h3>Location first, then order flow.</h3>
+      <h2>Location first, then order flow.</h2>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Location First</h4>
+        <h3>Location First</h3>
         <p>Order flow is a trigger, not a map. The same footprint means very different things in the middle of a range and at the edge of value. I read order flow at levels I've already marked from structure and the profile: the value area high and low, the POC, low volume areas, and the swing highs and lows. That keeps me from reacting to every number on the screen.</p>
         <figure class="ex">
           <svg viewBox="0 0 460 220" role="img" aria-label="Order flow is read at marked levels: the value area high, the POC and the value area low" xmlns="http://www.w3.org/2000/svg">
@@ -5244,7 +5254,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Four Questions at a Level</h4>
+        <h3>Four Questions at a Level</h3>
         <p>When price reaches a key level, go through these in order:</p>
         <ol>
           <li>Is aggression coming into the level, or is price just drifting into it?</li>
@@ -5260,7 +5270,7 @@
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Which Markets Have Real Order Flow</h4>
+        <h3>Which Markets Have Real Order Flow</h3>
         <p>Order flow needs real, centralized volume. Futures such as ES, NQ, CL or GC each trade on a single exchange, so every contract and its aggressor are recorded. Spot forex has no central exchange, so a footprint built on it shows one broker's or one feed's slice of the market, not the whole auction. That's why many order flow traders read currency futures instead, like 6E for EUR/USD. Crypto is split across many exchanges, and each one shows only its own part of the flow.</p>
         <figure class="ex">
           <table><thead><tr><th>Market</th><th>What its order flow shows</th></tr></thead><tbody><tr><td>Index, energy and metals futures (ES, NQ, CL, GC)</td><td>Every trade on one exchange, with its aggressor</td></tr><tr><td>Currency futures (6E, 6B, 6J)</td><td>The same, for the futures side of the currency</td></tr><tr><td>Spot forex (EUR/USD and others)</td><td>One broker's or one feed's slice of the market</td></tr><tr><td>Crypto</td><td>One exchange at a time</td></tr></tbody></table>
@@ -5268,7 +5278,7 @@
         </figure>
       </div>
       <div class="concept-item h4-red">
-        <h4>Timeframes &amp; Settings</h4>
+        <h3>Timeframes &amp; Settings</h3>
         <p>There's no single right setting. For intraday trading, a footprint on a 1 to 5 minute chart, or on volume or range bars, is a common place to start; higher timeframes show the same information with less detail. A 300% imbalance ratio and a daily session reset for cumulative delta are widely used defaults. Whatever you choose, keep it consistent, so the patterns you learn stay comparable from day to day.</p>
         <figure class="ex">
           <table><thead><tr><th>Setting</th><th>Common starting point</th></tr></thead><tbody><tr><td>Footprint candles</td><td>1 to 5 minutes, or volume or range bars</td></tr><tr><td>Imbalance ratio</td><td>300% (3×)</td></tr><tr><td>Stacked imbalances</td><td>3 or more in a row</td></tr><tr><td>Cumulative delta</td><td>Reset at the start of each session</td></tr></tbody></table>
@@ -5281,33 +5291,33 @@
   <div class="content-body anchor" id="of-mistakes">
     <div class="section-head">
       <span class="tag-red">Common mistakes</span>
-      <h3>What trips people up.</h3>
+      <h2>What trips people up.</h2>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Reading Order Flow Everywhere</h4>
+        <h3>Reading Order Flow Everywhere</h3>
         <p>Every candle has a delta and every chart has imbalances. Without a level that matters, most of it is noise. Decide where you care first, then read the flow there.</p>
         <p class="ex-note"><b>For example:</b> a −400 delta candle in the middle of the day's range, far from any level, tells you very little. The same candle at the value area low deserves your full attention.</p>
       </div>
       <div class="concept-item h4-red">
-        <h4>Treating Every Imbalance as a Signal</h4>
+        <h3>Treating Every Imbalance as a Signal</h3>
         <p>One imbalance is just one busy price. Look for stacks, for what happens when price returns to them, and for whether price actually moved after the aggression, not just whether the aggression was there.</p>
         <p class="ex-note"><b>For example:</b> a single 3× buy imbalance at a random price is one busy level. Three stacked, with buyers defending them on the retest, is information.</p>
       </div>
       <div class="concept-item h4-red">
-        <h4>Trusting the Order Book</h4>
+        <h3>Trusting the Order Book</h3>
         <p>Large resting orders can vanish as price gets close, and some are placed only to be seen. Trades on the tape and in the footprint already happened, so give them more weight than orders that may never fill.</p>
         <p class="ex-note"><b>For example:</b> a 500-lot bid sits two ticks under the market for several minutes, then disappears the moment price gets close.</p>
       </div>
     </div>
     <div>
       <div class="concept-item h4-red">
-        <h4>Confusing Delta with Direction</h4>
+        <h3>Confusing Delta with Direction</h3>
         <p>Positive delta doesn't mean price has to go up. Aggressive buyers can be absorbed by passive sellers all day long. What matters is delta and price together: effort against result.</p>
         <p class="ex-note"><b>For example:</b> a session can end with cumulative delta at +3,000 and price lower on the day, because sellers were resting on the offer and absorbing the buying all session.</p>
       </div>
       <div class="concept-item h4-red">
-        <h4>Ignoring the Bigger Picture</h4>
+        <h3>Ignoring the Bigger Picture</h3>
         <p>A perfect absorption pattern against a strong higher-timeframe trend is still a trade against the trend. Order flow sharpens the timing of an idea that comes from structure and value. It doesn't replace that idea.</p>
         <p class="ex-note"><b>For example:</b> absorption at a small intraday low inside a strong daily downtrend is a bounce at best, not a new trend.</p>
       </div>
@@ -5317,7 +5327,7 @@
   <div class="content-body anchor" id="of-glossary">
     <div class="section-head">
       <span class="tag-red">Glossary</span>
-      <h3>Order flow terms.</h3>
+      <h2>Order flow terms.</h2>
     </div>
     <dl class="glossary">
       <div><dt>Absorption</dt><dd>Aggressive orders being filled by large passive orders without price moving.</dd></div>
@@ -5342,10 +5352,10 @@
   </div>
 
   <div class="page-cta">
-    <h3>More topics</h3>
+    <h2>More topics</h2>
     <div class="cta-row">
-      <button class="btn btn-ghost" onclick="showPage('structure')">Market Structure</button>
-      <button class="btn btn-ghost" onclick="showPage('profile')">Volume Profile &amp; AMT</button>
+      <button type="button" class="btn btn-ghost" onclick="showPage('structure')">Market Structure</button>
+      <button type="button" class="btn btn-ghost" onclick="showPage('profile')">Volume Profile &amp; AMT</button>
     </div>
   </div>
 
@@ -5377,7 +5387,7 @@
   <div class="content-hero" style="background: var(--blue-lt); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 100%;">
     <div>
       <span class="page-tag tag-blue">In person — Prague, Czech Republic</span>
-      <h2>Mentorship Program</h2>
+      <h1>Mentorship Program</h1>
       <p>This isn't a course you watch alone at 2am and forget about. It's a structured, in-person mentorship in Prague — where you sit next to me, look at real charts, and learn to see the market the way I see it.</p>
       <p class="personal">I built this for the trader who's done watching YouTube videos and is ready to actually do the work. — Benny</p>
     </div>
@@ -5443,13 +5453,13 @@
   <!-- CURRICULUM -->
   <div style="padding: 70px 6vw; border-bottom: 1px solid var(--border);">
     <span style="font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; display: block;">The curriculum</span>
-    <h3 style="font-size: 1.7rem; font-weight: 700; letter-spacing: -0.018em; margin-bottom: 12px;">What you'll actually learn.</h3>
+    <h2 style="font-size: 1.7rem; font-weight: 700; letter-spacing: -0.018em; margin-bottom: 12px;">What you'll actually learn.</h2>
     <p style="color: var(--muted); font-size: 0.97rem; max-width: 600px; line-height: 1.75; margin-bottom: 56px;">The program is built in four stages — foundation first, then chart reading, then psychology, then professional tools. Each stage builds on the last. You won't move forward until the previous layer is solid.</p>
 
     <!-- STAGE 1 -->
     <div style="display: grid; grid-template-columns: 200px 1fr; gap: 0; margin-bottom: 2px; background: var(--border);">
       <div style="background: var(--blue-btn); padding: 36px 32px; display: flex; flex-direction: column; justify-content: flex-start;">
-        <span style="font-family: var(--mono); font-size: 0.65rem; color: rgba(255,255,255,0.6); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 01</span>
+        <span style="font-family: var(--mono); font-size: 0.65rem; color: #FFFFFF; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 01</span>
         <span style="font-size: 1.05rem; font-weight: 700; color: #fff; line-height: 1.3;">The Foundation</span>
       </div>
       <div style="background: var(--bg); padding: 36px 40px;">
@@ -5478,7 +5488,7 @@
     <!-- STAGE 2 -->
     <div style="display: grid; grid-template-columns: 200px 1fr; gap: 0; margin-bottom: 2px; background: var(--border);">
       <div style="background: #1B1F25; padding: 36px 32px; display: flex; flex-direction: column; justify-content: flex-start;">
-        <span style="font-family: var(--mono); font-size: 0.65rem; color: rgba(255,255,255,0.4); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 02</span>
+        <span style="font-family: var(--mono); font-size: 0.65rem; color: rgba(255,255,255,0.64); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 02</span>
         <span style="font-size: 1.05rem; font-weight: 700; color: #fff; line-height: 1.3;">Reading the Chart Like a Pro</span>
       </div>
       <div style="background: var(--bg); padding: 36px 40px;">
@@ -5507,7 +5517,7 @@
     <!-- STAGE 3 PSYCHOLOGY -->
     <div style="display: grid; grid-template-columns: 200px 1fr; gap: 0; margin-bottom: 2px; background: var(--border);">
       <div style="background: #1A1838; padding: 36px 32px; display: flex; flex-direction: column; justify-content: flex-start;">
-        <span style="font-family: var(--mono); font-size: 0.65rem; color: rgba(255,255,255,0.4); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 03</span>
+        <span style="font-family: var(--mono); font-size: 0.65rem; color: rgba(255,255,255,0.64); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 03</span>
         <span style="font-size: 1.05rem; font-weight: 700; color: #fff; line-height: 1.3;">Psychology & Emotional Control</span>
       </div>
       <div style="background: var(--bg); padding: 36px 40px;">
@@ -5536,7 +5546,7 @@
     <!-- STAGE 4 TOOLS -->
     <div style="display: grid; grid-template-columns: 200px 1fr; gap: 0; background: var(--border);">
       <div style="background: var(--red-btn); padding: 36px 32px; display: flex; flex-direction: column; justify-content: flex-start;">
-        <span style="font-family: var(--mono); font-size: 0.65rem; color: rgba(255,255,255,0.6); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 04</span>
+        <span style="font-family: var(--mono); font-size: 0.65rem; color: #FFFFFF; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px;">Stage 04</span>
         <span style="font-size: 1.05rem; font-weight: 700; color: #fff; line-height: 1.3;">Professional Tools</span>
       </div>
       <div style="background: var(--bg); padding: 36px 40px;">
@@ -5567,7 +5577,7 @@
   <div style="padding: 70px 6vw; border-bottom: 1px solid var(--border); background: var(--surface); display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
     <div>
       <span style="font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; display: block;">Who this is for</span>
-      <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 24px; letter-spacing: -0.01em;">This is for you if —</h3>
+      <h2 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 24px; letter-spacing: -0.01em;">This is for you if —</h2>
       <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
         <li style="display: flex; gap: 12px; font-size: 0.93rem; color: var(--softer); line-height: 1.7;"><span style="color: var(--blue); font-weight: 700; flex-shrink: 0;">✓</span>You've been trading but can't find consistency and you're not sure why</li>
         <li style="display: flex; gap: 12px; font-size: 0.93rem; color: var(--softer); line-height: 1.7;"><span style="color: var(--blue); font-weight: 700; flex-shrink: 0;">✓</span>You want to understand the market at a deeper level — not just patterns, but mechanics</li>
@@ -5577,7 +5587,7 @@
     </div>
     <div>
       <span style="font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; display: block;">Who this is not for</span>
-      <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 24px; letter-spacing: -0.01em;">This is not for you if —</h3>
+      <h2 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 24px; letter-spacing: -0.01em;">This is not for you if —</h2>
       <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
         <li style="display: flex; gap: 12px; font-size: 0.93rem; color: var(--softer); line-height: 1.7;"><span style="color: var(--red); font-weight: 700; flex-shrink: 0;">✗</span>You're looking for signals, alerts, or someone to tell you what to trade</li>
         <li style="display: flex; gap: 12px; font-size: 0.93rem; color: var(--softer); line-height: 1.7;"><span style="color: var(--red); font-weight: 700; flex-shrink: 0;">✗</span>You want a shortcut — there isn't one, and I won't pretend there is</li>
@@ -5589,7 +5599,7 @@
   <!-- FORMAT -->
   <div style="padding: 70px 6vw; border-bottom: 1px solid var(--border);">
     <span style="font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; display: block;">Format</span>
-    <h3 style="font-size: 1.5rem; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 40px;">How it works.</h3>
+    <h2 style="font-size: 1.5rem; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 40px;">How it works.</h2>
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--border);">
       <div style="background: var(--bg); padding: 32px 28px;">
         <p style="font-family: var(--mono); font-size: 2rem; font-weight: 700; color: var(--blue); margin-bottom: 14px;">01</p>
@@ -5613,7 +5623,7 @@
   <div style="padding: 80px 6vw; border-top: 1px solid var(--border); background: var(--surface);" id="apply">
     <div style="max-width: 640px; margin: 0 auto;">
       <span style="font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; display: block;">Apply for the Mentorship</span>
-      <h3 style="font-size: 1.6rem; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 10px;">Let's talk.</h3>
+      <h2 style="font-size: 1.6rem; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 10px;">Let's talk.</h2>
       <p style="color: var(--muted); font-size: 0.97rem; line-height: 1.75; margin-bottom: 40px;">Spots are limited. Fill in the form below and I'll get back to you within 48 hours. Tell me a bit about where you are in your trading journey.</p>
 
       <div id="contactForm" style="display: flex; flex-direction: column; gap: 20px;">
@@ -5654,16 +5664,16 @@
         </div>
 
         <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
-          <button id="submitBtn" onclick="submitForm()" class="btn btn-primary" style="padding: 14px 36px;">
+          <button type="button" id="submitBtn" onclick="submitForm()" class="btn btn-primary" style="padding: 14px 36px;">
             Send Application
           </button>
           <p style="font-size: 0.8rem; color: var(--muted);">I'll reply within 48 hours.</p>
         </div>
 
-        <div id="formSuccess" style="display: none; padding: 18px 22px; background: #0E2A1F; border: 1px solid #1F6B45; border-radius: 4px; color: #6EE7A8; font-size: 0.93rem; font-weight: 500;">
+        <div id="formSuccess" role="status" style="display: none; padding: 18px 22px; background: var(--blue-lt); border: 1px solid #1D5A52; border-radius: 4px; color: var(--blue); font-size: 0.93rem; font-weight: 500;">
           ✓ Application received. I'll be in touch within 48 hours.
         </div>
-        <div id="formError" style="display: none; padding: 18px 22px; background: var(--red-lt); border: 1px solid #7A2E33; border-radius: 4px; color: var(--red); font-size: 0.93rem;">
+        <div id="formError" role="alert" style="display: none; padding: 18px 22px; background: var(--red-lt); border: 1px solid #7A2E33; border-radius: 4px; color: var(--red); font-size: 0.93rem;">
           Please fill in all required fields before submitting.
         </div>
 
@@ -5698,7 +5708,7 @@
   <div class="content-hero story-hero" style="background: var(--surface); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 380px; gap: 60px; align-items: center; max-width: 100%;">
     <div>
       <span class="page-tag tag-blue">My Story</span>
-      <h2>How I got here.</h2>
+      <h1>How I got here.</h1>
       <p>This is the honest version — not the highlight reel.</p>
     </div>
     <div style="border-radius: 8px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 4px 24px rgba(0,0,0,0.06); aspect-ratio: 1 / 1;">
@@ -5747,10 +5757,10 @@
 
   <!-- CTA -->
   <div class="page-cta">
-    <h3>Want to learn the same frameworks?</h3>
+    <h2>Want to learn the same frameworks?</h2>
     <p>Everything I use — Market Structure, Volume Profile &amp; AMT, Order Flow — is what I teach in the mentorship.</p>
-    <button class="btn btn-primary" onclick="showPage('mentorship')">See the Mentorship →</button>
-    <button class="btn btn-ghost" onclick="showPage('home')">← Home</button>
+    <button type="button" class="btn btn-primary" onclick="showPage('mentorship')">See the Mentorship →</button>
+    <button type="button" class="btn btn-ghost" onclick="showPage('home')">← Home</button>
   </div>
 
   <footer class="site-footer">
@@ -5773,6 +5783,7 @@
     </div>
   </footer>
 </div>
+</main>
 
 <script>
   function toggleMenu() {
@@ -5780,6 +5791,7 @@
     const btn  = document.querySelector('.hamburger');
     menu.classList.toggle('open');
     btn.classList.toggle('open');
+    btn.setAttribute('aria-expanded', menu.classList.contains('open') ? 'true' : 'false');
   }
 
   // Close mobile menu when clicking outside
@@ -5789,6 +5801,7 @@
     if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) {
       menu.classList.remove('open');
       btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
     }
   });
 
