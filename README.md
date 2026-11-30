@@ -1,6 +1,6 @@
 # TraderBenny
 
-Professional trading education in Market Structure (SMC), Volume Profile, and Footprint charts. In-person mentorship program based in Prague.
+Trading education in Market Structure, Volume Profile & Auction Market Theory (AMT), and Order Flow. In-person mentorship program based in Prague.
 
 ## About
 
@@ -47,11 +47,11 @@ traderbenny-site/
 
 ## Pages
 
-- **Home** — Site introduction with featured chart
+- **Home** — Headline, links to the three topics and a wide market chart
+- **Market Structure** — Swings (what counts as a swing, impulse & pullback), trend (HH/HL, LH/LL, strong vs. weak trends, pullback depth, the last higher low), breakouts & trend changes (breaks that hold or fail, retests, closes vs. wicks), ranges (edges & middle, leaving a range, narrowing ranges), timeframes, structure in practice, common mistakes and a glossary, with examples
+- **Volume Profile & AMT** — Auction Market Theory (balance/imbalance, initiative/responsive, other timeframe, acceptance/rejection, excess & failed auctions), Market Profile (TPO, initial balance, value area calculation, single prints, poor highs/lows, profile shapes), Volume Profile (POC, VAH/VAL, HVN, LVN), day to day (value migration, the open, re-entry into value, naked POCs, composite & developing profiles, a pre-session map), common mistakes and a glossary, with examples
+- **Order Flow** — How price moves (order book, tape, liquidity), reading the footprint (delta, diagonal & stacked imbalances, candle POC, unfinished auctions), absorption, exhaustion & trapped traders, cumulative delta, order flow in context, common mistakes and a glossary, with a worked example for almost every item
 - **My Story** — Benny's personal trading journey
-- **Market Structure** — SMC concepts explained
-- **Volume Profile** — POC, VAH, VAL, HVN, LVN
-- **Footprint** — Order flow, delta, absorption
 - **Mentorship** — In-person mentorship program with contact form
 
 ## Notes
