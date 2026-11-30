@@ -6,31 +6,35 @@
 <meta name="theme-color" content="#101214" />
 
 <!-- ── Primary SEO ── -->
-<title>TraderBenny — Professional Trading Education</title>
-<meta name="description" content="TraderBenny is a trading education site about Market Structure, Volume Profile &amp; Auction Market Theory (AMT), and Order Flow, with an in-person mentorship program in Prague." />
+<title>TraderBenny — Trading Education &amp; Mentorship in Prague</title>
+<meta name="description" content="Learn to read the market, not predict it. Trading education in Market Structure, Volume Profile &amp; AMT, and Order Flow, with in-person mentorship in Prague." />
 <meta name="keywords" content="trading education, market structure, market profile, TPO, auction market theory, AMT, volume profile, order flow, footprint chart, cumulative delta, mentorship, Prague" />
 <meta name="author" content="TraderBenny" />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://www.traderbenny.com/" />
+<link rel="canonical" href="https://traderbenny.com/" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E7F6C'/%3E%3Cpath d='M23 13v38' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3Crect x='16' y='24' width='14' height='18' rx='2.5' fill='white'/%3E%3Cpath d='M41 9v34' stroke='white' stroke-width='4' stroke-linecap='round' opacity='.75'/%3E%3Crect x='34' y='15' width='14' height='17' rx='2.5' fill='white' opacity='.75'/%3E%3C/svg%3E" />
 
 <!-- ── Open Graph (LinkedIn, Facebook) ── -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.traderbenny.com/" />
-<meta property="og:title" content="TraderBenny — Professional Trading Education" />
+<meta property="og:url" content="https://traderbenny.com/" />
+<meta property="og:title" content="TraderBenny — Trading Education &amp; Mentorship in Prague" />
 <meta property="og:description" content="Trading education in Market Structure, Volume Profile &amp; AMT, and Order Flow. In-person mentorship in Prague." />
 <meta property="og:locale" content="en_US" />
 <meta property="og:site_name" content="TraderBenny" />
+<meta property="og:image" content="https://traderbenny.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="TraderBenny: Learn to read the market, not predict it." />
 
 <!-- ── Twitter / X Card ── -->
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="TraderBenny — Professional Trading Education" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="TraderBenny — Trading Education &amp; Mentorship in Prague" />
 <meta name="twitter:description" content="Trading education in Market Structure, Volume Profile &amp; AMT, and Order Flow. In-person mentorship in Prague." />
+<meta name="twitter:image" content="https://traderbenny.com/og-image.png" />
 
 <!-- ── Security Headers ── -->
 <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-<meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
-<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
 
 <!-- ── Performance ── -->
@@ -45,7 +49,8 @@
   "@context": "https://schema.org",
   "@type": "EducationalOrganization",
   "name": "TraderBenny",
-  "url": "https://www.traderbenny.com",
+  "url": "https://traderbenny.com/",
+  "image": "https://traderbenny.com/og-image.png",
   "description": "Trading education in Market Structure, Volume Profile & Auction Market Theory, and Order Flow. In-person mentorship program based in Prague.",
   "founder": {
     "@type": "Person",
@@ -53,7 +58,12 @@
   },
   "location": {
     "@type": "Place",
-    "name": "Prague, Czech Republic"
+    "name": "Prague, Czech Republic",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Prague",
+      "addressCountry": "CZ"
+    }
   },
   "knowsAbout": [
     "Market Structure",
@@ -603,14 +613,14 @@
 
 <!-- NAV -->
 <nav role="navigation" aria-label="Main navigation">
-  <a href="#" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+  <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
   <ul class="nav-tabs">
-    <li><a href="#" class="active" onclick="showPage('home'); return false;">Home</a></li>
-    <li><a href="#" onclick="showPage('structure'); return false;">Market Structure</a></li>
-    <li><a href="#" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a></li>
-    <li><a href="#" onclick="showPage('orderflow'); return false;">Order Flow</a></li>
-    <li><a href="#" onclick="showPage('mystory'); return false;">My Story</a></li>
-    <li><a href="#" onclick="showPage('mentorship'); return false;">Mentorship</a></li>
+    <li><a href="./" class="active" onclick="showPage('home'); return false;">Home</a></li>
+    <li><a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a></li>
+    <li><a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a></li>
+    <li><a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a></li>
+    <li><a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a></li>
+    <li><a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a></li>
   </ul>
   <button class="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
     <span></span><span></span><span></span>
@@ -619,12 +629,12 @@
 
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#" class="active" onclick="showPage('home'); toggleMenu(); return false;">Home</a>
-  <a href="#" onclick="showPage('structure'); toggleMenu(); return false;">Market Structure</a>
-  <a href="#" onclick="showPage('profile'); toggleMenu(); return false;">Volume Profile &amp; AMT</a>
-  <a href="#" onclick="showPage('orderflow'); toggleMenu(); return false;">Order Flow</a>
-  <a href="#" onclick="showPage('mystory'); toggleMenu(); return false;">My Story</a>
-  <a href="#" onclick="showPage('mentorship'); toggleMenu(); return false;">Mentorship</a>
+  <a href="./" class="active" onclick="showPage('home'); toggleMenu(); return false;">Home</a>
+  <a href="#market-structure" onclick="showPage('structure'); toggleMenu(); return false;">Market Structure</a>
+  <a href="#volume-profile-amt" onclick="showPage('profile'); toggleMenu(); return false;">Volume Profile &amp; AMT</a>
+  <a href="#order-flow" onclick="showPage('orderflow'); toggleMenu(); return false;">Order Flow</a>
+  <a href="#my-story" onclick="showPage('mystory'); toggleMenu(); return false;">My Story</a>
+  <a href="#mentorship" onclick="showPage('mentorship'); toggleMenu(); return false;">Mentorship</a>
 </div>
 
 <!-- ══════════════════════════════════ HOME ══════════════════════════════════ -->
@@ -633,9 +643,9 @@
   <div class="home-hero hero-horizon">
     <h1>Learn to read the market,<br class="br-wide"/> not predict it.</h1>
     <ul class="hero-links" id="topics" aria-label="Topics">
-      <li><a href="#" class="t1" onclick="showPage('structure'); return false;">Market Structure</a></li>
-      <li><a href="#" class="t2" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a></li>
-      <li><a href="#" class="t3" onclick="showPage('orderflow'); return false;">Order Flow</a></li>
+      <li><a href="#market-structure" class="t1" onclick="showPage('structure'); return false;">Market Structure</a></li>
+      <li><a href="#volume-profile-amt" class="t2" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a></li>
+      <li><a href="#order-flow" class="t3" onclick="showPage('orderflow'); return false;">Order Flow</a></li>
     </ul>
   </div>
   <div class="horizon">
@@ -887,7 +897,7 @@
         </dl>
         <div class="mband-cta">
           <a href="#apply" class="btn btn-primary" onclick="goApply(); return false;">Apply for the mentorship</a>
-          <a href="#" class="mband-link" onclick="showPage('mentorship'); return false;">See the program</a>
+          <a href="#mentorship" class="mband-link" onclick="showPage('mentorship'); return false;">See the program</a>
         </div>
         <p class="mband-note">Spots are limited.</p>
       </div>
@@ -2346,15 +2356,15 @@
   <footer class="site-footer">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+        <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
         <p>Trading education and in-person mentorship in Prague.</p>
       </div>
       <div class="footer-nav" role="navigation" aria-label="Footer">
-        <a href="#" onclick="showPage('structure'); return false;">Market Structure</a>
-        <a href="#" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
-        <a href="#" onclick="showPage('orderflow'); return false;">Order Flow</a>
-        <a href="#" onclick="showPage('mystory'); return false;">My Story</a>
-        <a href="#" onclick="showPage('mentorship'); return false;">Mentorship</a>
+        <a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a>
+        <a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
+        <a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a>
+        <a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a>
+        <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -3844,15 +3854,15 @@
   <footer class="site-footer">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+        <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
         <p>Trading education and in-person mentorship in Prague.</p>
       </div>
       <div class="footer-nav" role="navigation" aria-label="Footer">
-        <a href="#" onclick="showPage('structure'); return false;">Market Structure</a>
-        <a href="#" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
-        <a href="#" onclick="showPage('orderflow'); return false;">Order Flow</a>
-        <a href="#" onclick="showPage('mystory'); return false;">My Story</a>
-        <a href="#" onclick="showPage('mentorship'); return false;">Mentorship</a>
+        <a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a>
+        <a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
+        <a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a>
+        <a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a>
+        <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -5342,15 +5352,15 @@
   <footer class="site-footer">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+        <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
         <p>Trading education and in-person mentorship in Prague.</p>
       </div>
       <div class="footer-nav" role="navigation" aria-label="Footer">
-        <a href="#" onclick="showPage('structure'); return false;">Market Structure</a>
-        <a href="#" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
-        <a href="#" onclick="showPage('orderflow'); return false;">Order Flow</a>
-        <a href="#" onclick="showPage('mystory'); return false;">My Story</a>
-        <a href="#" onclick="showPage('mentorship'); return false;">Mentorship</a>
+        <a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a>
+        <a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
+        <a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a>
+        <a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a>
+        <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -5664,15 +5674,15 @@
   <footer class="site-footer">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+        <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
         <p>Trading education and in-person mentorship in Prague.</p>
       </div>
       <div class="footer-nav" role="navigation" aria-label="Footer">
-        <a href="#" onclick="showPage('structure'); return false;">Market Structure</a>
-        <a href="#" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
-        <a href="#" onclick="showPage('orderflow'); return false;">Order Flow</a>
-        <a href="#" onclick="showPage('mystory'); return false;">My Story</a>
-        <a href="#" onclick="showPage('mentorship'); return false;">Mentorship</a>
+        <a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a>
+        <a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
+        <a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a>
+        <a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a>
+        <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -5746,15 +5756,15 @@
   <footer class="site-footer">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="#" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
+        <a href="./" class="logo" onclick="showPage('home'); return false;">Trader<span>Benny</span></a>
         <p>Trading education and in-person mentorship in Prague.</p>
       </div>
       <div class="footer-nav" role="navigation" aria-label="Footer">
-        <a href="#" onclick="showPage('structure'); return false;">Market Structure</a>
-        <a href="#" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
-        <a href="#" onclick="showPage('orderflow'); return false;">Order Flow</a>
-        <a href="#" onclick="showPage('mystory'); return false;">My Story</a>
-        <a href="#" onclick="showPage('mentorship'); return false;">Mentorship</a>
+        <a href="#market-structure" onclick="showPage('structure'); return false;">Market Structure</a>
+        <a href="#volume-profile-amt" onclick="showPage('profile'); return false;">Volume Profile &amp; AMT</a>
+        <a href="#order-flow" onclick="showPage('orderflow'); return false;">Order Flow</a>
+        <a href="#my-story" onclick="showPage('mystory'); return false;">My Story</a>
+        <a href="#mentorship" onclick="showPage('mentorship'); return false;">Mentorship</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -5857,6 +5867,15 @@
     });
   }
 
+  const PAGE_ROUTES = { home: '', structure: 'market-structure', profile: 'volume-profile-amt', orderflow: 'order-flow', mystory: 'my-story', mentorship: 'mentorship' };
+  const PAGE_TITLES = {
+    home: 'TraderBenny — Trading Education & Mentorship in Prague',
+    structure: 'Market Structure — TraderBenny',
+    profile: 'Volume Profile & AMT — TraderBenny',
+    orderflow: 'Order Flow — TraderBenny',
+    mystory: 'My Story — TraderBenny',
+    mentorship: 'Trading Mentorship in Prague — TraderBenny'
+  };
   function goApply() {
     showPage('mentorship');
     const t = document.getElementById('apply');
@@ -5864,22 +5883,49 @@
     const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     requestAnimationFrame(() => t.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }));
   }
-  function showPage(name) {
+  function showPage(name, opts) {
+    opts = opts || {};
     document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('.nav-tabs a').forEach(a => a.classList.remove('active'));
     document.querySelectorAll('.mobile-menu a').forEach(a => a.classList.remove('active'));
     document.getElementById('page-' + name).classList.add('active');
     document.querySelectorAll('.nav-tabs a').forEach(a => a.removeAttribute('aria-current'));
     document.querySelectorAll('.mobile-menu a').forEach(a => a.removeAttribute('aria-current'));
-    const allTabs = document.querySelectorAll('.nav-tabs a, .mobile-menu a');
-    allTabs.forEach(a => { if (a.classList.contains('active')) a.setAttribute('aria-current','page'); });
     const map = { home: 0, structure: 1, profile: 2, orderflow: 3, mystory: 4, mentorship: 5 };
     const tabs = document.querySelectorAll('.nav-tabs a');
     const mobileLinks = document.querySelectorAll('.mobile-menu a');
     if (tabs[map[name]]) tabs[map[name]].classList.add('active');
     if (mobileLinks[map[name]]) mobileLinks[map[name]].classList.add('active');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.querySelectorAll('.nav-tabs a.active, .mobile-menu a.active').forEach(a => a.setAttribute('aria-current', 'page'));
+    document.title = PAGE_TITLES[name] || PAGE_TITLES.home;
+    if (!opts.fromHistory) {
+      const slug = PAGE_ROUTES[name];
+      if (decodeURIComponent(location.hash.slice(1)) !== slug) {
+        history.pushState(null, '', slug ? '#' + slug : location.pathname + location.search);
+      }
+    }
+    if (!opts.keepScroll) window.scrollTo({ top: 0, behavior: opts.instant ? 'auto' : 'smooth' });
   }
+
+  function pageFromHash() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (!h) return { page: 'home' };
+    for (const k in PAGE_ROUTES) if (PAGE_ROUTES[k] && PAGE_ROUTES[k] === h) return { page: k };
+    const el = document.getElementById(h);
+    const pg = el && el.closest('.page');
+    if (pg) return { page: pg.id.replace('page-', ''), target: el.classList.contains('page') ? null : el };
+    return { page: 'home' };
+  }
+  function routeFromAddress(first) {
+    const r = pageFromHash();
+    const current = document.querySelector('.page.active');
+    const same = current && current.id === 'page-' + r.page;
+    if (!same || first) showPage(r.page, { fromHistory: true, instant: true, keepScroll: !!r.target });
+    if (r.target) requestAnimationFrame(() => r.target.scrollIntoView({ block: 'start' }));
+  }
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('popstate', () => routeFromAddress(false));
+  routeFromAddress(true);
 </script>
 </body>
 </html>
