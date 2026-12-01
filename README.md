@@ -42,6 +42,8 @@ TraderBenny/
 ├── index.html          # Main site (all pages, all assets)
 ├── 404.html            # Not-found page
 ├── og-image.png        # Preview image for shared links (1200 × 630)
+├── favicon.svg / favicon.ico / apple-touch-icon.png   # Site icon (browser tab, Google results, iPhone home screen)
+├── icon-512.png        # Logo for Google (structured data)
 ├── fonts/              # Inter, Space Grotesk, Space Mono (WOFF2, SIL Open Font License)
 ├── robots.txt          # Search engine instructions
 ├── sitemap.xml         # Sitemap for SEO
