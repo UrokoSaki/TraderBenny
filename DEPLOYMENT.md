@@ -25,13 +25,7 @@ If you don't have one already, go to https://github.com and sign up.
 The easiest way (no command line needed):
 
 1. On the new empty repository page, click **uploading an existing file**
-2. Drag ALL files from the `traderbenny-site` folder:
-   - `index.html`
-   - `README.md`
-   - `robots.txt`
-   - `sitemap.xml`
-   - `.gitignore`
-   - `404.html`
+2. Drag everything in the site folder onto the page, folders included: the page folders (`market-structure/`, `volume-profile-amt/`, `order-flow/`, `my-story/`, `mentorship/`, `privacy/`), `assets/`, `fonts/`, and the files next to them (`index.html`, `404.html`, the icons, `og-image.png`, `robots.txt`, `sitemap.xml`, `CNAME`, `README.md`)
 3. Scroll down, write a commit message like "Initial site upload"
 4. Click **Commit changes**
 
@@ -88,42 +82,15 @@ After DNS propagates (can take up to 24 hours), go back to **Settings → Pages*
 
 ---
 
-## Step 7 — Connect the contact form (Important!)
+## Step 7 — The application form
 
-The contact form on the Mentorship page currently shows a success message but doesn't actually send emails. To make it work:
-
-### Option A — Formspree (easiest, free up to 50/month)
-
-1. Sign up at https://formspree.io
-2. Create a new form, copy the form endpoint URL
-3. In `index.html`, find the `submitForm()` function
-4. Replace the `setTimeout(...)` block with a real fetch call:
-
-```javascript
-fetch('YOUR_FORMSPREE_URL', {
-  method: 'POST',
-  body: JSON.stringify({ name, email, experience: exp, message }),
-  headers: { 'Content-Type': 'application/json' }
-})
-.then(() => {
-  document.getElementById('contactForm').style.opacity = '0.4';
-  document.getElementById('contactForm').style.pointerEvents = 'none';
-  success.style.display = 'block';
-  btn.textContent = 'Sent ✓';
-});
-```
-
-### Option B — EmailJS
-Similar approach. Documentation at https://www.emailjs.com/
+The application form on the Mentorship page already sends submissions through Formspree (https://formspree.io). The form code, including the Formspree endpoint, is in `assets/site.js`, in the `submitForm()` function. To send submissions to a different Formspree form, replace the endpoint URL there.
 
 ---
 
 ## Step 8 — Update site URLs
 
-In `index.html`, search and replace:
-- `https://www.traderbenny.com/` → your actual final domain
-
-Same in `sitemap.xml` and `robots.txt`.
+The site's address (`https://traderbenny.com/`) appears in the head of every page (canonical link, Open Graph and Twitter tags), in the structured data on the home page, and in `sitemap.xml` and `robots.txt`. If the domain ever changes, search and replace it in all of these files.
 
 ---
 
@@ -138,8 +105,8 @@ Same in `sitemap.xml` and `robots.txt`.
 - Use https://www.whatsmydns.net to check propagation
 - Make sure the CNAME file content has no extra spaces or newlines
 
-**Contact form not sending?**
-- Make sure you replaced the dummy code with real Formspree/EmailJS integration
+**Application form not sending?**
+- Check the form's submissions and limits in your Formspree dashboard
 - Check browser console for errors (F12 → Console)
 
 ---
