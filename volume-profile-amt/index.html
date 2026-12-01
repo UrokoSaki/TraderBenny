@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#101214" />
+
+<!-- ── Primary SEO ── -->
+<title>Volume Profile &amp; Auction Market Theory (AMT) — TraderBenny</title>
+<meta name="description" content="Auction Market Theory, Market Profile and Volume Profile explained: value area, POC, balance and imbalance, and the levels to draw before the session." />
+<meta name="author" content="TraderBenny" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://traderbenny.com/volume-profile-amt/" />
+<link rel="icon" href="../favicon.ico" sizes="48x48" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+
+<!-- ── Open Graph (LinkedIn, Facebook) ── -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://traderbenny.com/volume-profile-amt/" />
+<meta property="og:title" content="Volume Profile &amp; Auction Market Theory (AMT) — TraderBenny" />
+<meta property="og:description" content="Auction Market Theory, Market Profile and Volume Profile explained: value area, POC, balance and imbalance, and the levels to draw before the session." />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="TraderBenny" />
+<meta property="og:image" content="https://traderbenny.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="TraderBenny: Learn to read the market, not predict it." />
+
+<!-- ── Twitter / X Card ── -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Volume Profile &amp; Auction Market Theory (AMT) — TraderBenny" />
+<meta name="twitter:description" content="Auction Market Theory, Market Profile and Volume Profile explained: value area, POC, balance and imbalance, and the levels to draw before the session." />
+<meta name="twitter:image" content="https://traderbenny.com/og-image.png" />
+
+<!-- ── Security Headers ── -->
+<meta http-equiv="X-Content-Type-Options" content="nosniff" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+
+<!-- ── Performance ── -->
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css" />
+
+<!-- Google Analytics (GA4): loaded only after the visitor accepts analytics cookies -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+  function tbLoadAnalytics() {
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (window.__tbGa) return;
+    window.__tbGa = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DTKHLQEE5T';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-DTKHLQEE5T');
+  }
+  try { if (localStorage.getItem('tb-consent') === 'granted') tbLoadAnalytics(); } catch (e) {}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link" onclick="var m = document.getElementById('main'); m.setAttribute('tabindex', '-1'); m.focus(); return false;">Skip to content</a>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="../" class="logo">Trader<span>Benny</span></a>
+  <ul class="nav-tabs">
+    <li><a href="../">Home</a></li>
+    <li><a href="../market-structure/">Market Structure</a></li>
+    <li><a href="../volume-profile-amt/" class="active" aria-current="page">Volume Profile &amp; AMT</a></li>
+    <li><a href="../order-flow/">Order Flow</a></li>
+    <li><a href="../my-story/">My Story</a></li>
+    <li><a href="../mentorship/">Mentorship</a></li>
+  </ul>
+  <button class="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../">Home</a>
+  <a href="../market-structure/">Market Structure</a>
+  <a href="../volume-profile-amt/" class="active" aria-current="page">Volume Profile &amp; AMT</a>
+  <a href="../order-flow/">Order Flow</a>
+  <a href="../my-story/">My Story</a>
+  <a href="../mentorship/">Mentorship</a>
+</div>
+
+<!-- ══════════════════════════════════ HOME ══════════════════════════════════ -->
+<main id="main">
+<div id="page-profile" class="page active">
+
+  <div class="content-hero">
+    <h1>Volume Profile &amp; AMT</h1>
+    <p>Auction Market Theory explains how a market works: a two-sided auction that's always either balancing around value or moving to find new value. Market Profile and Volume Profile make that auction visible — where the market spent its time, where it traded the most, and which prices it accepted or rejected.</p>
+    <p class="personal">These are the levels I draw every morning before the session. They're often the most important lines on my chart. — Benny</p>
+  </div>
+
+  <div class="toc" role="navigation" aria-label="On this page">
+    <a href="#pf-amt" onclick="document.getElementById('pf-amt').scrollIntoView({behavior: 'smooth'}); return false;">Auction Market Theory</a>
+    <a href="#pf-mp" onclick="document.getElementById('pf-mp').scrollIntoView({behavior: 'smooth'}); return false;">Market Profile</a>
+    <a href="#pf-vp" onclick="document.getElementById('pf-vp').scrollIntoView({behavior: 'smooth'}); return false;">Volume Profile</a>
+    <a href="#pf-daily" onclick="document.getElementById('pf-daily').scrollIntoView({behavior: 'smooth'}); return false;">Day to day</a>
+    <a href="#pf-mistakes" onclick="document.getElementById('pf-mistakes').scrollIntoView({behavior: 'smooth'}); return false;">Common mistakes</a>
+    <a href="#pf-glossary" onclick="document.getElementById('pf-glossary').scrollIntoView({behavior: 'smooth'}); return false;">Glossary</a>
+  </div>
+
+  <div class="content-img-block anchor" id="pf-amt">
+    <div class="diagram-block">
+      <svg width="100%" viewBox="0 0 876 440" role="img" aria-labelledby="amtDiagTitle amtDiagDesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="amtDiagTitle">Auction Market Theory: balance, imbalance, new balance</title>
+        <desc id="amtDiagDesc">Price rotates in balance around a value area, breaks out in an initiative move (imbalance), then builds a new, higher balance where the market accepts value.</desc>
+        <style>
+          .amt-t { font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; }
+          .amt-s { font-family: 'Inter', sans-serif; font-size: 13px; fill: #9AA1AB; }
+          .amt-n { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 600; }
+          .amt-n2 { font-family: 'Inter', sans-serif; font-size: 12px; fill: #9AA1AB; }
+          .amt-g { font-family: 'Space Mono', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; }
+          @media (max-width: 600px) { .amt-t { font-size: 22px; } .amt-s, .amt-n, .amt-n2, .amt-g { display: none; } }
+        </style>
+        <line x1="64" y1="110" x2="800" y2="110" stroke="#20242A" stroke-width="1"/>
+        <line x1="64" y1="160" x2="800" y2="160" stroke="#20242A" stroke-width="1"/>
+        <line x1="64" y1="210" x2="800" y2="210" stroke="#20242A" stroke-width="1"/>
+        <line x1="64" y1="260" x2="800" y2="260" stroke="#20242A" stroke-width="1"/>
+        <line x1="64" y1="310" x2="800" y2="310" stroke="#20242A" stroke-width="1"/>
+        <line x1="64" y1="360" x2="800" y2="360" stroke="#20242A" stroke-width="1"/>
+        <line x1="64" y1="410" x2="800" y2="410" stroke="#20242A" stroke-width="1"/>
+        <line x1="340" y1="84" x2="340" y2="416" stroke="#2D323A" stroke-width="1" stroke-dasharray="4 5"/>
+        <line x1="500" y1="84" x2="500" y2="416" stroke="#2D323A" stroke-width="1" stroke-dasharray="4 5"/>
+        <rect x="64" y="280" width="276" height="54" fill="#6E66F0" fill-opacity="0.13"/>
+        <rect x="500" y="136" width="300" height="54" fill="#6E66F0" fill-opacity="0.13"/>
+        <g>
+          <rect x="64" y="258" width="7.5" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="64" y="264.5" width="17.1" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="64" y="271" width="25.9" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="64" y="277.5" width="41.1" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="284" width="58.9" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="290.5" width="65.1" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="297" width="85.6" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="303.5" width="92" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="310" width="85.5" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="316.5" width="71.8" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="323" width="54.6" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="329.5" width="43.4" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="64" y="336" width="23.1" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="64" y="342.5" width="17.1" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="64" y="349" width="8.4" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="500" y="114" width="8.7" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="500" y="120.5" width="15.6" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="500" y="127" width="26" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="500" y="133.5" width="43.7" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="140" width="50.3" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="146.5" width="78.7" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="153" width="81.4" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="159.5" width="96" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="166" width="88.4" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="172.5" width="68.3" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="179" width="62" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="185.5" width="37.1" height="5" fill="#6E66F0" fill-opacity="0.30"/>
+          <rect x="500" y="192" width="28" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="500" y="198.5" width="15.6" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+          <rect x="500" y="205" width="8.1" height="5" fill="#6E66F0" fill-opacity="0.13"/>
+        </g>
+        <line x1="64" y1="280" x2="340" y2="280" stroke="#6E66F0" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+        <line x1="64" y1="334" x2="340" y2="334" stroke="#6E66F0" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+        <line x1="500" y1="136" x2="800" y2="136" stroke="#6E66F0" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+        <line x1="500" y1="190" x2="800" y2="190" stroke="#6E66F0" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+        <line x1="64" y1="306" x2="340" y2="306" stroke="#6E66F0" stroke-width="1.6"/>
+        <line x1="500" y1="162" x2="800" y2="162" stroke="#6E66F0" stroke-width="1.6"/>
+        <line x1="340" y1="306" x2="800" y2="306" stroke="#5E6670" stroke-width="1.2" stroke-dasharray="2 5"/>
+        <polyline points="70,300 92,270 116,318 140,266 166,344 192,288 218,332 244,268 270,350 296,302 320,326 340,296" fill="none" stroke="#D0D5DB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="500,124 522,172 546,134 570,200 598,148 624,190 652,122 678,176 706,140 734,204 762,152 786,182 800,164" fill="none" stroke="#D0D5DB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <polyline points="340,296 356,252 368,263 392,206 404,218 430,166 442,178 468,132 482,143 500,124" fill="none" stroke="#0E7F6C" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 202,242 L 202,256 M 197,251 L 202,257 L 207,251" fill="none" stroke="#D63A40" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 202,378 L 202,364 M 197,369 L 202,363 L 207,369" fill="none" stroke="#0E7F6C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="202" y="235" text-anchor="middle" class="amt-n" fill="#FF7068">Sellers respond above value</text>
+        <text x="202" y="396" text-anchor="middle" class="amt-n" fill="#3CCBB0">Buyers respond below value</text>
+        <path d="M 780,298 L 780,216 M 774,223 L 780,215 L 786,223" fill="none" stroke="#6E66F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="768" y="252" text-anchor="end" class="amt-n" fill="#A8A4FF">Value migrates higher</text>
+        <text x="768" y="270" text-anchor="end" class="amt-n2">Time + volume build = acceptance</text>
+        <text x="56" y="284" text-anchor="end" class="amt-g" fill="#A8A4FF">VAH</text>
+        <text x="56" y="310" text-anchor="end" class="amt-g" fill="#A8A4FF">POC</text>
+        <text x="56" y="338" text-anchor="end" class="amt-g" fill="#A8A4FF">VAL</text>
+        <text x="808" y="140" class="amt-g" fill="#A8A4FF">VAH</text>
+        <text x="808" y="166" class="amt-g" fill="#A8A4FF">POC</text>
+        <text x="808" y="194" class="amt-g" fill="#A8A4FF">VAL</text>
+        <text x="808" y="310" class="amt-g" fill="#7F8792">OLD POC</text>
+        <text x="202" y="40" text-anchor="middle" class="amt-t" fill="#A8A4FF">BALANCE</text>
+        <text x="420" y="40" text-anchor="middle" class="amt-t" fill="#3CCBB0">IMBALANCE</text>
+        <text x="650" y="40" text-anchor="middle" class="amt-t" fill="#A8A4FF">NEW BALANCE</text>
+        <text x="202" y="62" text-anchor="middle" class="amt-s">Two-sided trade around value</text>
+        <text x="420" y="62" text-anchor="middle" class="amt-s">One side takes control</text>
+        <text x="650" y="62" text-anchor="middle" class="amt-s">Value accepted higher</text>
+      </svg>
+    </div>
+    <div class="img-caption">Auction Market Theory — balance, imbalance, new balance</div>
+  </div>
+
+  <div class="content-body">
+    <div class="section-head">
+      <span class="tag-purple">Auction Market Theory</span>
+      <h2>How the auction works.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Balance &amp; Imbalance</h3>
+        <p>Markets spend most of their time in balance — rotating inside a range around an accepted value, with buyers and sellers roughly in agreement. Then new information hits, one side takes control, and the market goes into imbalance: a directional move searching for new value. In balance I fade the edges back toward value. In imbalance I go with the move. Confusing the two is one of the most expensive mistakes a trader can make.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 232" role="img" aria-label="A volume profile for each of six days: three overlapping days of balance, then three days of value moving higher" xmlns="http://www.w3.org/2000/svg">
+            <rect x="26" y="175.5" width="6.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="26" y="171.4" width="13" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="26" y="167.3" width="21" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="26" y="163.2" width="34.7" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="26" y="159.1" width="47.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="26" y="155" width="46" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="26" y="150.9" width="45.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="26" y="146.8" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="26" y="142.7" width="31.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="26" y="138.6" width="20.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="26" y="134.5" width="14.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="26" y="130.4" width="7.3" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="51" y="222" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 1</text>
+            <line x1="89" y1="30" x2="89" y2="202" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+            <rect x="98" y="169.8" width="5.7" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="98" y="165.7" width="9.5" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="98" y="161.6" width="17.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="98" y="157.5" width="25.3" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="98" y="153.4" width="33.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="98" y="149.3" width="43.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="98" y="145.2" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="98" y="141.1" width="41.6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="98" y="137" width="30.5" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="98" y="132.9" width="16.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="98" y="128.8" width="10.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="98" y="124.7" width="5.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="123" y="222" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 2</text>
+            <line x1="161" y1="30" x2="161" y2="202" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+            <rect x="170" y="176.4" width="6.4" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="170" y="172.3" width="11.6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="170" y="168.2" width="19.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="170" y="164.1" width="32" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="170" y="160" width="40.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="170" y="155.9" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="170" y="151.8" width="38.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="170" y="147.7" width="37.7" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="170" y="143.6" width="32" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="170" y="139.5" width="19.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="170" y="135.4" width="12.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="170" y="131.3" width="5.5" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="195" y="222" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 3</text>
+            <line x1="233" y1="30" x2="233" y2="202" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+            <rect x="242" y="140.3" width="6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="242" y="136.2" width="10.4" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="242" y="132.1" width="16.5" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="242" y="128" width="25" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="242" y="123.9" width="32.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="242" y="119.8" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="242" y="115.7" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="242" y="111.6" width="49.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="242" y="107.5" width="34.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="242" y="103.4" width="25.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="242" y="99.3" width="13.4" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="242" y="95.2" width="8.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="267" y="222" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 4</text>
+            <line x1="305" y1="30" x2="305" y2="202" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+            <rect x="314" y="115.7" width="5.7" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="314" y="111.6" width="9.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="314" y="107.5" width="18.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="314" y="103.4" width="25.6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="314" y="99.3" width="42.6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="314" y="95.2" width="49.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="314" y="91.1" width="47.8" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="314" y="87" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="314" y="82.9" width="33.4" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="314" y="78.8" width="25.6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="314" y="74.7" width="13.7" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="314" y="70.6" width="7.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="339" y="222" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 5</text>
+            <line x1="377" y1="30" x2="377" y2="202" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+            <rect x="386" y="89.4" width="4.4" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="386" y="85.3" width="9.3" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="386" y="81.2" width="12.7" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="386" y="77.1" width="24.6" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="386" y="73" width="29.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="386" y="68.9" width="38" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="386" y="64.8" width="50" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="386" y="60.7" width="35.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="386" y="56.6" width="31.9" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="386" y="52.5" width="20.4" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="386" y="48.4" width="12.2" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="386" y="44.3" width="7.1" height="3.1" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="411" y="222" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 6</text>
+            <text x="26" y="20" class="ex-k" fill="#ECEEF1" text-anchor="start">Balance: value overlaps</text>
+            <text x="446" y="20" class="ex-k" fill="#3CCBB0" text-anchor="end">Imbalance: value moves up</text>
+          </svg>
+          <figcaption><b>Example:</b> one volume profile per day. The bright bars are each day's value area and the brightest one is its POC. For three days the profiles sit on top of each other: balance. Then value moves higher three days in a row: imbalance, with the market searching for a new place to trade.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Initiative vs. Responsive Activity</h3>
+        <p>Responsive traders buy below value and sell above it — they expect price to come back. Initiative traders buy above value and sell below it — they believe value itself is moving. When responsive activity wins, the market rotates back into the range. When initiative activity shows up and gets accepted, a new trend is starting. Knowing which side is in control tells me whether to fade a move or join it.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="Today opens above yesterday's value: responsive selling brings it back, initiative buying holds above" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="102" width="160" height="45.7" rx="4" fill="#A8A4FF" fill-opacity="0.10" stroke="#A8A4FF" stroke-opacity="0.45"/>
+            <line x1="20" y1="124.9" x2="180" y2="124.9" stroke="#A8A4FF" stroke-width="1.5"/>
+            <line x1="180" y1="102" x2="446" y2="102" stroke="#A8A4FF" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+            <text x="26" y="96" class="ex-h" fill="#A8A4FF" text-anchor="start">VAH</text>
+            <line x1="180" y1="147.7" x2="446" y2="147.7" stroke="#A8A4FF" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+            <text x="26" y="162.7" class="ex-h" fill="#A8A4FF" text-anchor="start">VAL</text>
+            <text x="100" y="204" class="ex-h" fill="#9AA1AB" text-anchor="middle">Yesterday</text>
+            <text x="330" y="204" class="ex-h" fill="#9AA1AB" text-anchor="middle">Today</text>
+            <polyline points="222,84.9 260,73.4 296,79.1 332,60.9 370,49.4 410,54 446,38" fill="none" stroke="#3CCBB0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <polyline points="222,84.9 260,80.3 296,95.1 332,113.4 370,122.6 410,127.1 446,124.9" fill="none" stroke="#FF7068" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+            <circle cx="222" cy="84.9" r="4.5" fill="#ECEEF1"/>
+            <text x="214" y="72.9" class="ex-l" fill="#ECEEF1" text-anchor="end">open</text>
+            <text x="446" y="26" class="ex-k" fill="#3CCBB0" text-anchor="end">Initiative: holds above</text>
+            <text x="446" y="167.7" class="ex-k" fill="#FF7068" text-anchor="end">Responsive: back inside</text>
+          </svg>
+          <figcaption><b>Example:</b> today opens above yesterday's value area. If sellers push it back inside, that's responsive selling, and yesterday's range holds. If buyers keep it above and push higher, that's initiative buying, and value is likely to follow it up.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>The Other Timeframe Trader</h3>
+        <p>Not all participants are equal. Short-term traders create most of the noise; the Other Timeframe — funds and large players with longer horizons — is what moves value. Their orders are too big to fill at one price, so they leave footprints: initiative activity, one-sided auctions, value migrating session after session. When I see the Other Timeframe in control, I stop fading and start following.</p>
+        <p class="ex-note"><b>For example:</b> a session opens and drives higher without ever returning to its opening price, each half-hour making a higher low. Short-term traders don't trade like that; it's a larger player working a big order through the whole day.</p>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Acceptance vs. Rejection</h3>
+        <p>Time is the test. When price moves into a new area and stays there — building time and volume — the market is accepting it, and value is migrating. When price spikes into an area and leaves fast, leaving a tail behind, that's rejection: the auction found the other side and shut the door. A breakout without acceptance is just a probe — I want to see the market build value outside the range before I trust it.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 200" role="img" aria-label="Acceptance builds time above the value area high; rejection spikes above it and comes straight back" xmlns="http://www.w3.org/2000/svg">
+            <text x="114" y="18" class="ex-k" fill="#3CCBB0" text-anchor="middle">Acceptance</text>
+            <rect x="14" y="112" width="200" height="64" rx="4" fill="#A8A4FF" fill-opacity="0.08" stroke="#A8A4FF" stroke-opacity="0.35"/>
+            <line x1="14" y1="112" x2="214" y2="112" stroke="#A8A4FF" stroke-width="1.4"/>
+            <text x="18" y="106" class="ex-h" fill="#A8A4FF" text-anchor="start">VAH</text>
+            <text x="346" y="18" class="ex-k" fill="#FF7068" text-anchor="middle">Rejection</text>
+            <rect x="246" y="112" width="200" height="64" rx="4" fill="#A8A4FF" fill-opacity="0.08" stroke="#A8A4FF" stroke-opacity="0.35"/>
+            <line x1="246" y1="112" x2="446" y2="112" stroke="#A8A4FF" stroke-width="1.4"/>
+            <text x="250" y="106" class="ex-h" fill="#A8A4FF" text-anchor="start">VAH</text>
+            <rect x="84" y="50" width="128" height="46" rx="4" fill="#3CCBB0" fill-opacity="0.08"/>
+            <text x="148" y="44" class="ex-l" fill="#9AA1AB" text-anchor="middle">time builds here</text>
+            <polyline points="20,150 40,138 58,120 74,90 92,72 108,84 124,66 140,80 156,62 172,76 188,64 208,70" fill="none" stroke="#3CCBB0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <polyline points="252,150 272,140 290,128 304,104 316,40 328,108 346,132 366,140 388,128 410,144 440,136" fill="none" stroke="#FF7068" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <text x="340" y="52" class="ex-l" fill="#9AA1AB" text-anchor="start">thin tail</text>
+          </svg>
+          <figcaption><b>Example:</b> left, price breaks above the value area high and stays there, building time: acceptance. Right, price spikes above it and comes straight back, leaving a thin tail: rejection.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Excess, Poor Highs &amp; Failed Auctions</h3>
+        <p>A finished auction ends with excess — a sharp rejection that leaves a tail, proof that the other side showed up in size. A flat, poor high or low with no excess is an unfinished auction, and the market tends to come back to finish the job. And when price breaks out of balance but can't get accepted outside it, that's a failed auction — often the start of a fast move back through the range to the other side.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 212" role="img" aria-label="A failed auction: a breakout above balance that cannot hold and runs through the range to the other side" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="70" width="290" height="80" rx="4" fill="#A8A4FF" fill-opacity="0.08" stroke="#A8A4FF" stroke-opacity="0.4"/>
+            <text x="28" y="88" class="ex-k" fill="#A8A4FF" text-anchor="start">Balance</text>
+            <polyline points="30,120 56,90 84,134 112,86 140,130 168,92 196,128 224,96 252,84 276,52 296,40 314,78 334,104 356,134 378,156 404,172 440,186" fill="none" stroke="#ECEEF1" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="296" cy="40" r="5" fill="none" stroke="#FF7068" stroke-width="2"/>
+            <text x="310" y="30" class="ex-k" fill="#FF7068" text-anchor="start">Breakout fails</text>
+            <text x="440" y="206" class="ex-k" fill="#FF7068" text-anchor="end">Runs to the other side</text>
+          </svg>
+          <figcaption><b>Example:</b> price breaks above a balance area but can't stay there. Once it's back inside, nothing above is supporting it, and it runs through the whole range and out the other side: a failed auction.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-img-block anchor" id="pf-mp">
+    <div class="diagram-block">
+      <svg width="100%" viewBox="0 0 876 450" role="img" aria-labelledby="tpoDiagTitle tpoDiagDesc" xmlns="http://www.w3.org/2000/svg">
+  <title id="tpoDiagTitle">Market Profile: one session split by period, then merged into a profile</title>
+  <desc id="tpoDiagDesc">Each 30-minute period has a letter. On the left every period is its own column; on the right the letters are merged at each price. The initial balance, value area, point of control, single prints, a tail at the high and a poor low are marked.</desc>
+  <style>
+    .tpo-l { font-family: 'Space Mono', monospace; font-size: 11.5px; font-weight: 700; }
+    .tpo-t { font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; }
+    .tpo-s { font-family: 'Inter', sans-serif; font-size: 13px; fill: #9AA1AB; }
+    .tpo-g { font-family: 'Space Mono', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; }
+    .tpo-n { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 600; }
+    .tpo-n2 { font-family: 'Inter', sans-serif; font-size: 11.5px; fill: #9AA1AB; }
+    @media (max-width: 600px) { .tpo-t { font-size: 22px; } .tpo-s, .tpo-n, .tpo-n2, .tpo-ib, .tpo-br { display: none; } }
+  </style>
+  <line x1="90" y1="399.5" x2="613" y2="399.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="369.5" x2="613" y2="369.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="339.5" x2="613" y2="339.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="309.5" x2="613" y2="309.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="279.5" x2="613" y2="279.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="249.5" x2="613" y2="249.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="219.5" x2="613" y2="219.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="189.5" x2="613" y2="189.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="159.5" x2="613" y2="159.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="129.5" x2="613" y2="129.5" stroke="#1A1D22" stroke-width="1"/>
+  <line x1="90" y1="99.5" x2="613" y2="99.5" stroke="#1A1D22" stroke-width="1"/>
+  <rect x="92" y="272" width="264" height="120" rx="3" fill="#3CCBB0" fill-opacity="0.08"/>
+  <path d="M 82,274 L 78,274 L 78,390 L 82,390" fill="none" stroke="#3CCBB0" stroke-width="1.5"/>
+  <text class="tpo-g tpo-ib" fill="#3CCBB0" text-anchor="middle" transform="translate(68,332) rotate(-90)">INITIAL BALANCE</text>
+  <rect x="466" y="257" width="145" height="135" rx="3" fill="#6E66F0" fill-opacity="0.16"/>
+  <rect x="466" y="317" width="145" height="15" rx="2" fill="#6E66F0" fill-opacity="0.38"/>
+  <g>
+    <text x="144" y="403.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="164" y="403.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="204" y="403.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="478" y="403.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="493" y="403.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="508" y="403.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="124" y="388.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="144" y="388.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="164" y="388.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="204" y="388.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="478" y="388.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="493" y="388.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="508" y="388.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="523" y="388.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="124" y="373.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="144" y="373.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="164" y="373.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="184" y="373.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="204" y="373.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="478" y="373.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="493" y="373.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="508" y="373.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="523" y="373.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="538" y="373.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="104" y="358.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="124" y="358.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="144" y="358.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="164" y="358.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="184" y="358.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="204" y="358.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="224" y="358.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="478" y="358.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="493" y="358.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="508" y="358.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="523" y="358.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="538" y="358.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="553" y="358.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="568" y="358.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="104" y="343.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="124" y="343.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="144" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="164" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="184" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="204" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="224" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="244" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="284" y="343.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="478" y="343.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="493" y="343.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="508" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="523" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">D</text>
+    <text x="538" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="553" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="568" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="583" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="598" y="343.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="104" y="328.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="124" y="328.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="144" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="184" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="204" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="224" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="244" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="264" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="284" y="328.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="478" y="328.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="493" y="328.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="508" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">C</text>
+    <text x="523" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="538" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">F</text>
+    <text x="553" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="568" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="583" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="598" y="328.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="104" y="313.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="124" y="313.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="184" y="313.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="224" y="313.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="244" y="313.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="264" y="313.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="284" y="313.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="478" y="313.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="493" y="313.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">B</text>
+    <text x="508" y="313.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="523" y="313.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="538" y="313.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="553" y="313.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="568" y="313.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="104" y="298.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="184" y="298.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="224" y="298.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="244" y="298.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="264" y="298.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="284" y="298.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="478" y="298.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="493" y="298.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">E</text>
+    <text x="508" y="298.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="523" y="298.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="538" y="298.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="553" y="298.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="104" y="283.5" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="224" y="283.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="244" y="283.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="264" y="283.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="284" y="283.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="478" y="283.3" text-anchor="middle" class="tpo-l" fill="#3CCBB0">A</text>
+    <text x="493" y="283.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="508" y="283.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="523" y="283.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="538" y="283.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="224" y="268.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="244" y="268.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="264" y="268.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="284" y="268.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="304" y="268.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="478" y="268.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">G</text>
+    <text x="493" y="268.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="508" y="268.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="523" y="268.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">J</text>
+    <text x="538" y="268.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="244" y="253.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="264" y="253.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="304" y="253.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="478" y="253.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">H</text>
+    <text x="493" y="253.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">I</text>
+    <text x="508" y="253.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="304" y="238.5" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="478" y="238.3" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="304" y="223.5" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="478" y="223.3" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="304" y="208.5" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="478" y="208.3" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="304" y="193.5" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="478" y="193.3" text-anchor="middle" class="tpo-l" fill="#FF7068">K</text>
+    <text x="304" y="178.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="324" y="178.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="344" y="178.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="478" y="178.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="493" y="178.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="508" y="178.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="304" y="163.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="324" y="163.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="344" y="163.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="478" y="163.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="493" y="163.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="508" y="163.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="304" y="148.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="324" y="148.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="344" y="148.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="478" y="148.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">K</text>
+    <text x="493" y="148.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="508" y="148.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="324" y="133.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="344" y="133.5" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="478" y="133.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">L</text>
+    <text x="493" y="133.3" text-anchor="middle" class="tpo-l" fill="#C5CAD1">M</text>
+    <text x="324" y="118.5" text-anchor="middle" class="tpo-l" fill="#FF7068">L</text>
+    <text x="478" y="118.3" text-anchor="middle" class="tpo-l" fill="#FF7068">L</text>
+    <text x="324" y="103.5" text-anchor="middle" class="tpo-l" fill="#FF7068">L</text>
+    <text x="478" y="103.3" text-anchor="middle" class="tpo-l" fill="#FF7068">L</text>
+  </g>
+  <text x="625" y="268.3" class="tpo-g" fill="#A8A4FF">VAH</text>
+  <text x="625" y="328.3" class="tpo-g" fill="#A8A4FF">POC</text>
+  <text x="625" y="388.3" class="tpo-g" fill="#A8A4FF">VAL</text>
+  <path class="tpo-br" d="M 675,94 L 679,94 L 679,120 L 675,120" fill="none" stroke="#FF7068" stroke-width="1.5"/>
+  <text x="689" y="105" class="tpo-n" fill="#FF7068">Tail — excess</text>
+  <text x="689" y="120" class="tpo-n2">The auction ended here</text>
+  <path class="tpo-br" d="M 675,184 L 679,184 L 679,240 L 675,240" fill="none" stroke="#FF7068" stroke-width="1.5"/>
+  <text x="689" y="210" class="tpo-n" fill="#FF7068">Single prints</text>
+  <text x="689" y="225" class="tpo-n2">A fast, one-sided move</text>
+  <text x="689" y="397.5" class="tpo-n" fill="#F5B942">Poor low</text>
+  <text x="689" y="412.5" class="tpo-n2">Flat, no tail: unfinished</text>
+  <line x1="468" y1="408" x2="516" y2="408" stroke="#F5B942" stroke-width="1.6"/>
+  <text x="224" y="42" text-anchor="middle" class="tpo-t" fill="#3CCBB0">BY PERIOD</text>
+  <text x="224" y="64" text-anchor="middle" class="tpo-s">One column per 30 minutes</text>
+  <text x="530.5" y="42" text-anchor="middle" class="tpo-t" fill="#A8A4FF">PROFILE</text>
+  <text x="530.5" y="64" text-anchor="middle" class="tpo-s">Letters merged at each price</text>
+  <line x1="405.0" y1="84" x2="405.0" y2="407" stroke="#2D323A" stroke-width="1" stroke-dasharray="4 5"/>
+</svg>
+    </div>
+    <div class="img-caption">Market Profile — one session split by period, then merged into a profile</div>
+  </div>
+
+  <div class="content-body">
+    <div class="section-head">
+      <span class="tag-purple">Market Profile</span>
+      <h2>Time at price.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Time at Price (TPO)</h3>
+        <p>Market Profile splits the session into 30-minute periods and gives each one a letter. Every price traded during a period gets that period's letter. Stack the letters at each price and the shape of the day appears: where the market spent its time, and where it barely stopped.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 182" role="img" aria-label="Three 30-minute periods, each printed with its letter, merged into a profile" xmlns="http://www.w3.org/2000/svg">
+            <text x="118" y="38.5" class="ex-p" fill="#5E6670" text-anchor="end">101.75</text>
+            <text x="118" y="62.5" class="ex-p" fill="#5E6670" text-anchor="end">101.50</text>
+            <text x="118" y="86.5" class="ex-p" fill="#5E6670" text-anchor="end">101.25</text>
+            <text x="118" y="110.5" class="ex-p" fill="#5E6670" text-anchor="end">101.00</text>
+            <text x="118" y="134.5" class="ex-p" fill="#5E6670" text-anchor="end">100.75</text>
+            <text x="140" y="38.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="140" y="62.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="140" y="86.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="140" y="110.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="170" y="86.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="170" y="110.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="170" y="134.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="200" y="62.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="200" y="86.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="200" y="110.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <line x1="222" y1="82" x2="258" y2="82" stroke="#5E6670" stroke-width="1.4"/>
+            <line x1="258" y1="82" x2="253.5" y2="79.9" stroke="#5E6670" stroke-width="1.4"/>
+            <line x1="258" y1="82" x2="253.5" y2="84.1" stroke="#5E6670" stroke-width="1.4"/>
+            <text x="284" y="38.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="284" y="62.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="304" y="62.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="284" y="86.5" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="304" y="86.5" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="324" y="86.5" class="ex-n" fill="#A8A4FF" text-anchor="middle">C</text>
+            <text x="284" y="110.5" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="304" y="110.5" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="324" y="110.5" class="ex-n" fill="#A8A4FF" text-anchor="middle">C</text>
+            <text x="284" y="134.5" class="ex-n" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="170" y="168" class="ex-h" fill="#9AA1AB" text-anchor="middle">Three periods</text>
+            <text x="304" y="168" class="ex-h" fill="#9AA1AB" text-anchor="middle">Merged</text>
+          </svg>
+          <figcaption><b>Example:</b> each period's letter is printed at every price it traded. Merge the three columns and the profile appears: 101.00 and 101.25 traded in all three periods, 100.75 and 101.75 in only one.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Initial Balance</h3>
+        <p>The Initial Balance is the range of the first hour — the first two periods. It shows how far the early participants were willing to push price. When the market later breaks out of it and holds outside — a range extension — it usually means a bigger, longer-term player has stepped in.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 236" role="img" aria-label="The Initial Balance from periods A and B, and a range extension above it in period E" xmlns="http://www.w3.org/2000/svg">
+            <rect x="132" y="96" width="184" height="114" rx="4" fill="#A8A4FF" fill-opacity="0.10" stroke="#A8A4FF" stroke-opacity="0.45"/>
+            <text x="118" y="34" class="ex-p" fill="#5E6670" text-anchor="end">102.75</text>
+            <text x="118" y="53" class="ex-p" fill="#5E6670" text-anchor="end">102.50</text>
+            <text x="118" y="72" class="ex-p" fill="#5E6670" text-anchor="end">102.25</text>
+            <text x="118" y="91" class="ex-p" fill="#5E6670" text-anchor="end">102.00</text>
+            <text x="118" y="110" class="ex-p" fill="#5E6670" text-anchor="end">101.75</text>
+            <text x="118" y="129" class="ex-p" fill="#5E6670" text-anchor="end">101.50</text>
+            <text x="118" y="148" class="ex-p" fill="#5E6670" text-anchor="end">101.25</text>
+            <text x="118" y="167" class="ex-p" fill="#5E6670" text-anchor="end">101.00</text>
+            <text x="118" y="186" class="ex-p" fill="#5E6670" text-anchor="end">100.75</text>
+            <text x="118" y="205" class="ex-p" fill="#5E6670" text-anchor="end">100.50</text>
+            <text x="150" y="129" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="150" y="148" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="150" y="167" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="150" y="186" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="150" y="205" class="ex-n" fill="#A8A4FF" text-anchor="middle">A</text>
+            <text x="180" y="110" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="180" y="129" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="180" y="148" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="180" y="167" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="180" y="186" class="ex-n" fill="#A8A4FF" text-anchor="middle">B</text>
+            <text x="210" y="129" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="210" y="148" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="210" y="167" class="ex-n" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="240" y="110" class="ex-n" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="240" y="129" class="ex-n" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="240" y="148" class="ex-n" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="270" y="53" class="ex-n" fill="#3CCBB0" text-anchor="middle">E</text>
+            <text x="270" y="72" class="ex-n" fill="#3CCBB0" text-anchor="middle">E</text>
+            <text x="270" y="91" class="ex-n" fill="#3CCBB0" text-anchor="middle">E</text>
+            <text x="270" y="110" class="ex-n" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="270" y="129" class="ex-n" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="300" y="34" class="ex-n" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="300" y="53" class="ex-n" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="300" y="72" class="ex-n" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="300" y="91" class="ex-n" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="330" y="151" class="ex-k" fill="#A8A4FF" text-anchor="start">Initial Balance</text>
+            <text x="330" y="169" class="ex-l" fill="#9AA1AB" text-anchor="start">100.50 – 101.75</text>
+            <text x="330" y="65.5" class="ex-k" fill="#3CCBB0" text-anchor="start">Range extension</text>
+            <text x="330" y="83.5" class="ex-l" fill="#9AA1AB" text-anchor="start">in period E</text>
+          </svg>
+          <figcaption><b>Example:</b> the first hour, periods A and B, sets the Initial Balance from 100.50 to 101.75. In period E price breaks above it and keeps going: a range extension up, usually a sign that a longer-term buyer has stepped in.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Value Area &amp; POC in Time</h3>
+        <p>The same levels as in Volume Profile, measured in time: the POC is the price with the most letters, and the Value Area holds about 70% of them. Where today's value sits compared with yesterday's shows who is in control — higher value favors buyers, lower value favors sellers, overlapping value means balance.</p>
+        <figure class="ex">
+          <table><thead><tr><th class="num">Price</th><th class="num">TPOs</th><th>Added in step</th></tr></thead><tbody><tr class=""><td class="num">102.00</td><td class="num">2</td><td></td></tr><tr class="va"><td class="num">101.75</td><td class="num">4</td><td>3</td></tr><tr class="va"><td class="num">101.50</td><td class="num">6</td><td>3</td></tr><tr class="va"><td class="num">101.25</td><td class="num">8</td><td>1 · POC</td></tr><tr class="va"><td class="num">101.00</td><td class="num">7</td><td>2</td></tr><tr class="va"><td class="num">100.75</td><td class="num">5</td><td>2</td></tr><tr class=""><td class="num">100.50</td><td class="num">3</td><td></td></tr><tr class=""><td class="num">100.25</td><td class="num">1</td><td></td></tr></tbody></table>
+          <figcaption><b>Example:</b> 36 TPOs in total, so the value area needs about 70%, roughly 25. Start at the POC (8). Compare the two prices above it (6 + 4 = 10) with the two below (7 + 5 = 12) and add the bigger pair: 20. Then compare again (10 above, 3 + 1 = 4 below) and add the pair above: 30. That passes 25, so the value area runs from 100.75 (VAL) to 101.75 (VAH).</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Single Prints &amp; Tails</h3>
+        <p>Single prints are prices traded in only one period — the trace of a fast, one-sided move. Inside the profile they mark a thin area the market often comes back to test. At the extremes of the day they form tails: excess, the sign that the other side responded strongly and ended the auction there.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 230" role="img" aria-label="Single prints in the middle of a profile and a tail at its high" xmlns="http://www.w3.org/2000/svg">
+            <text x="140" y="24" class="ex-p" fill="#5E6670" text-anchor="end">103.00</text>
+            <text x="158.5" y="24" class="ex-c" fill="#3CCBB0" text-anchor="middle">F</text>
+            <text x="140" y="43" class="ex-p" fill="#5E6670" text-anchor="end">102.75</text>
+            <text x="158.5" y="43" class="ex-c" fill="#3CCBB0" text-anchor="middle">F</text>
+            <text x="140" y="62" class="ex-p" fill="#5E6670" text-anchor="end">102.50</text>
+            <text x="158.5" y="62" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="175.5" y="62" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="192.5" y="62" class="ex-c" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="140" y="81" class="ex-p" fill="#5E6670" text-anchor="end">102.25</text>
+            <text x="158.5" y="81" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="175.5" y="81" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="192.5" y="81" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="209.5" y="81" class="ex-c" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="140" y="100" class="ex-p" fill="#5E6670" text-anchor="end">102.00</text>
+            <text x="158.5" y="100" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="175.5" y="100" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="192.5" y="100" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="140" y="119" class="ex-p" fill="#5E6670" text-anchor="end">101.75</text>
+            <text x="158.5" y="119" class="ex-c" fill="#A8A4FF" text-anchor="middle">C</text>
+            <text x="140" y="138" class="ex-p" fill="#5E6670" text-anchor="end">101.50</text>
+            <text x="158.5" y="138" class="ex-c" fill="#A8A4FF" text-anchor="middle">C</text>
+            <text x="140" y="157" class="ex-p" fill="#5E6670" text-anchor="end">101.25</text>
+            <text x="158.5" y="157" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="175.5" y="157" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="192.5" y="157" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="140" y="176" class="ex-p" fill="#5E6670" text-anchor="end">101.00</text>
+            <text x="158.5" y="176" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="175.5" y="176" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="140" y="195" class="ex-p" fill="#5E6670" text-anchor="end">100.75</text>
+            <text x="158.5" y="195" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="175.5" y="195" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="140" y="214" class="ex-p" fill="#5E6670" text-anchor="end">100.50</text>
+            <text x="158.5" y="214" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <rect x="146" y="106" width="24" height="36" rx="5" fill="none" stroke="#A8A4FF" stroke-width="1.5"/>
+            <rect x="146" y="11" width="24" height="36" rx="5" fill="none" stroke="#3CCBB0" stroke-width="1.5"/>
+            <text x="250" y="33" class="ex-k" fill="#3CCBB0" text-anchor="start">Tail</text>
+            <text x="250" y="51" class="ex-l" fill="#9AA1AB" text-anchor="start">only F up here</text>
+            <text x="250" y="128" class="ex-k" fill="#A8A4FF" text-anchor="start">Single prints</text>
+            <text x="250" y="146" class="ex-l" fill="#9AA1AB" text-anchor="start">only C traded here</text>
+            <line x1="178" y1="124" x2="240" y2="124" stroke="#A8A4FF" stroke-width="1.1" stroke-opacity="0.6"/>
+            <line x1="178" y1="29" x2="240" y2="29" stroke="#3CCBB0" stroke-width="1.1" stroke-opacity="0.6"/>
+          </svg>
+          <figcaption><b>Example:</b> period C moved straight from 101.25 to 102.25, so 101.50 and 101.75 traded in that one period only: single prints, a thin area price often comes back to test. At the top, only period F traded 102.75 and 103.00 before sellers turned it: a tail.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Poor Highs &amp; Lows</h3>
+        <p>A high or low without a tail — flat, with several letters at the same extreme — means the auction there isn't finished. Poor highs and lows tend to be revisited, which makes them useful reference points and targets.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 186" role="img" aria-label="A high that ends in a tail against a poor high where several periods stopped at the same price" xmlns="http://www.w3.org/2000/svg">
+            <text x="72" y="29.5" class="ex-p" fill="#5E6670" text-anchor="end">102.50</text>
+            <text x="90.5" y="29.5" class="ex-c" fill="#3CCBB0" text-anchor="middle">E</text>
+            <text x="72" y="51.5" class="ex-p" fill="#5E6670" text-anchor="end">102.25</text>
+            <text x="90.5" y="51.5" class="ex-c" fill="#3CCBB0" text-anchor="middle">E</text>
+            <text x="72" y="73.5" class="ex-p" fill="#5E6670" text-anchor="end">102.00</text>
+            <text x="90.5" y="73.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="107.5" y="73.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="124.5" y="73.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="72" y="95.5" class="ex-p" fill="#5E6670" text-anchor="end">101.75</text>
+            <text x="90.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="107.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="124.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="141.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="72" y="117.5" class="ex-p" fill="#5E6670" text-anchor="end">101.50</text>
+            <text x="90.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="107.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="124.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="141.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="158.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="288" y="29.5" class="ex-p" fill="#5E6670" text-anchor="end">102.50</text>
+            <text x="288" y="51.5" class="ex-p" fill="#5E6670" text-anchor="end">102.25</text>
+            <text x="288" y="73.5" class="ex-p" fill="#5E6670" text-anchor="end">102.00</text>
+            <text x="306.5" y="73.5" class="ex-c" fill="#FF7068" text-anchor="middle">B</text>
+            <text x="323.5" y="73.5" class="ex-c" fill="#FF7068" text-anchor="middle">C</text>
+            <text x="340.5" y="73.5" class="ex-c" fill="#FF7068" text-anchor="middle">E</text>
+            <text x="357.5" y="73.5" class="ex-c" fill="#FF7068" text-anchor="middle">F</text>
+            <text x="288" y="95.5" class="ex-p" fill="#5E6670" text-anchor="end">101.75</text>
+            <text x="306.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="323.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="340.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="357.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="374.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="391.5" y="95.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">F</text>
+            <text x="288" y="117.5" class="ex-p" fill="#5E6670" text-anchor="end">101.50</text>
+            <text x="306.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">A</text>
+            <text x="323.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">B</text>
+            <text x="340.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">C</text>
+            <text x="357.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">D</text>
+            <text x="374.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">E</text>
+            <text x="391.5" y="117.5" class="ex-c" fill="#C5CAD1" text-anchor="middle">F</text>
+            <rect x="294" y="60" width="76" height="18" rx="5" fill="none" stroke="#FF7068" stroke-width="1.5"/>
+            <text x="120" y="150" class="ex-k" fill="#3CCBB0" text-anchor="middle">Tail: auction finished</text>
+            <text x="350" y="150" class="ex-k" fill="#FF7068" text-anchor="middle">Flat top: poor high</text>
+          </svg>
+          <figcaption><b>Example:</b> left, the high ends in a tail: sellers responded strongly and the auction finished. Right, four different periods stopped at exactly 102.00 with no tail: a poor high. The auction there isn't finished, and price tends to come back to it.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Profile Shapes</h3>
+        <p>The shape of the profile tells the story of the session. A D shape is balance: two-sided trade around a central value. A P shape — thin at the bottom, wide at the top — often comes from short covering. A b shape is the opposite: long liquidation, with value building near the lows.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-img-block anchor" id="pf-vp">
+    <div class="diagram-block">
+      <svg width="100%" viewBox="0 0 876 460" role="img" aria-labelledby="vpDiagTitle vpDiagDesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="vpDiagTitle">Volume Profile: POC, Value Area, HVN and LVN</title>
+        <desc id="vpDiagDesc">A trading session with its volume profile. Most volume builds around the Point of Control inside the value area (70% of volume). A high volume node marks where price slowed down earlier in the session, and a low volume node marks where price moved through fast.</desc>
+        <style>
+          .vp-h { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.14em; fill: #7F8792; }
+          .vp-n { font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 600; }
+          .vp-g { font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; }
+          @media (max-width: 600px) { .vp-g { font-size: 19px; } .vp-h, .vp-n { display: none; } }
+        </style>
+        <line x1="52" y1="100" x2="788" y2="100" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="144" x2="788" y2="144" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="188" x2="788" y2="188" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="232" x2="788" y2="232" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="276" x2="788" y2="276" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="320" x2="788" y2="320" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="364" x2="788" y2="364" stroke="#20242A" stroke-width="1"/>
+        <line x1="52" y1="408" x2="788" y2="408" stroke="#20242A" stroke-width="1"/>
+        <line x1="644" y1="60" x2="644" y2="438" stroke="#2D323A" stroke-width="1"/>
+        <rect x="52" y="133.7" width="736" height="88" fill="#6E66F0" fill-opacity="0.13"/>
+        <line x1="52" y1="133.7" x2="788" y2="133.7" stroke="#6E66F0" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 4"/>
+        <line x1="52" y1="221.7" x2="788" y2="221.7" stroke="#6E66F0" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 4"/>
+        <line x1="52" y1="377.2" x2="788" y2="377.2" stroke="#0E7F6C" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 4"/>
+        <line x1="52" y1="330.3" x2="788" y2="330.3" stroke="#D63A40" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 4"/>
+        <g>
+          <rect x="652" y="415.8" width="1.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="410" width="4.4" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="404.1" width="14.1" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="398.2" width="9.7" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="392.4" width="20.2" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="386.5" width="29.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="380.6" width="25.4" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="374.8" width="33.1" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="368.9" width="24.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="363" width="28.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="357.2" width="8.2" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="351.3" width="2.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="345.4" width="1.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="339.6" width="1.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="333.7" width="1.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="327.8" width="1.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="322" width="1.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="316.1" width="2.9" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="310.2" width="2.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="304.4" width="2.4" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="298.5" width="2.4" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="292.6" width="2.4" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="286.8" width="2.4" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="280.9" width="2.7" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="275" width="3.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="269.2" width="2.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="263.3" width="2.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="257.4" width="2.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="251.6" width="2.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="245.7" width="3.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="239.8" width="4.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="234" width="3.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="228.1" width="5.2" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="222.2" width="16.8" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="216.4" width="33.6" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="210.5" width="52" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="204.6" width="41.2" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="198.8" width="29.7" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="192.9" width="47.8" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="187" width="97.8" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="181.2" width="119.1" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="175.3" width="136" height="4.9" fill="#6E66F0" fill-opacity="0.95"/>
+          <rect x="652" y="169.4" width="102.3" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="163.6" width="83.8" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="157.7" width="64.1" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="151.8" width="41.8" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="146" width="31.9" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="140.1" width="20.4" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="134.2" width="19.8" height="4.9" fill="#6E66F0" fill-opacity="0.42"/>
+          <rect x="652" y="128.4" width="32" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="122.5" width="29.6" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="116.6" width="23.9" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="110.8" width="19" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="104.9" width="3.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="99" width="1.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="93.2" width="1.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+          <rect x="652" y="87.3" width="1.5" height="4.9" fill="#6E66F0" fill-opacity="0.22"/>
+        </g>
+        <line x1="52" y1="177.7" x2="788" y2="177.7" stroke="#6E66F0" stroke-width="1.6"/>
+        <g>
+          <line x1="55.6" y1="371" x2="55.6" y2="378.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="53.4" y="374.3" width="4.5" height="3" fill="#D0D5DB"/>
+          <line x1="62.9" y1="375.8" x2="62.9" y2="381.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="60.6" y="377.3" width="4.5" height="2.8" fill="#D0D5DB"/>
+          <line x1="70.1" y1="364.6" x2="70.1" y2="382.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="67.9" y="366.2" width="4.5" height="13.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="77.4" y1="364.6" x2="77.4" y2="369.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="75.1" y="366.2" width="4.5" height="1.2" fill="#D0D5DB"/>
+          <line x1="84.6" y1="355.2" x2="84.6" y2="394.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="82.4" y="366.4" width="4.5" height="22.2" fill="#D0D5DB"/>
+          <line x1="91.9" y1="376.4" x2="91.9" y2="393.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="89.6" y="388.6" width="4.5" height="1.2" fill="#D0D5DB"/>
+          <line x1="99.1" y1="379" x2="99.1" y2="394.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="96.9" y="381.5" width="4.5" height="8.3" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="106.4" y1="351.2" x2="106.4" y2="386" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="104.1" y="359.2" width="4.5" height="22.3" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="113.6" y1="358.5" x2="113.6" y2="371.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="111.4" y="359.2" width="4.5" height="8.6" fill="#D0D5DB"/>
+          <line x1="120.9" y1="361.8" x2="120.9" y2="370.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="118.6" y="366.8" width="4.5" height="1.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="128.1" y1="365.2" x2="128.1" y2="381.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="125.9" y="366.8" width="4.5" height="11.7" fill="#D0D5DB"/>
+          <line x1="135.4" y1="371.5" x2="135.4" y2="398.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="133.1" y="378.5" width="4.5" height="16.2" fill="#D0D5DB"/>
+          <line x1="142.6" y1="384.6" x2="142.6" y2="397.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="140.4" y="389.8" width="4.5" height="4.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="149.9" y1="385.7" x2="149.9" y2="393.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="147.6" y="385.9" width="4.5" height="3.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="157.1" y1="363.2" x2="157.1" y2="386.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="154.9" y="365.5" width="4.5" height="20.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="164.4" y1="361.6" x2="164.4" y2="392.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="162.1" y="365.5" width="4.5" height="17.9" fill="#D0D5DB"/>
+          <line x1="171.6" y1="379.9" x2="171.6" y2="400.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="169.4" y="383.4" width="4.5" height="8.6" fill="#D0D5DB"/>
+          <line x1="178.9" y1="390.8" x2="178.9" y2="411.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="176.6" y="392" width="4.5" height="17.5" fill="#D0D5DB"/>
+          <line x1="186.1" y1="393.2" x2="186.1" y2="411.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="183.9" y="409.5" width="4.5" height="1.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="193.4" y1="406.9" x2="193.4" y2="410.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="191.1" y="407.5" width="4.5" height="1.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="200.6" y1="391.9" x2="200.6" y2="416.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="198.4" y="394.7" width="4.5" height="12.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="207.9" y1="381.2" x2="207.9" y2="401.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="205.6" y="381.3" width="4.5" height="13.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="215.1" y1="314.8" x2="215.1" y2="382.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="212.9" y="319" width="4.5" height="62.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="222.4" y1="275.9" x2="222.4" y2="320.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="220.1" y="277.8" width="4.5" height="41.3" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="229.6" y1="239.7" x2="229.6" y2="281.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="227.4" y="246.4" width="4.5" height="31.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="236.9" y1="218.2" x2="236.9" y2="248.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="234.6" y="218.5" width="4.5" height="27.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="244.1" y1="212.8" x2="244.1" y2="228.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="241.9" y="216.7" width="4.5" height="1.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="251.4" y1="181.9" x2="251.4" y2="226.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="249.1" y="203.1" width="4.5" height="13.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="258.6" y1="201.9" x2="258.6" y2="218.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="256.4" y="203.1" width="4.5" height="14.2" fill="#D0D5DB"/>
+          <line x1="265.9" y1="205.7" x2="265.9" y2="228.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="263.6" y="209.3" width="4.5" height="8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="273.1" y1="203.4" x2="273.1" y2="222.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="270.9" y="209.3" width="4.5" height="2.4" fill="#D0D5DB"/>
+          <line x1="280.4" y1="178.7" x2="280.4" y2="214.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="278.1" y="184.6" width="4.5" height="27.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="287.6" y1="179.1" x2="287.6" y2="190" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="285.4" y="181.7" width="4.5" height="2.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="294.9" y1="174.9" x2="294.9" y2="183.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="292.6" y="176.3" width="4.5" height="5.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="302.1" y1="172.8" x2="302.1" y2="179.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="299.9" y="176.3" width="4.5" height="3.3" fill="#D0D5DB"/>
+          <line x1="309.4" y1="145.3" x2="309.4" y2="192.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="307.1" y="158.4" width="4.5" height="21.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="316.6" y1="156.1" x2="316.6" y2="181.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="314.4" y="158.4" width="4.5" height="19.5" fill="#D0D5DB"/>
+          <line x1="323.9" y1="167.5" x2="323.9" y2="195.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="321.6" y="169.2" width="4.5" height="8.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="331.1" y1="120.4" x2="331.1" y2="174.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="328.9" y="123.8" width="4.5" height="45.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="338.4" y1="112.4" x2="338.4" y2="134.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="336.1" y="123.8" width="4.5" height="9.1" fill="#D0D5DB"/>
+          <line x1="345.6" y1="109.5" x2="345.6" y2="133.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="343.4" y="120.5" width="4.5" height="12.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="352.9" y1="110.2" x2="352.9" y2="131.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="350.6" y="111.8" width="4.5" height="8.7" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="360.1" y1="105.9" x2="360.1" y2="138" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="357.9" y="111.8" width="4.5" height="16" fill="#D0D5DB"/>
+          <line x1="367.4" y1="121.8" x2="367.4" y2="197.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="365.1" y="127.8" width="4.5" height="53.7" fill="#D0D5DB"/>
+          <line x1="374.6" y1="161.8" x2="374.6" y2="182.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="372.4" y="173" width="4.5" height="8.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="381.9" y1="164.8" x2="381.9" y2="180.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="379.6" y="166.2" width="4.5" height="6.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="389.1" y1="143" x2="389.1" y2="192" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="386.9" y="145.8" width="4.5" height="20.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="396.4" y1="141.4" x2="396.4" y2="173.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="394.1" y="145.8" width="4.5" height="22.7" fill="#D0D5DB"/>
+          <line x1="403.6" y1="156.1" x2="403.6" y2="182.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="401.4" y="162.1" width="4.5" height="6.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="410.9" y1="148.5" x2="410.9" y2="189.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="408.6" y="162.1" width="4.5" height="25.5" fill="#D0D5DB"/>
+          <line x1="418.1" y1="151.6" x2="418.1" y2="201.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="415.9" y="158.6" width="4.5" height="29" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="425.4" y1="152.8" x2="425.4" y2="175.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="423.1" y="158.6" width="4.5" height="16.2" fill="#D0D5DB"/>
+          <line x1="432.6" y1="160.1" x2="432.6" y2="195.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="430.4" y="174.8" width="4.5" height="11.8" fill="#D0D5DB"/>
+          <line x1="439.9" y1="169" x2="439.9" y2="191.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="437.6" y="183.3" width="4.5" height="3.3" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="447.1" y1="166.6" x2="447.1" y2="197.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="444.9" y="170.5" width="4.5" height="12.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="454.4" y1="158.3" x2="454.4" y2="208.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="452.1" y="170.5" width="4.5" height="15" fill="#D0D5DB"/>
+          <line x1="461.6" y1="176" x2="461.6" y2="193.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="459.4" y="185.5" width="4.5" height="6.9" fill="#D0D5DB"/>
+          <line x1="468.9" y1="170.1" x2="468.9" y2="195.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="466.6" y="174.8" width="4.5" height="17.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="476.1" y1="90.7" x2="476.1" y2="198.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="473.9" y="174.8" width="4.5" height="20.5" fill="#D0D5DB"/>
+          <line x1="483.4" y1="178" x2="483.4" y2="204.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="481.1" y="184.7" width="4.5" height="10.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="490.6" y1="177.1" x2="490.6" y2="214.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="488.4" y="184.7" width="4.5" height="26.6" fill="#D0D5DB"/>
+          <line x1="497.9" y1="208.3" x2="497.9" y2="218" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="495.6" y="210.2" width="4.5" height="1.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="505.1" y1="189.8" x2="505.1" y2="224.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="502.9" y="199.6" width="4.5" height="10.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="512.4" y1="149.9" x2="512.4" y2="202.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="510.1" y="161.9" width="4.5" height="37.7" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="519.6" y1="151.9" x2="519.6" y2="207" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="517.4" y="161.9" width="4.5" height="33.5" fill="#D0D5DB"/>
+          <line x1="526.9" y1="177.2" x2="526.9" y2="196.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="524.6" y="187.2" width="4.5" height="8.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="534.1" y1="148.7" x2="534.1" y2="192.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="531.9" y="149.1" width="4.5" height="38.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="541.4" y1="125.5" x2="541.4" y2="152" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="539.1" y="133.3" width="4.5" height="15.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="548.6" y1="127.7" x2="548.6" y2="177" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="546.4" y="133.3" width="4.5" height="34.2" fill="#D0D5DB"/>
+          <line x1="555.9" y1="148.6" x2="555.9" y2="183.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="553.6" y="151.3" width="4.5" height="16.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="563.1" y1="145.3" x2="563.1" y2="188.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="560.9" y="151.3" width="4.5" height="28.8" fill="#D0D5DB"/>
+          <line x1="570.4" y1="168.9" x2="570.4" y2="185.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="568.1" y="180.1" width="4.5" height="4.9" fill="#D0D5DB"/>
+          <line x1="577.6" y1="181.6" x2="577.6" y2="221.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="575.4" y="185" width="4.5" height="14.6" fill="#D0D5DB"/>
+          <line x1="584.9" y1="168.6" x2="584.9" y2="215.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="582.6" y="184.6" width="4.5" height="15.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="592.1" y1="179.4" x2="592.1" y2="194.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="589.9" y="184.6" width="4.5" height="7.8" fill="#D0D5DB"/>
+          <line x1="599.4" y1="181" x2="599.4" y2="193.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="597.1" y="183.2" width="4.5" height="9.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="606.6" y1="154.8" x2="606.6" y2="185.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="604.4" y="158.7" width="4.5" height="24.5" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="613.9" y1="156.9" x2="613.9" y2="188.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="611.6" y="158.7" width="4.5" height="21.4" fill="#D0D5DB"/>
+          <line x1="621.1" y1="140.1" x2="621.1" y2="182.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="618.9" y="150.5" width="4.5" height="29.7" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="628.4" y1="115" x2="628.4" y2="151.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="626.1" y="127.6" width="4.5" height="22.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+        </g>
+        <text x="720.0" y="52" text-anchor="middle" class="vp-h">VOLUME AT PRICE</text>
+        <text x="56" y="125.7" class="vp-n" fill="#A8A4FF">Value Area · 70% of volume</text>
+        <text x="634" y="323.3" text-anchor="end" class="vp-n" fill="#FF7068">Thin volume — price moved through fast</text>
+        <text x="634" y="370.2" text-anchor="end" class="vp-n" fill="#3CCBB0">Thick volume — price slowed down</text>
+        <text x="798" y="137.7" class="vp-g" fill="#A8A4FF">VAH</text>
+        <text x="798" y="181.7" class="vp-g" fill="#A8A4FF">POC</text>
+        <text x="798" y="225.7" class="vp-g" fill="#A8A4FF">VAL</text>
+        <text x="798" y="334.3" class="vp-g" fill="#FF7068">LVN</text>
+        <text x="798" y="381.2" class="vp-g" fill="#3CCBB0">HVN</text>
+      </svg>
+    </div>
+    <div class="img-caption">Volume Profile — POC, Value Area, HVN &amp; LVN</div>
+  </div>
+
+  <div class="content-body">
+    <div class="section-head">
+      <span class="tag-purple">Volume Profile</span>
+      <h2>Volume at price.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Market Profile vs. Volume Profile</h3>
+        <p>Both map value. Market Profile measures how long the market spent at each price; Volume Profile measures how much actually traded there. Most of the time they agree — and when they don't, the difference is information in itself.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 236" role="img" aria-label="Time and volume at the same prices: mostly in agreement, with two clear differences" xmlns="http://www.w3.org/2000/svg">
+            <text x="70" y="18" class="ex-h" fill="#9AA1AB" text-anchor="start">TIME (TPOs)</text>
+            <text x="270" y="18" class="ex-h" fill="#9AA1AB" text-anchor="start">VOLUME</text>
+            <text x="62" y="44.5" class="ex-p" fill="#5E6670" text-anchor="end">102.25</text>
+            <rect x="70" y="33" width="37.1" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="33" width="30" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <text x="62" y="64.5" class="ex-p" fill="#5E6670" text-anchor="end">102.00</text>
+            <rect x="70" y="53" width="74.3" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="53" width="70" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <text x="62" y="84.5" class="ex-p" fill="#5E6670" text-anchor="end">101.75</text>
+            <rect x="70" y="73" width="130" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.75"/>
+            <rect x="270" y="73" width="45" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.75"/>
+            <text x="62" y="104.5" class="ex-p" fill="#5E6670" text-anchor="end">101.50</text>
+            <rect x="70" y="93" width="111.4" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="93" width="110" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <text x="62" y="124.5" class="ex-p" fill="#5E6670" text-anchor="end">101.25</text>
+            <rect x="70" y="113" width="111.4" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="113" width="130" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <text x="62" y="144.5" class="ex-p" fill="#5E6670" text-anchor="end">101.00</text>
+            <rect x="70" y="133" width="92.9" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="133" width="100" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <text x="62" y="164.5" class="ex-p" fill="#5E6670" text-anchor="end">100.75</text>
+            <rect x="70" y="153" width="55.7" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="153" width="60" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <text x="62" y="184.5" class="ex-p" fill="#5E6670" text-anchor="end">100.50</text>
+            <rect x="70" y="173" width="37.1" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.75"/>
+            <rect x="270" y="173" width="150" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.75"/>
+            <text x="62" y="204.5" class="ex-p" fill="#5E6670" text-anchor="end">100.25</text>
+            <rect x="70" y="193" width="18.6" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="270" y="193" width="20" height="14" rx="2" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="66" y="70" width="362" height="20" rx="5" fill="none" stroke="#3CCBB0" stroke-width="1.5"/>
+            <rect x="66" y="170" width="362" height="20" rx="5" fill="none" stroke="#FF7068" stroke-width="1.5"/>
+            <text x="232" y="84.5" class="ex-k" fill="#3CCBB0" text-anchor="middle">a</text>
+            <text x="232" y="184.5" class="ex-k" fill="#FF7068" text-anchor="middle">b</text>
+          </svg>
+          <figcaption><b>Example:</b> the two profiles mostly agree, but not everywhere. <b>a</b>: at 101.75 the market spent seven periods but traded little, slow and quiet trade. <b>b</b>: at 100.50 it spent only two periods but traded the most volume of the day, a short burst of heavy activity. Each difference is part of the story.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Point of Control (POC)</h3>
+        <p>The price level with the highest traded volume in the session. Think of it as the market's fairest price — the level both buyers and sellers agreed on the most. During low-activity periods, price gravitates back to the POC. When price moves away and doesn't return, a new trend is developing.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 204" role="img" aria-label="Price drifts back to the POC in the quiet middle of the session, then leaves it for good" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="104" x2="446" y2="104" stroke="#A8A4FF" stroke-width="1.6"/>
+            <text x="446" y="122" class="ex-h" fill="#A8A4FF" text-anchor="end">POC</text>
+            <polyline points="20,120 44,84 70,130 96,78 122,126 150,92 176,112 202,98 228,108 252,101 276,104 298,88 322,70 348,58 372,40 398,48 422,30 446,26" fill="none" stroke="#ECEEF1" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <rect x="176" y="86" width="104" height="36" rx="18" fill="none" stroke="#A8A4FF" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <text x="228" y="146" class="ex-l" fill="#9AA1AB" text-anchor="middle">quiet midday:</text>
+            <text x="228" y="164" class="ex-l" fill="#9AA1AB" text-anchor="middle">back to the POC</text>
+            <text x="446" y="60" class="ex-l" fill="#3CCBB0" text-anchor="end">leaves and</text>
+            <text x="446" y="78" class="ex-l" fill="#3CCBB0" text-anchor="end">doesn't return</text>
+          </svg>
+          <figcaption><b>Example:</b> in the quiet middle of the session, price drifts back to the POC, the price both sides agreed on most. In the afternoon it leaves and never comes back: value is starting to move.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Value Area — VAH &amp; VAL</h3>
+        <p>The price range containing 70% of the session's total volume. The Value Area High (VAH) and Low (VAL) are my most important daily levels. A move out of value either gets rejected back in, or — when it holds — signals that a new value area is forming at a different price.</p>
+        <p class="ex-note"><b>For example:</b> if a session traded 100,000 contracts, the value area is the range around the POC where about 70,000 of them traded. Its top is the VAH and its bottom the VAL.</p>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>High Volume Nodes (HVN)</h3>
+        <p>Dense areas of the profile where a large amount of volume was traded. Price moves slowly through HVNs — both sides were comfortable here. I use them as targets when I'm in a trade, because I know price will slow down and consolidate when it reaches them.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 212" role="img" aria-label="Price slows down and rotates once it reaches a high volume node" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="38.3" width="428" height="62.4" rx="3" fill="#A8A4FF" fill-opacity="0.08"/>
+            <rect x="439.4" y="189.8" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="183.3" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="176.7" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="170.1" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="163.5" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="157" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="150.4" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="143.8" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.4" y="137.3" width="8.6" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.3" y="130.7" width="8.7" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439.1" y="124.1" width="8.9" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="438.5" y="117.5" width="9.5" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="436.9" y="111" width="11.1" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="433.2" y="104.4" width="14.8" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="426" y="97.8" width="22" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="414.5" y="91.3" width="33.5" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="399" y="84.7" width="49" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="382.2" y="78.1" width="65.8" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="369" y="71.5" width="79" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="364" y="65" width="84" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="369" y="58.4" width="79" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="382.2" y="51.8" width="65.8" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="399" y="45.3" width="49" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="414.5" y="38.7" width="33.5" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="426" y="32.1" width="22" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="433.2" y="25.5" width="14.8" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="436.9" y="19" width="11.1" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="438.5" y="12.4" width="9.5" height="5.8" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <line x1="39.6" y1="159.9" x2="39.6" y2="189.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="30.9" y="163.1" width="17.5" height="19.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="70.8" y1="136.9" x2="70.8" y2="166.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="62.1" y="140.1" width="17.5" height="23" rx="1.5" fill="#0E7F6C"/>
+            <line x1="102" y1="110.6" x2="102" y2="143.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="93.3" y="113.9" width="17.5" height="26.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="133.2" y1="87.6" x2="133.2" y2="117.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="124.5" y="90.9" width="17.5" height="23" rx="1.5" fill="#0E7F6C"/>
+            <line x1="164.4" y1="77.7" x2="164.4" y2="97.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="155.7" y="84.3" width="17.5" height="6.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="195.6" y1="71.1" x2="195.6" y2="90.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="186.9" y="84.3" width="17.5" height="3.3" rx="1.5" fill="#D63A40"/>
+            <line x1="226.8" y1="67.9" x2="226.8" y2="90.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="218.1" y="71.1" width="17.5" height="16.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="258" y1="61.3" x2="258" y2="81" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="249.3" y="71.1" width="17.5" height="6.6" rx="1.5" fill="#D63A40"/>
+            <line x1="289.2" y1="64.6" x2="289.2" y2="84.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="280.5" y="67.9" width="17.5" height="9.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="320.4" y1="58" x2="320.4" y2="77.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="311.7" y="67.9" width="17.5" height="6.6" rx="1.5" fill="#D63A40"/>
+            <text x="24" y="30.3" class="ex-h" fill="#A8A4FF" text-anchor="start">HVN</text>
+            <text x="24" y="207" class="ex-l" fill="#9AA1AB" text-anchor="start">full candles on the way up</text>
+            <text x="336" y="30.3" class="ex-l" fill="#9AA1AB" text-anchor="end">small candles: it slows down</text>
+          </svg>
+          <figcaption><b>Example:</b> price rallies with full candles until it reaches the high volume node between 100.85 and 101.80. Inside it, the candles shrink and price rotates: both sides were comfortable trading here, so it's a natural target and a place where moves slow down.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Low Volume Nodes (LVN)</h3>
+        <p>The thin areas of the profile — "air pockets" where price moved through quickly and barely traded. When price enters an LVN it tends to move fast. I use these to set realistic targets and understand how far a move can travel before hitting real resistance.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 212" role="img" aria-label="Price moves fast through a low volume node to the next high volume node" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="64.1" width="428" height="55.2" rx="3" fill="#3CCBB0" fill-opacity="0.07"/>
+            <rect x="436.9" y="190.3" width="11.1" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="433.2" y="184.1" width="14.8" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="426" y="178" width="22" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="414.5" y="171.9" width="33.5" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="399" y="165.7" width="49" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="382.2" y="159.6" width="65.8" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="369" y="153.5" width="79" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="364" y="147.3" width="84" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="369" y="141.2" width="79" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="382.2" y="135.1" width="65.8" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="399" y="128.9" width="49" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="414.5" y="122.8" width="33.5" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="426" y="116.7" width="22" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="433.2" y="110.5" width="14.8" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="436.9" y="104.4" width="11.1" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="438.5" y="98.3" width="9.5" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439" y="92.1" width="9" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="439" y="86" width="9" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="438.4" y="79.9" width="9.6" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="436.4" y="73.7" width="11.6" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="431.7" y="67.6" width="16.3" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="422.7" y="61.5" width="25.3" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="408.7" y="55.3" width="39.3" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="392.1" y="49.2" width="55.9" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="378.1" y="43.1" width="69.9" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="372.6" y="36.9" width="75.4" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="378.1" y="30.8" width="69.9" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="392.1" y="24.7" width="55.9" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="408.7" y="18.5" width="39.3" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <rect x="422.7" y="12.4" width="25.3" height="5.3" rx="1" fill="#A8A4FF" fill-opacity="0.4"/>
+            <line x1="41.3" y1="143.9" x2="41.3" y2="168.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="31.6" y="150" width="19.4" height="9.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="76" y1="140.8" x2="76" y2="162.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="66.3" y="150" width="19.4" height="6.1" rx="1.5" fill="#D63A40"/>
+            <line x1="110.7" y1="137.7" x2="110.7" y2="159.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="101" y="140.8" width="19.4" height="15.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="145.3" y1="119.3" x2="145.3" y2="143.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="135.6" y="122.4" width="19.4" height="18.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="180" y1="85.6" x2="180" y2="125.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="170.3" y="88.7" width="19.4" height="33.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="214.7" y1="51.9" x2="214.7" y2="91.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="205" y="54.9" width="19.4" height="33.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="249.3" y1="39.6" x2="249.3" y2="61.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="239.6" y="48.8" width="19.4" height="6.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="284" y1="36.5" x2="284" y2="54.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="274.3" y="42.7" width="19.4" height="6.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="318.7" y1="33.5" x2="318.7" y2="51.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="309" y="42.7" width="19.4" height="3.1" rx="1.5" fill="#D63A40"/>
+            <text x="24" y="56.1" class="ex-h" fill="#3CCBB0" text-anchor="start">LVN</text>
+            <text x="24" y="26" class="ex-l" fill="#9AA1AB" text-anchor="start">two big candles through the thin area</text>
+          </svg>
+          <figcaption><b>Example:</b> once price gets above the node at 101.80, it enters the thin area between 101.85 and 102.75 and crosses it in two big candles, until it reaches the next high volume node around 103.00 and slows down again.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="pf-daily">
+    <div class="section-head">
+      <span class="tag-purple">Day to day</span>
+      <h2>From yesterday's value to today's map.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Value Migration</h3>
+        <p>Compare where value is today with where it was yesterday. Value higher than yesterday's, with little overlap, means buyers are in control and the market is accepting higher prices; value lower means sellers are. Value overlapping yesterday's means the two sides still agree on price: balance. Following value over several sessions is the simplest way to see who is winning the auction.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="Today's volume profile against yesterday's: higher, overlapping and lower value" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="122.4" width="6.6" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="20" y="118.2" width="11.2" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="20" y="113.9" width="20.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="20" y="109.7" width="28.7" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="20" y="105.4" width="47.5" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="20" y="101.1" width="56" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="20" y="96.9" width="53.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="20" y="92.6" width="39" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="20" y="88.4" width="31.7" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="20" y="84.1" width="18.9" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="20" y="79.8" width="10.6" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="20" y="75.6" width="7.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="86" y="78.1" width="7.1" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.22"/>
+            <rect x="86" y="73.9" width="11.8" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.22"/>
+            <rect x="86" y="69.6" width="21" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.22"/>
+            <rect x="86" y="65.3" width="34.6" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.55"/>
+            <rect x="86" y="61.1" width="39.4" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.55"/>
+            <rect x="86" y="56.8" width="52" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.55"/>
+            <rect x="86" y="52.6" width="56" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.95"/>
+            <rect x="86" y="48.3" width="47.2" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.55"/>
+            <rect x="86" y="44" width="31.5" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.55"/>
+            <rect x="86" y="39.8" width="17.6" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.22"/>
+            <rect x="86" y="35.5" width="10.9" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.22"/>
+            <rect x="86" y="31.3" width="7.3" height="3.3" rx="1" fill="#3CCBB0" fill-opacity="0.22"/>
+            <text x="46" y="178" class="ex-h" fill="#5E6670" text-anchor="middle">Yesterday</text>
+            <text x="112" y="178" class="ex-h" fill="#5E6670" text-anchor="middle">Today</text>
+            <text x="79" y="198" class="ex-k" fill="#3CCBB0" text-anchor="middle">Higher value</text>
+            <text x="79" y="212" class="ex-l" fill="#9AA1AB" text-anchor="middle">buyers in control</text>
+            <rect x="170" y="115.6" width="6.9" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="170" y="111.4" width="12.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="170" y="107.1" width="24" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="170" y="102.8" width="33.3" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="170" y="98.6" width="46.5" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="170" y="94.3" width="56" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="170" y="90.1" width="49.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="170" y="85.8" width="46.5" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="170" y="81.5" width="35" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="170" y="77.3" width="23.2" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="170" y="73" width="10.7" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="170" y="68.8" width="6.5" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="236" y="110.5" width="5.9" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="236" y="106.2" width="12.1" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="236" y="102" width="20.8" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="236" y="97.7" width="31.5" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="236" y="93.5" width="39.9" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="236" y="89.2" width="55.8" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="236" y="84.9" width="56" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.95"/>
+            <rect x="236" y="80.7" width="43.7" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="236" y="76.4" width="31.7" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="236" y="72.2" width="18.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="236" y="67.9" width="9.8" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <rect x="236" y="63.6" width="6.3" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.22"/>
+            <text x="196" y="178" class="ex-h" fill="#5E6670" text-anchor="middle">Yesterday</text>
+            <text x="262" y="178" class="ex-h" fill="#5E6670" text-anchor="middle">Today</text>
+            <text x="229" y="198" class="ex-k" fill="#A8A4FF" text-anchor="middle">Overlapping value</text>
+            <text x="229" y="212" class="ex-l" fill="#9AA1AB" text-anchor="middle">balance</text>
+            <line x1="158" y1="10" x2="158" y2="168" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+            <rect x="320" y="95.2" width="7.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="320" y="90.9" width="13.6" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="320" y="86.6" width="23.8" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="320" y="82.4" width="32.1" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="320" y="78.1" width="42.2" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="320" y="73.9" width="56" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.55"/>
+            <rect x="320" y="69.6" width="54.2" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="320" y="65.3" width="54.1" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="320" y="61.1" width="38" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.28"/>
+            <rect x="320" y="56.8" width="23.4" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="320" y="52.6" width="13.2" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="320" y="48.3" width="7.8" height="3.3" rx="1" fill="#A8A4FF" fill-opacity="0.12"/>
+            <rect x="386" y="139.5" width="7.8" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.22"/>
+            <rect x="386" y="135.2" width="10.7" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.22"/>
+            <rect x="386" y="131" width="17.9" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.22"/>
+            <rect x="386" y="126.7" width="38" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.55"/>
+            <rect x="386" y="122.4" width="41.2" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.55"/>
+            <rect x="386" y="118.2" width="47.5" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.55"/>
+            <rect x="386" y="113.9" width="56" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.95"/>
+            <rect x="386" y="109.7" width="43.4" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.55"/>
+            <rect x="386" y="105.4" width="36.9" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.55"/>
+            <rect x="386" y="101.1" width="19.2" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.22"/>
+            <rect x="386" y="96.9" width="13.6" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.22"/>
+            <rect x="386" y="92.6" width="6.5" height="3.3" rx="1" fill="#FF7068" fill-opacity="0.22"/>
+            <text x="346" y="178" class="ex-h" fill="#5E6670" text-anchor="middle">Yesterday</text>
+            <text x="412" y="178" class="ex-h" fill="#5E6670" text-anchor="middle">Today</text>
+            <text x="379" y="198" class="ex-k" fill="#FF7068" text-anchor="middle">Lower value</text>
+            <text x="379" y="212" class="ex-l" fill="#9AA1AB" text-anchor="middle">sellers in control</text>
+            <line x1="308" y1="10" x2="308" y2="168" stroke="#20242A" stroke-width="1" stroke-dasharray="2 4"/>
+          </svg>
+          <figcaption><b>Example:</b> yesterday's profile faded, today's in color. Left, today's value sits almost entirely above yesterday's: buyers are winning the auction. Middle, the two days overlap: the market still agrees on price. Right, value has moved down: sellers are winning.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>The Open and Yesterday's Value</h3>
+        <p>Where the session opens against yesterday's value area sets the tone for the day. An open inside value says the market is still comfortable there, and the edges of value tend to hold. An open outside value asks a question: will the market accept these new prices or reject them? The first hour usually answers it.</p>
+        <figure class="ex">
+          <div class="scroll"><table><thead><tr><th>Where it opens</th><th>What it says</th><th>What to watch</th></tr></thead><tbody><tr><td>Inside yesterday's value</td><td>The market is comfortable at these prices</td><td>Rotation between the VAH and the VAL</td></tr><tr><td>Outside value, and it holds</td><td>New prices are being accepted</td><td>Value building outside, maybe a trend day</td></tr><tr><td>Outside value, then back inside</td><td>The open was rejected</td><td>A move back through value</td></tr></tbody></table></div>
+          <figcaption><b>Example:</b> yesterday's value was 100.00 to 102.00. An open at 101.25 is inside it; an open at 102.75 is outside.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Re-entry into Value</h3>
+        <p>When price opens outside yesterday's value, comes back inside and holds there for two 30-minute periods, it often travels all the way through value to the other side. Profile traders call this the 80% rule. Treat it as a tendency, not a law: a reason to look for a trade, not the trade itself.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 222" role="img" aria-label="Price opens below value, gets back inside, holds for two periods and travels to the value area high" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="54" width="150" height="80" rx="4" fill="#A8A4FF" fill-opacity="0.10" stroke="#A8A4FF" stroke-opacity="0.45"/>
+            <line x1="170" y1="54" x2="446" y2="54" stroke="#A8A4FF" stroke-width="1" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+            <text x="26" y="48" class="ex-h" fill="#A8A4FF" text-anchor="start">VAH</text>
+            <line x1="170" y1="134" x2="446" y2="134" stroke="#A8A4FF" stroke-width="1" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+            <text x="26" y="149" class="ex-h" fill="#A8A4FF" text-anchor="start">VAL</text>
+            <rect x="262" y="94" width="84" height="38" rx="3" fill="#3CCBB0" fill-opacity="0.10"/>
+            <text x="304" y="150" class="ex-l" fill="#3CCBB0" text-anchor="middle">2 periods inside</text>
+            <polyline points="196,162 214,172 232,154 250,122 270,106 290,120 310,102 330,114 350,94 372,74 396,78 420,60 440,54" fill="none" stroke="#ECEEF1" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="196" cy="162" r="4.5" fill="#ECEEF1"/>
+            <text x="190" y="182" class="ex-l" fill="#9AA1AB" text-anchor="end">opens below value</text>
+            <text x="440" y="42" class="ex-k" fill="#3CCBB0" text-anchor="end">reaches the VAH</text>
+          </svg>
+          <figcaption><b>Example:</b> today opens at 99.30, below yesterday's value. Price gets back above the VAL at 100.00 and holds inside value for two 30-minute periods, then travels through value to the VAH at 102.00.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Naked POCs</h3>
+        <p>A naked, or virgin, POC is a previous session's point of control that price hasn't traded at since. It's a price both sides once agreed on, and markets often come back to it. Many traders keep the last few naked POCs on the chart as targets and reference points, and remove each one once it's been touched.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 200" role="img" aria-label="A naked POC from day one stays on the chart until price trades back to it on day three" xmlns="http://www.w3.org/2000/svg">
+            <line x1="150" y1="8" x2="150" y2="176" stroke="#20242A" stroke-width="1" stroke-dasharray="3 4"/>
+            <line x1="300" y1="8" x2="300" y2="176" stroke="#20242A" stroke-width="1" stroke-dasharray="3 4"/>
+            <text x="75" y="194" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 1</text>
+            <text x="225" y="194" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 2</text>
+            <text x="375" y="194" class="ex-h" fill="#9AA1AB" text-anchor="middle">Day 3</text>
+            <rect x="24" y="142.2" width="13.6" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="134.2" width="16.5" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="126.2" width="25.9" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="118.2" width="46.2" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="110.2" width="72.9" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="102.2" width="89.5" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="94.2" width="81.9" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="86.2" width="56.8" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="78.2" width="32.6" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="70.2" width="19.1" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="62.2" width="14.3" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="54.2" width="13.1" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="46.2" width="12.9" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <rect x="24" y="38.2" width="12.9" height="6.8" rx="1" fill="#A8A4FF" fill-opacity="0.35"/>
+            <line x1="24" y1="104.8" x2="392" y2="104.8" stroke="#A8A4FF" stroke-width="1.6" stroke-dasharray="6 4"/>
+            <text x="158" y="122.8" class="ex-l" fill="#A8A4FF" text-anchor="start">naked POC from day 1</text>
+            <polyline points="156,79.2 180,56.8 204,72.8 228,40.8 252,53.6 276,31.2 296,47.2" fill="none" stroke="#ECEEF1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+            <polyline points="306,53.6 330,69.6 350,60 370,85.6 392,104.8 414,88.8 440,76" fill="none" stroke="#ECEEF1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="392" cy="104.8" r="8" fill="none" stroke="#3CCBB0" stroke-width="2"/>
+            <text x="440" y="128.8" class="ex-k" fill="#3CCBB0" text-anchor="end">touched on day 3</text>
+          </svg>
+          <figcaption><b>Example:</b> day 1's POC is at 101.60. Day 2 trades entirely above it, so it stays naked. On day 3 price comes back down, touches 101.60 and bounces. From that moment it's no longer naked.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Composite &amp; Developing Profiles</h3>
+        <p>A composite profile merges many sessions into one, so the high and low volume areas of the past weeks or months show up as a single map. A developing profile does the opposite: it updates live, so you can watch today's POC and value area form and shift. The composite shows where the important prices are; the developing profile shows where today's value is heading.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 216" role="img" aria-label="A composite profile of many sessions next to a developing value area that moves during the day" xmlns="http://www.w3.org/2000/svg">
+            <text x="20" y="16" class="ex-h" fill="#9AA1AB" text-anchor="start">COMPOSITE, 20 SESSIONS</text>
+            <rect x="20" y="185.9" width="13.7" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="180.6" width="14.1" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="175.2" width="15.6" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="169.9" width="20" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="164.6" width="30.9" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="159.3" width="52.1" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="154" width="84.1" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="148.7" width="119.8" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="143.4" width="145.3" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="138.1" width="147.9" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="132.8" width="126.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="127.4" width="91.3" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="122.1" width="57.7" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="116.8" width="34.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="111.5" width="21.6" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="106.2" width="16.3" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="100.9" width="15.1" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="95.6" width="17.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="90.2" width="25.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="84.9" width="43.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="79.6" width="72.5" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="74.3" width="104.4" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="69" width="122.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="63.7" width="114.2" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="58.4" width="85.8" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="53.1" width="53.8" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="47.8" width="30.9" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="42.4" width="19.4" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="37.1" width="15.1" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="31.8" width="13.9" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="26.5" width="13.7" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <rect x="20" y="21.2" width="13.6" height="4.3" rx="1" fill="#A8A4FF" fill-opacity="0.38"/>
+            <text x="186" y="149" class="ex-h" fill="#A8A4FF" text-anchor="start">HVN</text>
+            <text x="186" y="112.9" class="ex-h" fill="#3CCBB0" text-anchor="start">LVN</text>
+            <text x="186" y="76.8" class="ex-h" fill="#A8A4FF" text-anchor="start">HVN</text>
+            <text x="250" y="16" class="ex-h" fill="#9AA1AB" text-anchor="start">DEVELOPING VALUE, TODAY</text>
+            <rect x="250" y="115.3" width="40" height="17" rx="0" fill="#A8A4FF" fill-opacity="0.12"/>
+            <line x1="250" y1="123.7" x2="290" y2="123.7" stroke="#A8A4FF" stroke-width="1.8"/>
+            <rect x="290" y="106.7" width="40" height="25.5" rx="0" fill="#A8A4FF" fill-opacity="0.12"/>
+            <line x1="290" y1="119.5" x2="330" y2="119.5" stroke="#A8A4FF" stroke-width="1.8"/>
+            <line x1="290" y1="123.7" x2="290" y2="119.5" stroke="#A8A4FF" stroke-width="1.8"/>
+            <rect x="330" y="96.1" width="40" height="29.8" rx="0" fill="#A8A4FF" fill-opacity="0.12"/>
+            <line x1="330" y1="111" x2="370" y2="111" stroke="#A8A4FF" stroke-width="1.8"/>
+            <line x1="330" y1="119.5" x2="330" y2="111" stroke="#A8A4FF" stroke-width="1.8"/>
+            <rect x="370" y="85.5" width="40" height="31.9" rx="0" fill="#A8A4FF" fill-opacity="0.12"/>
+            <line x1="370" y1="100.4" x2="410" y2="100.4" stroke="#A8A4FF" stroke-width="1.8"/>
+            <line x1="370" y1="111" x2="370" y2="100.4" stroke="#A8A4FF" stroke-width="1.8"/>
+            <rect x="410" y="79.1" width="40" height="31.9" rx="0" fill="#A8A4FF" fill-opacity="0.12"/>
+            <line x1="410" y1="91.9" x2="450" y2="91.9" stroke="#A8A4FF" stroke-width="1.8"/>
+            <line x1="410" y1="100.4" x2="410" y2="91.9" stroke="#A8A4FF" stroke-width="1.8"/>
+            <text x="450" y="61.9" class="ex-l" fill="#A8A4FF" text-anchor="end">POC moving up</text>
+          </svg>
+          <figcaption><b>Example:</b> left, twenty sessions merged into one profile show two main high volume areas with a thin area between them. Right, today's developing value area and POC climb during the session, toward the upper high volume area.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>A Map Before the Session</h3>
+        <p>Before the open, mark the levels the market is most likely to react to, so you're not drawing lines while price is moving. A simple map looks like this:</p>
+        <figure class="ex">
+          <table><thead><tr><th>Level</th><th>Why it matters</th></tr></thead><tbody><tr><td>Yesterday's VAH, VAL and POC</td><td>Where the market most recently agreed on value</td></tr><tr><td>Naked POCs</td><td>Prices accepted before and not revisited since</td></tr><tr><td>Composite HVNs and LVNs</td><td>Where price tends to slow down, and where it tends to move fast</td></tr><tr><td>Overnight high and low</td><td>The edges of trade before the session opens</td></tr><tr><td>Initial Balance, once it forms</td><td>How far the first hour was willing to go</td></tr></tbody></table>
+          <figcaption>Rank them: the more of these line up at one price, the more that price matters.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="pf-mistakes">
+    <div class="section-head">
+      <span class="tag-purple">Common mistakes</span>
+      <h2>What trips people up.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Treating Every Line as Equal</h3>
+        <p>Profiles produce a lot of lines. Yesterday's value area, or a price where several references line up, matters far more than a small node from weeks ago. Rank your levels before the session so you know which ones deserve your attention.</p>
+        <p class="ex-note"><b>For example:</b> yesterday's VAL with a naked POC just below it is a far stronger area than a small node from a session three weeks ago.</p>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Trading the Break Before Acceptance</h3>
+        <p>A move outside value is only a probe until the market builds time there. Buying the first tick above the VAH means buying before the auction has answered the question.</p>
+        <p class="ex-note"><b>For example:</b> price pokes two ticks above the VAH for one minute and drops back in. Anyone who bought that "breakout" is now a trapped buyer inside value.</p>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Fading a Trend Day</h3>
+        <p>Fading the edges works in balance. On a day when one side is in control from the open, value keeps moving with price, and fades get run over.</p>
+        <p class="ex-note"><b>For example:</b> on a day that opens and drives up, every fade at a new high gets run over. Single prints under price and value moving up all day say imbalance, not balance.</p>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-purple">
+        <h3>Mixing Session Settings</h3>
+        <p>Profiles built from the day session and from the full 24-hour session can put the POC and the value area at very different prices. Choose one way to build your levels and stay with it.</p>
+        <p class="ex-note"><b>For example:</b> a profile that includes the overnight session can put the POC at a completely different price than the day-session profile. Many profile traders build their main levels from the day session; whichever you choose, keep it.</p>
+      </div>
+      <div class="concept-item h4-purple">
+        <h3>Ignoring the Bigger Picture</h3>
+        <p>A daily level can look strong and still sit in an empty part of the larger auction. Check where today's levels sit on the composite profile before trusting them.</p>
+        <p class="ex-note"><b>For example:</b> buying the day's VAL when the composite profile shows a large low volume node just below it means the floor under that trade is thin.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="pf-glossary">
+    <div class="section-head">
+      <span class="tag-purple">Glossary</span>
+      <h2>Profile and auction terms.</h2>
+    </div>
+    <dl class="glossary">
+      <div><dt>Acceptance</dt><dd>Price staying in a new area long enough to build time and volume there.</dd></div>
+      <div><dt>Auction Market Theory (AMT)</dt><dd>The view of the market as a continuous two-sided auction that balances around value or moves to find new value.</dd></div>
+      <div><dt>Balance</dt><dd>Two-sided trade inside a range, around a value both sides accept.</dd></div>
+      <div><dt>Composite profile</dt><dd>One profile built from many sessions.</dd></div>
+      <div><dt>Developing profile</dt><dd>A profile that updates live during the session.</dd></div>
+      <div><dt>Excess</dt><dd>A sharp rejection at an extreme that ends the auction there, usually seen as a tail.</dd></div>
+      <div><dt>Failed auction</dt><dd>A break out of balance that isn't accepted outside it and reverses through the range.</dd></div>
+      <div><dt>High volume node (HVN)</dt><dd>A price area where a lot of volume traded.</dd></div>
+      <div><dt>Imbalance</dt><dd>A directional move with one side in control, searching for new value.</dd></div>
+      <div><dt>Initial Balance (IB)</dt><dd>The range of the first hour of the session.</dd></div>
+      <div><dt>Initiative activity</dt><dd>Buying above value or selling below it.</dd></div>
+      <div><dt>Low volume node (LVN)</dt><dd>A thin area of the profile where little volume traded.</dd></div>
+      <div><dt>Naked POC</dt><dd>A previous session's POC that price hasn't traded at since.</dd></div>
+      <div><dt>Other timeframe (OTF)</dt><dd>Larger participants with longer horizons, whose orders move value.</dd></div>
+      <div><dt>Point of control (POC)</dt><dd>The price with the most volume, or the most TPOs, in the profile.</dd></div>
+      <div><dt>Poor high / poor low</dt><dd>An extreme with no tail, where several periods stopped at the same price.</dd></div>
+      <div><dt>Range extension</dt><dd>A move beyond the Initial Balance.</dd></div>
+      <div><dt>Rejection</dt><dd>Price entering an area and leaving it quickly.</dd></div>
+      <div><dt>Responsive activity</dt><dd>Buying below value or selling above it.</dd></div>
+      <div><dt>Single prints</dt><dd>Prices traded in only one period of a Market Profile.</dd></div>
+      <div><dt>Tail</dt><dd>Single prints at the very high or low of the session.</dd></div>
+      <div><dt>TPO</dt><dd>Time Price Opportunity: one letter in a Market Profile, marking that a price traded during a period.</dd></div>
+      <div><dt>Value area (VA)</dt><dd>The range around the POC where about 70% of the volume or TPOs occurred.</dd></div>
+      <div><dt>VAH / VAL</dt><dd>The value area high and the value area low.</dd></div>
+    </dl>
+  </div>
+
+  <div class="page-cta">
+    <h2>More topics</h2>
+    <div class="cta-row">
+      <a class="btn btn-ghost" href="../market-structure/">Market Structure</a>
+      <a class="btn btn-ghost" href="../order-flow/">Order Flow</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../" class="logo">Trader<span>Benny</span></a>
+        <p>Trading education and in-person mentorship in Prague.</p>
+      </div>
+      <div class="footer-nav" role="navigation" aria-label="Footer">
+        <a href="../market-structure/">Market Structure</a>
+        <a href="../volume-profile-amt/">Volume Profile &amp; AMT</a>
+        <a href="../order-flow/">Order Flow</a>
+        <a href="../my-story/">My Story</a>
+        <a href="../mentorship/">Mentorship</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="../privacy/">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
+      <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
+    </div>
+  </footer>
+</div>
+</main>
+<div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
+  <p>This site uses Google Analytics cookies to see which pages are useful. They are only set if you accept. <a href="../privacy/">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn-ghost" onclick="tbConsent('denied')">Decline</button>
+    <button type="button" class="btn btn-ghost" onclick="tbConsent('granted')">Accept</button>
+  </div>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

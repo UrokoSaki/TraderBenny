@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#101214" />
+
+<!-- ── Primary SEO ── -->
+<title>Market Structure: Swings, Trends and Ranges — TraderBenny</title>
+<meta name="description" content="Market structure is the market’s direction, read from price itself: swings, trends, breakouts, trend changes and ranges. With chart examples and a glossary." />
+<meta name="author" content="TraderBenny" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://traderbenny.com/market-structure/" />
+<link rel="icon" href="../favicon.ico" sizes="48x48" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+
+<!-- ── Open Graph (LinkedIn, Facebook) ── -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://traderbenny.com/market-structure/" />
+<meta property="og:title" content="Market Structure: Swings, Trends and Ranges — TraderBenny" />
+<meta property="og:description" content="Market structure is the market’s direction, read from price itself: swings, trends, breakouts, trend changes and ranges. With chart examples and a glossary." />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="TraderBenny" />
+<meta property="og:image" content="https://traderbenny.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="TraderBenny: Learn to read the market, not predict it." />
+
+<!-- ── Twitter / X Card ── -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Market Structure: Swings, Trends and Ranges — TraderBenny" />
+<meta name="twitter:description" content="Market structure is the market’s direction, read from price itself: swings, trends, breakouts, trend changes and ranges. With chart examples and a glossary." />
+<meta name="twitter:image" content="https://traderbenny.com/og-image.png" />
+
+<!-- ── Security Headers ── -->
+<meta http-equiv="X-Content-Type-Options" content="nosniff" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+
+<!-- ── Performance ── -->
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css" />
+
+<!-- Google Analytics (GA4): loaded only after the visitor accepts analytics cookies -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+  function tbLoadAnalytics() {
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (window.__tbGa) return;
+    window.__tbGa = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DTKHLQEE5T';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-DTKHLQEE5T');
+  }
+  try { if (localStorage.getItem('tb-consent') === 'granted') tbLoadAnalytics(); } catch (e) {}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link" onclick="var m = document.getElementById('main'); m.setAttribute('tabindex', '-1'); m.focus(); return false;">Skip to content</a>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <a href="../" class="logo">Trader<span>Benny</span></a>
+  <ul class="nav-tabs">
+    <li><a href="../">Home</a></li>
+    <li><a href="../market-structure/" class="active" aria-current="page">Market Structure</a></li>
+    <li><a href="../volume-profile-amt/">Volume Profile &amp; AMT</a></li>
+    <li><a href="../order-flow/">Order Flow</a></li>
+    <li><a href="../my-story/">My Story</a></li>
+    <li><a href="../mentorship/">Mentorship</a></li>
+  </ul>
+  <button class="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../">Home</a>
+  <a href="../market-structure/" class="active" aria-current="page">Market Structure</a>
+  <a href="../volume-profile-amt/">Volume Profile &amp; AMT</a>
+  <a href="../order-flow/">Order Flow</a>
+  <a href="../my-story/">My Story</a>
+  <a href="../mentorship/">Mentorship</a>
+</div>
+
+<!-- ══════════════════════════════════ HOME ══════════════════════════════════ -->
+<main id="main">
+<div id="page-structure" class="page active">
+
+  <div class="content-hero">
+    <h1>Market Structure</h1>
+    <p>Market Structure is the direction of the market, read from price itself — the swings it makes, the trend those swings build, and the points where that trend breaks or stalls into a range.</p>
+    <p class="personal">If the structure isn't clear, I'm not trading. Simple as that. — Benny</p>
+  </div>
+
+  <div class="toc" role="navigation" aria-label="On this page">
+    <a href="#ms-swings" onclick="document.getElementById('ms-swings').scrollIntoView({behavior: 'smooth'}); return false;">Swings</a>
+    <a href="#ms-trend" onclick="document.getElementById('ms-trend').scrollIntoView({behavior: 'smooth'}); return false;">Trend</a>
+    <a href="#ms-breaks" onclick="document.getElementById('ms-breaks').scrollIntoView({behavior: 'smooth'}); return false;">Breakouts &amp; trend changes</a>
+    <a href="#ms-range" onclick="document.getElementById('ms-range').scrollIntoView({behavior: 'smooth'}); return false;">Ranges</a>
+    <a href="#ms-tf" onclick="document.getElementById('ms-tf').scrollIntoView({behavior: 'smooth'}); return false;">Timeframes</a>
+    <a href="#ms-practice" onclick="document.getElementById('ms-practice').scrollIntoView({behavior: 'smooth'}); return false;">In practice</a>
+    <a href="#ms-mistakes" onclick="document.getElementById('ms-mistakes').scrollIntoView({behavior: 'smooth'}); return false;">Common mistakes</a>
+    <a href="#ms-glossary" onclick="document.getElementById('ms-glossary').scrollIntoView({behavior: 'smooth'}); return false;">Glossary</a>
+  </div>
+
+  <div class="content-img-block anchor" id="ms-swings">
+    <div class="diagram-block">
+      <svg width="100%" viewBox="0 0 876 440" role="img" aria-labelledby="msDiagTitle msDiagDesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="msDiagTitle">Market Structure: downtrend, uptrend, then a range</title>
+        <desc id="msDiagDesc">Price makes lower highs and lower lows, then turns into an uptrend of higher highs and higher lows, and finally rotates in a range where no new highs or lows are made.</desc>
+        <style>
+          .ms-t { font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; }
+          .ms-s { font-family: 'Inter', sans-serif; font-size: 13px; fill: #9AA1AB; }
+          .ms-p { font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.04em; }
+          .ms-b { font-family: 'Space Mono', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em; fill: #ECEEF1; }
+          @media (max-width: 600px) { .ms-t { font-size: 22px; } .ms-s, .ms-lab { display: none; } }
+        </style>
+        <line x1="40" y1="110" x2="836" y2="110" stroke="#20242A" stroke-width="1"/>
+        <line x1="40" y1="160" x2="836" y2="160" stroke="#20242A" stroke-width="1"/>
+        <line x1="40" y1="210" x2="836" y2="210" stroke="#20242A" stroke-width="1"/>
+        <line x1="40" y1="260" x2="836" y2="260" stroke="#20242A" stroke-width="1"/>
+        <line x1="40" y1="310" x2="836" y2="310" stroke="#20242A" stroke-width="1"/>
+        <line x1="40" y1="360" x2="836" y2="360" stroke="#20242A" stroke-width="1"/>
+        <line x1="40" y1="410" x2="836" y2="410" stroke="#20242A" stroke-width="1"/>
+        <rect x="631.6" y="114.9" width="204.4" height="84" rx="4" fill="#6E66F0" fill-opacity="0.15" stroke="#6E66F0" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+        <g>
+          <line x1="45.4" y1="174.1" x2="45.4" y2="176.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="42.2" y="174.3" width="6.5" height="1.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="56.1" y1="166.1" x2="56.1" y2="179.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="52.9" y="167.9" width="6.5" height="6.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="66.9" y1="145.7" x2="66.9" y2="172.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="63.7" y="153.8" width="6.5" height="14.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="77.6" y1="142" x2="77.6" y2="157.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="74.4" y="147.1" width="6.5" height="6.7" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="88.4" y1="146.2" x2="88.4" y2="170.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="85.2" y="147.1" width="6.5" height="21.9" fill="#D0D5DB"/>
+          <line x1="99.2" y1="166.4" x2="99.2" y2="190.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="95.9" y="169" width="6.5" height="10.3" fill="#D0D5DB"/>
+          <line x1="109.9" y1="171.1" x2="109.9" y2="195.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="106.7" y="179.3" width="6.5" height="14.7" fill="#D0D5DB"/>
+          <line x1="120.7" y1="191.4" x2="120.7" y2="226.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="117.4" y="194.1" width="6.5" height="25.9" fill="#D0D5DB"/>
+          <line x1="131.4" y1="218.8" x2="131.4" y2="238.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="128.2" y="220" width="6.5" height="13.7" fill="#D0D5DB"/>
+          <line x1="142.2" y1="220" x2="142.2" y2="235.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="139" y="221.5" width="6.5" height="12.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="152.9" y1="215.1" x2="152.9" y2="221.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="149.7" y="218.4" width="6.5" height="3.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="163.7" y1="204.8" x2="163.7" y2="227.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="160.5" y="205.2" width="6.5" height="13.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="174.5" y1="187.2" x2="174.5" y2="209.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="171.2" y="192.4" width="6.5" height="12.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="185.2" y1="190.4" x2="185.2" y2="215.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="182" y="192.4" width="6.5" height="19.1" fill="#D0D5DB"/>
+          <line x1="196" y1="204.7" x2="196" y2="224.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="192.7" y="211.5" width="6.5" height="7.9" fill="#D0D5DB"/>
+          <line x1="206.7" y1="214.9" x2="206.7" y2="248.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="203.5" y="219.3" width="6.5" height="26.3" fill="#D0D5DB"/>
+          <line x1="217.5" y1="241.9" x2="217.5" y2="260.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="214.3" y="245.6" width="6.5" height="14.7" fill="#D0D5DB"/>
+          <line x1="228.2" y1="253.4" x2="228.2" y2="284.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="225" y="260.3" width="6.5" height="21.9" fill="#D0D5DB"/>
+          <line x1="239" y1="281" x2="239" y2="303.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="235.8" y="282.2" width="6.5" height="16.1" fill="#D0D5DB"/>
+          <line x1="249.8" y1="293.9" x2="249.8" y2="300.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="246.5" y="294.8" width="6.5" height="3.5" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="260.5" y1="277.9" x2="260.5" y2="296.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="257.3" y="280.9" width="6.5" height="13.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="271.3" y1="272.2" x2="271.3" y2="286.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="268" y="275.3" width="6.5" height="5.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="282" y1="258.2" x2="282" y2="278.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="278.8" y="263.4" width="6.5" height="11.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="292.8" y1="261.5" x2="292.8" y2="278.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="289.6" y="263.4" width="6.5" height="14.2" fill="#D0D5DB"/>
+          <line x1="303.5" y1="276.2" x2="303.5" y2="302" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="300.3" y="277.6" width="6.5" height="23.7" fill="#D0D5DB"/>
+          <line x1="314.3" y1="300.9" x2="314.3" y2="338.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="311.1" y="301.3" width="6.5" height="32.8" fill="#D0D5DB"/>
+          <line x1="325.1" y1="328.9" x2="325.1" y2="351.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="321.8" y="334" width="6.5" height="10" fill="#D0D5DB"/>
+          <line x1="335.8" y1="333.9" x2="335.8" y2="373.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="332.6" y="344.1" width="6.5" height="21.3" fill="#D0D5DB"/>
+          <line x1="346.6" y1="364.2" x2="346.6" y2="393.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="343.3" y="365.4" width="6.5" height="23.3" fill="#D0D5DB"/>
+          <line x1="357.3" y1="355.4" x2="357.3" y2="390.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="354.1" y="355.9" width="6.5" height="32.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="368.1" y1="324.3" x2="368.1" y2="362.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="364.9" y="334.8" width="6.5" height="21.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="378.8" y1="305.8" x2="378.8" y2="335.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="375.6" y="312.4" width="6.5" height="22.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="389.6" y1="270.3" x2="389.6" y2="313.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="386.4" y="272.9" width="6.5" height="39.5" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="400.4" y1="238.8" x2="400.4" y2="281.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="397.1" y="248.5" width="6.5" height="24.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="411.1" y1="232.4" x2="411.1" y2="249.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="407.9" y="237.6" width="6.5" height="11" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="421.9" y1="236.7" x2="421.9" y2="258.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="418.6" y="237.6" width="6.5" height="19.8" fill="#D0D5DB"/>
+          <line x1="432.6" y1="256.8" x2="432.6" y2="291.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="429.4" y="257.4" width="6.5" height="32" fill="#D0D5DB"/>
+          <line x1="443.4" y1="288.8" x2="443.4" y2="301.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="440.2" y="289.5" width="6.5" height="11.8" fill="#D0D5DB"/>
+          <line x1="454.1" y1="299.5" x2="454.1" y2="335.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="450.9" y="301.2" width="6.5" height="29.3" fill="#D0D5DB"/>
+          <line x1="464.9" y1="301.8" x2="464.9" y2="332.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="461.7" y="303.1" width="6.5" height="27.5" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="475.6" y1="270" x2="475.6" y2="303.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="472.4" y="271.5" width="6.5" height="31.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="486.4" y1="227" x2="486.4" y2="275.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="483.2" y="231.6" width="6.5" height="39.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="497.2" y1="219.4" x2="497.2" y2="237.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="493.9" y="224.6" width="6.5" height="6.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="507.9" y1="199.5" x2="507.9" y2="229.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="504.7" y="199.8" width="6.5" height="24.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="518.7" y1="167.8" x2="518.7" y2="201" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="515.4" y="173" width="6.5" height="26.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="529.4" y1="171" x2="529.4" y2="189.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="526.2" y="173" width="6.5" height="13.3" fill="#D0D5DB"/>
+          <line x1="540.2" y1="182.4" x2="540.2" y2="206.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="537" y="186.3" width="6.5" height="19.5" fill="#D0D5DB"/>
+          <line x1="550.9" y1="202.3" x2="550.9" y2="214.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="547.7" y="205.8" width="6.5" height="7.3" fill="#D0D5DB"/>
+          <line x1="561.7" y1="212" x2="561.7" y2="216.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="558.5" y="213.1" width="6.5" height="2" fill="#D0D5DB"/>
+          <line x1="572.5" y1="209.1" x2="572.5" y2="245.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="569.2" y="215.1" width="6.5" height="25.1" fill="#D0D5DB"/>
+          <line x1="583.2" y1="210.2" x2="583.2" y2="242.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="580" y="210.5" width="6.5" height="29.7" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="594" y1="195.4" x2="594" y2="218.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="590.7" y="197.5" width="6.5" height="12.9" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="604.7" y1="171.3" x2="604.7" y2="200.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="601.5" y="171.4" width="6.5" height="26.1" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="615.5" y1="124.1" x2="615.5" y2="178.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="612.3" y="133.6" width="6.5" height="37.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="626.2" y1="116.1" x2="626.2" y2="140.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="623" y="121.3" width="6.5" height="12.3" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="637" y1="120" x2="637" y2="136.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="633.8" y="122.6" width="6.5" height="11.8" fill="#D0D5DB"/>
+          <line x1="647.8" y1="130" x2="647.8" y2="165.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="644.5" y="134.4" width="6.5" height="24.8" fill="#D0D5DB"/>
+          <line x1="658.5" y1="147.6" x2="658.5" y2="171.8" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="655.3" y="159.2" width="6.5" height="10.6" fill="#D0D5DB"/>
+          <line x1="669.3" y1="169.3" x2="669.3" y2="196.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="666" y="169.8" width="6.5" height="14.2" fill="#D0D5DB"/>
+          <line x1="680" y1="171.2" x2="680" y2="185.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="676.8" y="171.9" width="6.5" height="12" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="690.8" y1="150.5" x2="690.8" y2="179.5" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="687.6" y="152.1" width="6.5" height="19.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="701.5" y1="138.7" x2="701.5" y2="153.3" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="698.3" y="141.6" width="6.5" height="10.6" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="712.3" y1="120.8" x2="712.3" y2="146.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="709.1" y="125.2" width="6.5" height="16.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="723.1" y1="120" x2="723.1" y2="141.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="719.8" y="125.2" width="6.5" height="15.8" fill="#D0D5DB"/>
+          <line x1="733.8" y1="140.2" x2="733.8" y2="156.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="730.6" y="141" width="6.5" height="14.7" fill="#D0D5DB"/>
+          <line x1="744.6" y1="153.9" x2="744.6" y2="172.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="741.3" y="155.7" width="6.5" height="13.9" fill="#D0D5DB"/>
+          <line x1="755.3" y1="161.2" x2="755.3" y2="191.9" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="752.1" y="169.6" width="6.5" height="17.6" fill="#D0D5DB"/>
+          <line x1="766.1" y1="175.3" x2="766.1" y2="189.6" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="762.9" y="177.8" width="6.5" height="9.4" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="776.8" y1="156.5" x2="776.8" y2="184.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="773.6" y="160.6" width="6.5" height="17.2" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="787.6" y1="143.7" x2="787.6" y2="161.7" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="784.4" y="149.9" width="6.5" height="10.7" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="798.4" y1="127.7" x2="798.4" y2="150.1" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="795.1" y="129.1" width="6.5" height="20.8" fill="#101214" stroke="#D0D5DB" stroke-width="1.1"/>
+          <line x1="809.1" y1="125.7" x2="809.1" y2="149" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="805.9" y="129.1" width="6.5" height="15.3" fill="#D0D5DB"/>
+          <line x1="819.9" y1="141.2" x2="819.9" y2="158.2" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="816.6" y="144.3" width="6.5" height="10.1" fill="#D0D5DB"/>
+          <line x1="830.6" y1="153.7" x2="830.6" y2="164.4" stroke="#D0D5DB" stroke-width="1.1"/>
+          <rect x="827.4" y="154.4" width="6.5" height="3.7" fill="#D0D5DB"/>
+        </g>
+        <polyline points="77.6,142 131.4,238.9 174.5,187.2 239,303.4 282,258.2 346.6,393.9" fill="none" stroke="#D63A40" stroke-width="1.8" stroke-opacity="0.9" stroke-linejoin="round"/>
+        <polyline points="346.6,393.9 411.1,232.4 454.1,335.7 518.7,167.8 572.5,245.3 626.2,116.1" fill="none" stroke="#0E7F6C" stroke-width="1.8" stroke-opacity="0.9" stroke-linejoin="round"/>
+        <g class="ms-lab">
+          <rect x="162.5" y="166.7" width="24" height="15" rx="3" fill="#351C1F"/>
+          <text x="174.5" y="177.8" text-anchor="middle" class="ms-p" fill="#FF7068">LH</text>
+          <rect x="227" y="309.9" width="24" height="15" rx="3" fill="#351C1F"/>
+          <text x="239" y="321" text-anchor="middle" class="ms-p" fill="#FF7068">LL</text>
+          <rect x="270" y="237.7" width="24" height="15" rx="3" fill="#351C1F"/>
+          <text x="282" y="248.8" text-anchor="middle" class="ms-p" fill="#FF7068">LH</text>
+          <rect x="334.6" y="400.4" width="24" height="15" rx="3" fill="#351C1F"/>
+          <text x="346.6" y="411.5" text-anchor="middle" class="ms-p" fill="#FF7068">LL</text>
+          <rect x="399.1" y="211.9" width="24" height="15" rx="3" fill="#13302F"/>
+          <text x="411.1" y="223" text-anchor="middle" class="ms-p" fill="#3CCBB0">HH</text>
+          <rect x="442.1" y="342.2" width="24" height="15" rx="3" fill="#13302F"/>
+          <text x="454.1" y="353.3" text-anchor="middle" class="ms-p" fill="#3CCBB0">HL</text>
+          <rect x="506.7" y="147.3" width="24" height="15" rx="3" fill="#13302F"/>
+          <text x="518.7" y="158.4" text-anchor="middle" class="ms-p" fill="#3CCBB0">HH</text>
+          <rect x="560.5" y="251.8" width="24" height="15" rx="3" fill="#13302F"/>
+          <text x="572.5" y="262.9" text-anchor="middle" class="ms-p" fill="#3CCBB0">HL</text>
+          <rect x="614.2" y="95.6" width="24" height="15" rx="3" fill="#13302F"/>
+          <text x="626.2" y="106.7" text-anchor="middle" class="ms-p" fill="#3CCBB0">HH</text>
+        </g>
+        <text x="196" y="42" text-anchor="middle" class="ms-t" fill="#FF7068">DOWNTREND</text>
+        <text x="196" y="64" text-anchor="middle" class="ms-s">Lower highs, lower lows</text>
+        <text x="486.4" y="42" text-anchor="middle" class="ms-t" fill="#3CCBB0">UPTREND</text>
+        <text x="486.4" y="64" text-anchor="middle" class="ms-s">Higher highs, higher lows</text>
+        <text x="733.8" y="42" text-anchor="middle" class="ms-t" fill="#A8A4FF">RANGE</text>
+        <text x="733.8" y="64" text-anchor="middle" class="ms-s">Rotation — balance</text>
+      </svg>
+    </div>
+    <div class="img-caption">Market Structure — swings, trend &amp; range</div>
+  </div>
+
+  <div class="content-body">
+    <div class="section-head">
+      <span class="tag-blue">Swings</span>
+      <h2>Everything starts with the swings.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Swing Highs &amp; Lows</h3>
+        <p>Everything in structure starts with the swings. A swing high is a peak with lower highs on both sides of it; a swing low is the opposite. They mark the points where one side ran out of steam and the other took over. I only mark the swings that matter on my timeframe — if I'm marking every wiggle, I'm reading noise, not structure.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="Swing highs and swing lows marked on a candle chart" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28.1" y1="170.5" x2="28.1" y2="178.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23.6" y="174.3" width="9" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="44.2" y1="148.8" x2="44.2" y2="174.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="39.7" y="156.3" width="9" height="18.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="60.4" y1="144.3" x2="60.4" y2="156.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="55.9" y="147.9" width="9" height="8.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="76.5" y1="120.2" x2="76.5" y2="149.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="72" y="121.9" width="9" height="26" rx="1.5" fill="#0E7F6C"/>
+            <line x1="92.7" y1="102.8" x2="92.7" y2="124.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="88.2" y="109.3" width="9" height="12.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="108.8" y1="108.2" x2="108.8" y2="123.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="104.3" y="109.3" width="9" height="13.2" rx="1.5" fill="#D63A40"/>
+            <line x1="125" y1="122.3" x2="125" y2="135.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="120.5" y="122.4" width="9" height="12.1" rx="1.5" fill="#D63A40"/>
+            <line x1="141.2" y1="134.3" x2="141.2" y2="145.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="136.6" y="134.5" width="9" height="9.5" rx="1.5" fill="#D63A40"/>
+            <line x1="157.3" y1="143.5" x2="157.3" y2="170" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="152.8" y="144" width="9" height="19.5" rx="1.5" fill="#D63A40"/>
+            <line x1="173.5" y1="141.7" x2="173.5" y2="164.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="168.9" y="142.8" width="9" height="20.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="189.6" y1="119.5" x2="189.6" y2="145" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="185.1" y="120.1" width="9" height="22.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="205.8" y1="92.3" x2="205.8" y2="122.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="201.2" y="93" width="9" height="27.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="221.9" y1="70.3" x2="221.9" y2="97.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="217.4" y="76.8" width="9" height="16.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="238.1" y1="75.7" x2="238.1" y2="101.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="233.6" y="76.8" width="9" height="17.3" rx="1.5" fill="#D63A40"/>
+            <line x1="254.2" y1="86.1" x2="254.2" y2="114" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="249.7" y="94" width="9" height="17.8" rx="1.5" fill="#D63A40"/>
+            <line x1="270.4" y1="110.6" x2="270.4" y2="128.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="265.9" y="111.9" width="9" height="15.1" rx="1.5" fill="#D63A40"/>
+            <line x1="286.5" y1="126.2" x2="286.5" y2="148.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="282" y="127" width="9" height="14.8" rx="1.5" fill="#D63A40"/>
+            <line x1="302.7" y1="117.1" x2="302.7" y2="142.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="298.2" y="121.3" width="9" height="20.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="318.8" y1="96.9" x2="318.8" y2="123.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="314.3" y="98.4" width="9" height="22.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="335" y1="72.1" x2="335" y2="99.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="330.5" y="75.5" width="9" height="22.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="351.2" y1="48.6" x2="351.2" y2="75.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="346.6" y="55.1" width="9" height="20.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="367.3" y1="54.4" x2="367.3" y2="64.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="362.8" y="55.1" width="9" height="9.6" rx="1.5" fill="#D63A40"/>
+            <line x1="383.5" y1="58.4" x2="383.5" y2="78.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="378.9" y="64.7" width="9" height="7.8" rx="1.5" fill="#D63A40"/>
+            <line x1="399.6" y1="69.6" x2="399.6" y2="83.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="395.1" y="72.4" width="9" height="8.1" rx="1.5" fill="#D63A40"/>
+            <line x1="415.8" y1="80.5" x2="415.8" y2="92.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="411.2" y="80.6" width="9" height="8.4" rx="1.5" fill="#D63A40"/>
+            <line x1="431.9" y1="81.6" x2="431.9" y2="100.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="427.4" y="88.9" width="9" height="9.5" rx="1.5" fill="#D63A40"/>
+            <circle cx="92.7" cy="97.8" r="2.6" fill="#ECEEF1"/>
+            <text x="92.7" y="89.8" class="ex-d" fill="#ECEEF1" text-anchor="middle"></text>
+            <circle cx="157.3" cy="175" r="2.6" fill="#ECEEF1"/>
+            <text x="157.3" y="192" class="ex-d" fill="#ECEEF1" text-anchor="middle"></text>
+            <circle cx="221.9" cy="65.3" r="2.6" fill="#ECEEF1"/>
+            <text x="221.9" y="57.3" class="ex-d" fill="#ECEEF1" text-anchor="middle"></text>
+            <circle cx="286.5" cy="153.3" r="2.6" fill="#ECEEF1"/>
+            <text x="286.5" y="170.3" class="ex-d" fill="#ECEEF1" text-anchor="middle"></text>
+            <circle cx="351.2" cy="43.6" r="2.6" fill="#ECEEF1"/>
+            <text x="351.2" y="35.6" class="ex-d" fill="#ECEEF1" text-anchor="middle"></text>
+            <text x="221.9" y="56.3" class="ex-l" fill="#ECEEF1" text-anchor="middle">swing high</text>
+            <text x="286.5" y="172.3" class="ex-l" fill="#ECEEF1" text-anchor="middle">swing low</text>
+          </svg>
+          <figcaption><b>Example:</b> every dot is a swing: a high with lower highs on both sides of it, or a low with higher lows on both sides. The smaller ups and downs between them are noise on this timeframe.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>What Counts as a Swing</h3>
+        <p>A simple, objective rule helps: a swing high is a candle whose high is above the highs of the few candles on each side of it, and a swing low is the opposite. Many traders use two or three candles on each side. Bigger numbers mark only the major swings; smaller numbers mark more of them. Pick one and use it the same way every time, so you're not redrawing the structure to fit what you want to see.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 200" role="img" aria-label="The same move marked twice: every small turn, and only the swings that matter" xmlns="http://www.w3.org/2000/svg">
+            <text x="120" y="18" class="ex-k" fill="#ECEEF1" text-anchor="middle">Every wiggle</text>
+            <polyline points="22,172 26.9,167.2 31.8,154.6 36.7,148.1 41.6,152.3 46.5,129.8 51.4,129.6 56.3,127 61.2,116 66.1,123.6 71,131.9 75.9,128.2 80.8,140.8 85.7,146 90.6,137.5 95.5,130.2 100.4,132.5 105.3,112.3 110.2,110.5 115.1,113.1 120,88.4 124.9,92.4 129.8,84 134.7,86.4 139.6,99.2 144.5,104.6 149.4,106.1 154.3,114 159.2,108.8 164.1,92.9 169,88.6 173.9,90.4 178.8,64.9 183.7,68.5 188.6,63.7 193.5,45.7 198.4,42 203.3,47.1 208.2,45.4 213.1,54.4 218,58" fill="none" stroke="#C5CAD1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="36.7" cy="148.1" r="3.6" fill="#ECEEF1"/>
+            <circle cx="41.6" cy="152.3" r="3.6" fill="#ECEEF1"/>
+            <circle cx="61.2" cy="116" r="3.6" fill="#ECEEF1"/>
+            <circle cx="71" cy="131.9" r="3.6" fill="#ECEEF1"/>
+            <circle cx="75.9" cy="128.2" r="3.6" fill="#ECEEF1"/>
+            <circle cx="85.7" cy="146" r="3.6" fill="#ECEEF1"/>
+            <circle cx="95.5" cy="130.2" r="3.6" fill="#ECEEF1"/>
+            <circle cx="100.4" cy="132.5" r="3.6" fill="#ECEEF1"/>
+            <circle cx="110.2" cy="110.5" r="3.6" fill="#ECEEF1"/>
+            <circle cx="115.1" cy="113.1" r="3.6" fill="#ECEEF1"/>
+            <circle cx="120" cy="88.4" r="3.6" fill="#ECEEF1"/>
+            <circle cx="124.9" cy="92.4" r="3.6" fill="#ECEEF1"/>
+            <circle cx="129.8" cy="84" r="3.6" fill="#ECEEF1"/>
+            <circle cx="154.3" cy="114" r="3.6" fill="#ECEEF1"/>
+            <circle cx="169" cy="88.6" r="3.6" fill="#ECEEF1"/>
+            <circle cx="173.9" cy="90.4" r="3.6" fill="#ECEEF1"/>
+            <circle cx="178.8" cy="64.9" r="3.6" fill="#ECEEF1"/>
+            <circle cx="183.7" cy="68.5" r="3.6" fill="#ECEEF1"/>
+            <circle cx="198.4" cy="42" r="3.6" fill="#ECEEF1"/>
+            <circle cx="203.3" cy="47.1" r="3.6" fill="#ECEEF1"/>
+            <circle cx="208.2" cy="45.4" r="3.6" fill="#ECEEF1"/>
+            <text x="348" y="18" class="ex-k" fill="#ECEEF1" text-anchor="middle">Swings that matter</text>
+            <polyline points="250,172 254.9,167.2 259.8,154.6 264.7,148.1 269.6,152.3 274.5,129.8 279.4,129.6 284.3,127 289.2,116 294.1,123.6 299,131.9 303.9,128.2 308.8,140.8 313.7,146 318.6,137.5 323.5,130.2 328.4,132.5 333.3,112.3 338.2,110.5 343.1,113.1 348,88.4 352.9,92.4 357.8,84 362.7,86.4 367.6,99.2 372.5,104.6 377.4,106.1 382.3,114 387.2,108.8 392.1,92.9 397,88.6 401.9,90.4 406.8,64.9 411.7,68.5 416.6,63.7 421.5,45.7 426.4,42 431.3,47.1 436.2,45.4 441.1,54.4 446,58" fill="none" stroke="#C5CAD1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="289.2" cy="116" r="3.6" fill="#3CCBB0"/>
+            <circle cx="313.7" cy="146" r="3.6" fill="#3CCBB0"/>
+            <circle cx="357.8" cy="84" r="3.6" fill="#3CCBB0"/>
+            <circle cx="382.3" cy="114" r="3.6" fill="#3CCBB0"/>
+            <circle cx="426.4" cy="42" r="3.6" fill="#3CCBB0"/>
+            <text x="120" y="194" class="ex-l" fill="#9AA1AB" text-anchor="middle">21 marks: noise</text>
+            <text x="348" y="194" class="ex-l" fill="#3CCBB0" text-anchor="middle">5 marks: the trend</text>
+          </svg>
+          <figcaption><b>Example:</b> the same move marked twice. Left, every small turn is marked and the picture is noise. Right, only the turns that stand out from the candles around them are marked, and the uptrend is easy to read: higher highs, higher lows.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Impulse &amp; Pullback</h3>
+        <p>Trends move in two kinds of legs. Impulses go with the trend: strong, fast, with big candles. Pullbacks go against it: slower and smaller, often with overlapping candles. In a healthy trend, each impulse is clearly bigger than the pullback that follows. When pullbacks start to look as strong as the impulses, the trend is losing its grip.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="Impulses with the trend are longer and faster than the pullbacks against it" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28.1" y1="170.1" x2="28.1" y2="171.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23.6" y="170.7" width="9" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="44.2" y1="160.3" x2="44.2" y2="172.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="39.7" y="161" width="9" height="9.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="60.4" y1="148.2" x2="60.4" y2="161.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="55.9" y="150.8" width="9" height="10.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="76.5" y1="137.6" x2="76.5" y2="151.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="72" y="138.2" width="9" height="12.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="92.7" y1="125.8" x2="92.7" y2="140.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="88.2" y="129.6" width="9" height="8.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="108.8" y1="117.7" x2="108.8" y2="133.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="104.3" y="118.9" width="9" height="10.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="125" y1="105.1" x2="125" y2="120.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="120.5" y="109.6" width="9" height="9.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="141.2" y1="108.9" x2="141.2" y2="117.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="136.6" y="109.6" width="9" height="7.6" rx="1.5" fill="#D63A40"/>
+            <line x1="157.3" y1="115.7" x2="157.3" y2="122.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="152.8" y="117.2" width="9" height="4.8" rx="1.5" fill="#D63A40"/>
+            <line x1="173.5" y1="120.5" x2="173.5" y2="132.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="168.9" y="122" width="9" height="6.9" rx="1.5" fill="#D63A40"/>
+            <line x1="189.6" y1="127.7" x2="189.6" y2="140.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="185.1" y="128.9" width="9" height="7.4" rx="1.5" fill="#D63A40"/>
+            <line x1="205.8" y1="123.8" x2="205.8" y2="136.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="201.2" y="125.5" width="9" height="10.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="221.9" y1="110.9" x2="221.9" y2="126" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="217.4" y="112.4" width="9" height="13.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="238.1" y1="98.8" x2="238.1" y2="113.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="233.6" y="100.9" width="9" height="11.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="254.2" y1="83.8" x2="254.2" y2="101.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="249.7" y="85.7" width="9" height="15.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="270.4" y1="71.7" x2="270.4" y2="85.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="265.9" y="75.1" width="9" height="10.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="286.5" y1="59.2" x2="286.5" y2="79.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="282" y="63.8" width="9" height="11.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="302.7" y1="63.6" x2="302.7" y2="73" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="298.2" y="63.8" width="9" height="7.3" rx="1.5" fill="#D63A40"/>
+            <line x1="318.8" y1="71" x2="318.8" y2="79.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="314.3" y="71.1" width="9" height="5.1" rx="1.5" fill="#D63A40"/>
+            <line x1="335" y1="74.7" x2="335" y2="84.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="330.5" y="76.2" width="9" height="6.1" rx="1.5" fill="#D63A40"/>
+            <line x1="351.2" y1="79" x2="351.2" y2="94.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="346.6" y="82.3" width="9" height="8.3" rx="1.5" fill="#D63A40"/>
+            <line x1="367.3" y1="75.9" x2="367.3" y2="90.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="362.8" y="78.9" width="9" height="11.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="383.5" y1="67.8" x2="383.5" y2="81.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="378.9" y="68.8" width="9" height="10.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="399.6" y1="56.8" x2="399.6" y2="71.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="395.1" y="58" width="9" height="10.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="415.8" y1="45.3" x2="415.8" y2="58.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="411.2" y="48.6" width="9" height="9.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="431.9" y1="30" x2="431.9" y2="49.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="427.4" y="33.3" width="9" height="15.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="28.1" y1="181.9" x2="125" y2="115.1" stroke="#3CCBB0" stroke-width="2.6" stroke-opacity="0.6"/>
+            <line x1="125" y1="115.1" x2="189.6" y2="150.2" stroke="#7F8792" stroke-width="1.8" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <line x1="189.6" y1="150.2" x2="286.5" y2="69.2" stroke="#3CCBB0" stroke-width="2.6" stroke-opacity="0.6"/>
+            <line x1="286.5" y1="69.2" x2="351.2" y2="104.4" stroke="#7F8792" stroke-width="1.8" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <line x1="351.2" y1="104.4" x2="431.9" y2="40" stroke="#3CCBB0" stroke-width="2.6" stroke-opacity="0.6"/>
+            <text x="199.8" y="162.5" class="ex-k" fill="#3CCBB0" text-anchor="end">impulse</text>
+            <text x="345" y="130.4" class="ex-k" fill="#7F8792" text-anchor="start">pullback</text>
+          </svg>
+          <figcaption><b>Example:</b> each impulse (solid line) covers more ground, faster and with bigger candles, than the pullback after it (dashed line). As long as that stays true, the trend is healthy.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-trend">
+    <div class="section-head">
+      <span class="tag-blue">Trend</span>
+      <h2>Higher highs, higher lows.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Trend: HH/HL &amp; LH/LL</h3>
+        <p>An uptrend is a sequence of higher highs and higher lows — buyers keep pushing to new highs and defending higher levels on every pullback. A downtrend is the mirror image: lower highs and lower lows. As long as that sequence holds, the trend is intact, and that's the direction I want to be trading.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="An uptrend: higher highs and higher lows, labelled" xmlns="http://www.w3.org/2000/svg">
+            <line x1="27.8" y1="175.7" x2="27.8" y2="179.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23.4" y="178.5" width="8.7" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="43.3" y1="164.6" x2="43.3" y2="181.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="39" y="165.8" width="8.7" height="12.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="58.9" y1="155.9" x2="58.9" y2="168.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="54.5" y="157" width="8.7" height="8.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="74.4" y1="145.4" x2="74.4" y2="158.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="70.1" y="148.4" width="8.7" height="8.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="90" y1="130.8" x2="90" y2="150.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="85.6" y="134.4" width="8.7" height="14.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="105.6" y1="119.8" x2="105.6" y2="135" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="101.2" y="124.5" width="8.7" height="9.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="121.1" y1="123.8" x2="121.1" y2="128.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="116.8" y="124.5" width="8.7" height="1.8" rx="1.5" fill="#D63A40"/>
+            <line x1="136.7" y1="126" x2="136.7" y2="140.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="132.3" y="126.3" width="8.7" height="13.9" rx="1.5" fill="#D63A40"/>
+            <line x1="152.2" y1="140" x2="152.2" y2="146" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="147.9" y="140.2" width="8.7" height="5.2" rx="1.5" fill="#D63A40"/>
+            <line x1="167.8" y1="143.8" x2="167.8" y2="155.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="163.4" y="145.4" width="8.7" height="6.1" rx="1.5" fill="#D63A40"/>
+            <line x1="183.3" y1="133.8" x2="183.3" y2="151.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="179" y="138" width="8.7" height="13.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="198.9" y1="127.6" x2="198.9" y2="141.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="194.5" y="128" width="8.7" height="10" rx="1.5" fill="#0E7F6C"/>
+            <line x1="214.4" y1="110.3" x2="214.4" y2="128.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="210.1" y="112.1" width="8.7" height="15.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="230" y1="92.5" x2="230" y2="114" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="225.6" y="92.6" width="8.7" height="19.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="245.6" y1="81.2" x2="245.6" y2="93.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="241.2" y="85.8" width="8.7" height="6.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="261.1" y1="85.6" x2="261.1" y2="92.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="256.8" y="85.8" width="8.7" height="5.5" rx="1.5" fill="#D63A40"/>
+            <line x1="276.7" y1="89" x2="276.7" y2="100.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="272.3" y="91.3" width="8.7" height="7.8" rx="1.5" fill="#D63A40"/>
+            <line x1="292.2" y1="94.8" x2="292.2" y2="108.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="287.9" y="99.1" width="8.7" height="8.5" rx="1.5" fill="#D63A40"/>
+            <line x1="307.8" y1="106.1" x2="307.8" y2="116.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="303.4" y="107.7" width="8.7" height="5.2" rx="1.5" fill="#D63A40"/>
+            <line x1="323.3" y1="96.5" x2="323.3" y2="112.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="319" y="97.9" width="8.7" height="15" rx="1.5" fill="#0E7F6C"/>
+            <line x1="338.9" y1="83.9" x2="338.9" y2="99.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="334.5" y="86.8" width="8.7" height="11.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="354.4" y1="71.4" x2="354.4" y2="88.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="350.1" y="73.2" width="8.7" height="13.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="370" y1="55.6" x2="370" y2="74.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="365.6" y="59.4" width="8.7" height="13.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="385.6" y1="42.5" x2="385.6" y2="60.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="381.2" y="47.2" width="8.7" height="12.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="401.1" y1="46.7" x2="401.1" y2="52.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="396.8" y="47.2" width="8.7" height="4.6" rx="1.5" fill="#D63A40"/>
+            <line x1="416.7" y1="49.4" x2="416.7" y2="59.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="412.3" y="51.8" width="8.7" height="6.9" rx="1.5" fill="#D63A40"/>
+            <line x1="432.2" y1="57.3" x2="432.2" y2="66.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="427.9" y="58.6" width="8.7" height="4" rx="1.5" fill="#D63A40"/>
+            <circle cx="105.6" cy="114.8" r="2.6" fill="#ECEEF1"/>
+            <text x="105.6" y="106.8" class="ex-d" fill="#ECEEF1" text-anchor="middle">H</text>
+            <circle cx="167.8" cy="160.4" r="2.6" fill="#3CCBB0"/>
+            <text x="167.8" y="177.4" class="ex-d" fill="#3CCBB0" text-anchor="middle">HL</text>
+            <circle cx="245.6" cy="76.2" r="2.6" fill="#3CCBB0"/>
+            <text x="245.6" y="68.2" class="ex-d" fill="#3CCBB0" text-anchor="middle">HH</text>
+            <circle cx="307.8" cy="121.7" r="2.6" fill="#3CCBB0"/>
+            <text x="307.8" y="138.7" class="ex-d" fill="#3CCBB0" text-anchor="middle">HL</text>
+            <circle cx="385.6" cy="37.5" r="2.6" fill="#3CCBB0"/>
+            <text x="385.6" y="29.5" class="ex-d" fill="#3CCBB0" text-anchor="middle">HH</text>
+          </svg>
+          <figcaption><b>Example:</b> each high above the one before (HH) and each low above the one before (HL): an uptrend. As long as the next pullback holds above the last HL, the sequence is intact.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Strong vs. Weak Trends</h3>
+        <p>Not all trends are equal. A strong trend makes big impulses and shallow pullbacks, and each new high clears the last one easily. A weakening trend still makes higher highs, but by smaller margins, with deeper and longer pullbacks in between. The sequence is intact, but the push behind it is fading: a time to be more careful, not more aggressive.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 200" role="img" aria-label="A strong trend with long impulses and shallow pullbacks, against a weakening trend" xmlns="http://www.w3.org/2000/svg">
+            <text x="116" y="16" class="ex-k" fill="#3CCBB0" text-anchor="middle">Strong</text>
+            <polyline points="16,170 56,122 74,134 114,84 132,96 172,46 188,56 212,30" fill="none" stroke="#3CCBB0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="56" cy="122" r="3" fill="#3CCBB0"/>
+            <circle cx="74" cy="134" r="3" fill="#3CCBB0"/>
+            <circle cx="114" cy="84" r="3" fill="#3CCBB0"/>
+            <circle cx="132" cy="96" r="3" fill="#3CCBB0"/>
+            <circle cx="172" cy="46" r="3" fill="#3CCBB0"/>
+            <circle cx="188" cy="56" r="3" fill="#3CCBB0"/>
+            <circle cx="212" cy="30" r="3" fill="#3CCBB0"/>
+            <text x="344" y="16" class="ex-k" fill="#7F8792" text-anchor="middle">Weakening</text>
+            <polyline points="244,170 288,114 314,146 348,102 378,132 404,96 430,122 450,92" fill="none" stroke="#7F8792" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="288" cy="114" r="3" fill="#7F8792"/>
+            <circle cx="314" cy="146" r="3" fill="#7F8792"/>
+            <circle cx="348" cy="102" r="3" fill="#7F8792"/>
+            <circle cx="378" cy="132" r="3" fill="#7F8792"/>
+            <circle cx="404" cy="96" r="3" fill="#7F8792"/>
+            <circle cx="430" cy="122" r="3" fill="#7F8792"/>
+            <circle cx="450" cy="92" r="3" fill="#7F8792"/>
+            <text x="116" y="194" class="ex-l" fill="#9AA1AB" text-anchor="middle">long pushes, shallow pullbacks</text>
+            <text x="344" y="194" class="ex-l" fill="#9AA1AB" text-anchor="middle">new highs by less, deeper pullbacks</text>
+          </svg>
+          <figcaption><b>Example:</b> both make higher highs and higher lows. On the left, each push clears the last high easily and pullbacks are shallow. On the right, each new high is only a little higher and the pullbacks get deeper: the trend is still there, but the push behind it is fading.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Pullback Depth</h3>
+        <p>How much of the impulse a pullback gives back says a lot about the trend. A shallow pullback, a third or less, shows buyers who don't want to wait. Around half is normal. A pullback that gives back most of the impulse shows the trend is struggling, and one that gives back all of it puts the last higher low, and the trend, at risk.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="A pullback measured against the impulse before it: here it gives back half" xmlns="http://www.w3.org/2000/svg">
+            <line x1="26.7" y1="174.9" x2="26.7" y2="176.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="22.9" y="175.1" width="7.5" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="40" y1="161" x2="40" y2="178" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="36.3" y="162.1" width="7.5" height="13" rx="1.5" fill="#0E7F6C"/>
+            <line x1="53.3" y1="141.4" x2="53.3" y2="164.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="49.6" y="146.3" width="7.5" height="15.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="66.7" y1="130.8" x2="66.7" y2="148.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="62.9" y="133" width="7.5" height="13.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="80" y1="118.9" x2="80" y2="134.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="76.3" y="119.6" width="7.5" height="13.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="93.3" y1="97.2" x2="93.3" y2="122.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="89.6" y="104.2" width="7.5" height="15.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="106.7" y1="94" x2="106.7" y2="106.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="102.9" y="94.6" width="7.5" height="9.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="120" y1="74.3" x2="120" y2="95.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="116.3" y="78.4" width="7.5" height="16.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="133.3" y1="66.5" x2="133.3" y2="79.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="129.6" y="67.5" width="7.5" height="11" rx="1.5" fill="#0E7F6C"/>
+            <line x1="146.7" y1="43.1" x2="146.7" y2="70.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="142.9" y="49.4" width="7.5" height="18" rx="1.5" fill="#0E7F6C"/>
+            <line x1="160" y1="49.3" x2="160" y2="62.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="156.3" y="49.4" width="7.5" height="11.8" rx="1.5" fill="#D63A40"/>
+            <line x1="173.3" y1="55.4" x2="173.3" y2="72.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="169.6" y="61.2" width="7.5" height="9" rx="1.5" fill="#D63A40"/>
+            <line x1="186.7" y1="69.4" x2="186.7" y2="86" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="182.9" y="70.2" width="7.5" height="12.3" rx="1.5" fill="#D63A40"/>
+            <line x1="200" y1="78" x2="200" y2="96.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="196.3" y="82.5" width="7.5" height="10.3" rx="1.5" fill="#D63A40"/>
+            <line x1="213.3" y1="92.6" x2="213.3" y2="106.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="209.6" y="92.8" width="7.5" height="11.2" rx="1.5" fill="#D63A40"/>
+            <line x1="226.7" y1="102" x2="226.7" y2="112.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="222.9" y="103.9" width="7.5" height="4.1" rx="1.5" fill="#D63A40"/>
+            <line x1="240" y1="94.7" x2="240" y2="108" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="236.3" y="95" width="7.5" height="13" rx="1.5" fill="#0E7F6C"/>
+            <line x1="253.3" y1="76.7" x2="253.3" y2="95.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="249.6" y="78" width="7.5" height="17" rx="1.5" fill="#0E7F6C"/>
+            <line x1="266.7" y1="59.7" x2="266.7" y2="78.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="262.9" y="62.6" width="7.5" height="15.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="280" y1="48" x2="280" y2="64.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="276.3" y="48" width="7.5" height="14.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="293.3" y1="32.6" x2="293.3" y2="49.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="289.6" y="33.7" width="7.5" height="14.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="20" y1="43.1" x2="446" y2="43.1" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+            <line x1="20" y1="176.5" x2="446" y2="176.5" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+            <line x1="146.7" y1="109.8" x2="446" y2="109.8" stroke="#A8A4FF" stroke-width="1.3" stroke-opacity="0.8" stroke-dasharray="5 4"/>
+            <line x1="330" y1="43.1" x2="330" y2="176.5" stroke="#3CCBB0" stroke-width="1.8"/>
+            <line x1="372" y1="43.1" x2="372" y2="112.2" stroke="#FF7068" stroke-width="1.8"/>
+            <text x="336" y="164.5" class="ex-l" fill="#3CCBB0" text-anchor="start">impulse</text>
+            <text x="378" y="65.1" class="ex-l" fill="#FF7068" text-anchor="start">pullback</text>
+            <text x="446" y="103.8" class="ex-d" fill="#A8A4FF" text-anchor="end">50%</text>
+          </svg>
+          <figcaption><b>Example:</b> the impulse runs from the low to the high; the pullback gives back half of it before buyers return. About half is a normal pullback. A third or less shows eager buyers; most of the impulse or more puts the trend at risk.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>The Last Higher Low</h3>
+        <p>In an uptrend, the most important level on the chart is the last higher low: the price where buyers last stepped in strongly enough to start a new push. As long as price stays above it, the trend is intact. If it breaks, the sequence of higher lows is over and the trend is in question. In a downtrend, the last lower high does the same job.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="The last higher low as the line that keeps an uptrend intact" xmlns="http://www.w3.org/2000/svg">
+            <line x1="27.8" y1="175.3" x2="27.8" y2="180.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23.4" y="177.2" width="8.7" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="43.3" y1="164.7" x2="43.3" y2="178.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="39" y="166.9" width="8.7" height="10.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="58.9" y1="149.5" x2="58.9" y2="169.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="54.5" y="150.5" width="8.7" height="16.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="74.4" y1="143.3" x2="74.4" y2="153" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="70.1" y="143.3" width="8.7" height="7.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="90" y1="129.4" x2="90" y2="143.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="85.6" y="130.2" width="8.7" height="13.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="105.6" y1="113.5" x2="105.6" y2="132" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="101.2" y="118.5" width="8.7" height="11.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="121.1" y1="117.8" x2="121.1" y2="129.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="116.8" y="118.5" width="8.7" height="7.3" rx="1.5" fill="#D63A40"/>
+            <line x1="136.7" y1="123.3" x2="136.7" y2="135.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="132.3" y="125.8" width="8.7" height="7.4" rx="1.5" fill="#D63A40"/>
+            <line x1="152.2" y1="132.7" x2="152.2" y2="140.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="147.9" y="133.2" width="8.7" height="5.7" rx="1.5" fill="#D63A40"/>
+            <line x1="167.8" y1="138.9" x2="167.8" y2="152" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="163.4" y="138.9" width="8.7" height="9" rx="1.5" fill="#D63A40"/>
+            <line x1="183.3" y1="131.5" x2="183.3" y2="147.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="179" y="134.1" width="8.7" height="13.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="198.9" y1="112.3" x2="198.9" y2="137.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="194.5" y="116.3" width="8.7" height="17.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="214.4" y1="102.8" x2="214.4" y2="118.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="210.1" y="104.4" width="8.7" height="11.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="230" y1="90" x2="230" y2="105.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="225.6" y="90.6" width="8.7" height="13.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="245.6" y1="71.5" x2="245.6" y2="90.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="241.2" y="76.5" width="8.7" height="14.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="261.1" y1="75.7" x2="261.1" y2="88.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="256.8" y="76.5" width="8.7" height="10.7" rx="1.5" fill="#D63A40"/>
+            <line x1="276.7" y1="82.9" x2="276.7" y2="98.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="272.3" y="87.2" width="8.7" height="8.1" rx="1.5" fill="#D63A40"/>
+            <line x1="292.2" y1="93.3" x2="292.2" y2="108.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="287.9" y="95.3" width="8.7" height="11" rx="1.5" fill="#D63A40"/>
+            <line x1="307.8" y1="105.5" x2="307.8" y2="118.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="303.4" y="106.3" width="8.7" height="8" rx="1.5" fill="#D63A40"/>
+            <line x1="323.3" y1="101.1" x2="323.3" y2="114.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="319" y="103.5" width="8.7" height="10.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="338.9" y1="96.3" x2="338.9" y2="104.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="334.5" y="98.7" width="8.7" height="4.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="354.4" y1="90.4" x2="354.4" y2="99.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="350.1" y="90.4" width="8.7" height="8.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="370" y1="84.7" x2="370" y2="92" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="365.6" y="84.9" width="8.7" height="5.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="385.6" y1="76.1" x2="385.6" y2="85" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="381.2" y="79.1" width="8.7" height="5.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="401.1" y1="63.5" x2="401.1" y2="79.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="396.8" y="64.8" width="8.7" height="14.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="416.7" y1="44.5" x2="416.7" y2="66" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="412.3" y="47.8" width="8.7" height="16.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="432.2" y1="38.1" x2="432.2" y2="49.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="427.9" y="38.8" width="8.7" height="9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="307.8" y1="118.5" x2="446" y2="118.5" stroke="#3CCBB0" stroke-width="1.3" stroke-opacity="0.75" stroke-dasharray="5 4"/>
+            <circle cx="307.8" cy="123.5" r="2.6" fill="#3CCBB0"/>
+            <text x="307.8" y="140.5" class="ex-d" fill="#3CCBB0" text-anchor="middle">last HL</text>
+            <text x="446" y="162.5" class="ex-l" fill="#3CCBB0" text-anchor="end">uptrend intact above this line</text>
+          </svg>
+          <figcaption><b>Example:</b> after the last higher low, price pulls back again but stays above it, and the trend carries on. Had it broken below that low, the sequence of higher lows would have ended.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-breaks">
+    <div class="section-head">
+      <span class="tag-blue">Breaks</span>
+      <h2>When the sequence changes.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Breakouts &amp; Trend Changes</h3>
+        <p>When price breaks the last swing high in an uptrend — or the last swing low in a downtrend — the trend is confirmed and continuing. The first warning of a trend change is the opposite: price breaking the last swing point against the trend, like a downtrend finally taking out its last lower high. I use that first break to stop adding to a position, and a new higher low and higher high to flip my bias entirely.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 224" role="img" aria-label="A downtrend breaks its last lower high, then makes a higher low and a higher high" xmlns="http://www.w3.org/2000/svg">
+            <line x1="26.6" y1="41.5" x2="26.6" y2="46.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="22.9" y="41.8" width="7.4" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="39.7" y1="36.5" x2="39.7" y2="59.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="36" y="41.8" width="7.4" height="16.5" rx="1.5" fill="#D63A40"/>
+            <line x1="52.8" y1="57" x2="52.8" y2="71.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="49.1" y="58.3" width="7.4" height="11.7" rx="1.5" fill="#D63A40"/>
+            <line x1="65.9" y1="68.4" x2="65.9" y2="88.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="62.3" y="70" width="7.4" height="16.4" rx="1.5" fill="#D63A40"/>
+            <line x1="79.1" y1="86" x2="79.1" y2="107" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="75.4" y="86.4" width="7.4" height="14.7" rx="1.5" fill="#D63A40"/>
+            <line x1="92.2" y1="85.2" x2="92.2" y2="102.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="88.5" y="87.4" width="7.4" height="13.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="105.3" y1="76.1" x2="105.3" y2="91" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="101.6" y="76.3" width="7.4" height="11.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="118.4" y1="61.6" x2="118.4" y2="78.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="114.8" y="66.5" width="7.4" height="9.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="131.6" y1="66.5" x2="131.6" y2="93.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="127.9" y="66.5" width="7.4" height="22.2" rx="1.5" fill="#D63A40"/>
+            <line x1="144.7" y1="87.1" x2="144.7" y2="100.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="141" y="88.7" width="7.4" height="11.2" rx="1.5" fill="#D63A40"/>
+            <line x1="157.8" y1="95" x2="157.8" y2="118.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="154.1" y="99.9" width="7.4" height="18" rx="1.5" fill="#D63A40"/>
+            <line x1="170.9" y1="115" x2="170.9" y2="146.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="167.3" y="117.9" width="7.4" height="22.8" rx="1.5" fill="#D63A40"/>
+            <line x1="184.1" y1="128.3" x2="184.1" y2="141.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="180.4" y="130.6" width="7.4" height="10" rx="1.5" fill="#0E7F6C"/>
+            <line x1="197.2" y1="114.3" x2="197.2" y2="135.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="193.5" y="116.6" width="7.4" height="14.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="210.3" y1="101.1" x2="210.3" y2="117" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="206.6" y="106.1" width="7.4" height="10.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="223.4" y1="106.1" x2="223.4" y2="128.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="219.8" y="106.1" width="7.4" height="19.5" rx="1.5" fill="#D63A40"/>
+            <line x1="236.6" y1="123.8" x2="236.6" y2="136.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="232.9" y="125.5" width="7.4" height="10.2" rx="1.5" fill="#D63A40"/>
+            <line x1="249.7" y1="132.3" x2="249.7" y2="153.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="246" y="135.7" width="7.4" height="17.7" rx="1.5" fill="#D63A40"/>
+            <line x1="262.8" y1="150.2" x2="262.8" y2="176.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="259.1" y="153.5" width="7.4" height="16.8" rx="1.5" fill="#D63A40"/>
+            <line x1="275.9" y1="149.6" x2="275.9" y2="171.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="272.3" y="151.9" width="7.4" height="18.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="289.1" y1="128.5" x2="289.1" y2="152.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="285.4" y="130.6" width="7.4" height="21.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="302.2" y1="105.2" x2="302.2" y2="132.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="298.5" y="109" width="7.4" height="21.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="315.3" y1="85.3" x2="315.3" y2="109.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="311.6" y="91.2" width="7.4" height="17.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="328.4" y1="90.2" x2="328.4" y2="103.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="324.8" y="91.2" width="7.4" height="10.9" rx="1.5" fill="#D63A40"/>
+            <line x1="341.6" y1="100.1" x2="341.6" y2="116" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="337.9" y="102.1" width="7.4" height="8.6" rx="1.5" fill="#D63A40"/>
+            <line x1="354.7" y1="109.3" x2="354.7" y2="126.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="351" y="110.7" width="7.4" height="11" rx="1.5" fill="#D63A40"/>
+            <line x1="367.8" y1="118.6" x2="367.8" y2="136.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="364.1" y="121.7" width="7.4" height="9.1" rx="1.5" fill="#D63A40"/>
+            <line x1="380.9" y1="117.8" x2="380.9" y2="131.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="377.3" y="119.5" width="7.4" height="11.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="394.1" y1="102.2" x2="394.1" y2="124.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="390.4" y="105.5" width="7.4" height="14" rx="1.5" fill="#0E7F6C"/>
+            <line x1="407.2" y1="81.1" x2="407.2" y2="108.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="403.5" y="84.8" width="7.4" height="20.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="420.3" y1="70.7" x2="420.3" y2="88.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="416.6" y="74.7" width="7.4" height="10.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="433.4" y1="59.6" x2="433.4" y2="77.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="429.8" y="61.6" width="7.4" height="13.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="210.3" y1="101.1" x2="315.3" y2="101.1" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <circle cx="79.1" cy="112" r="2.6" fill="#FF7068"/>
+            <text x="79.1" y="129" class="ex-d" fill="#FF7068" text-anchor="middle">LL</text>
+            <circle cx="118.4" cy="56.6" r="2.6" fill="#FF7068"/>
+            <text x="118.4" y="48.6" class="ex-d" fill="#FF7068" text-anchor="middle">LH</text>
+            <circle cx="170.9" cy="151.6" r="2.6" fill="#FF7068"/>
+            <text x="170.9" y="168.6" class="ex-d" fill="#FF7068" text-anchor="middle">LL</text>
+            <circle cx="210.3" cy="96.1" r="2.6" fill="#FF7068"/>
+            <text x="210.3" y="88.1" class="ex-d" fill="#FF7068" text-anchor="middle">LH</text>
+            <circle cx="262.8" cy="181.3" r="2.6" fill="#FF7068"/>
+            <text x="262.8" y="198.3" class="ex-d" fill="#FF7068" text-anchor="middle">LL</text>
+            <circle cx="315.3" cy="80.3" r="2.6" fill="#3CCBB0"/>
+            <text x="315.3" y="72.3" class="ex-d" fill="#3CCBB0" text-anchor="middle">HH</text>
+            <circle cx="367.8" cy="141.7" r="2.6" fill="#3CCBB0"/>
+            <text x="367.8" y="158.7" class="ex-d" fill="#3CCBB0" text-anchor="middle">HL</text>
+            <text x="298.2" y="34" class="ex-l" fill="#ECEEF1" text-anchor="end">breaks the last LH</text>
+            <line x1="300.2" y1="40" x2="302.2" y2="97.1" stroke="#ECEEF1" stroke-width="1" stroke-opacity="0.5"/>
+          </svg>
+          <figcaption><b>Example:</b> a downtrend makes lower highs (LH) and lower lows (LL). Then price breaks above the last lower high: the first warning. It pulls back to a higher low (HL) and goes on to a new high: now the structure has turned up.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>A Break That Holds vs. One That Fails</h3>
+        <p>Breaking a swing point is only the first step; what matters is what price does next. A break that holds closes beyond the level and keeps going. A break that fails pokes through, can't stay there and closes back inside, and the traders who bought the break are left on the wrong side. Failed breaks often lead to a fast move the other way.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 206" role="img" aria-label="A breakout that holds against a breakout that fails" xmlns="http://www.w3.org/2000/svg">
+            <line x1="23" y1="150.2" x2="23" y2="151.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="19.1" y="151.7" width="7.8" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="37" y1="135.5" x2="37" y2="152.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="33.1" y="138.3" width="7.8" height="13.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="51" y1="117.7" x2="51" y2="143.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="47.1" y="118.3" width="7.8" height="20" rx="1.5" fill="#0E7F6C"/>
+            <line x1="65" y1="100" x2="65" y2="122.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="61.1" y="103" width="7.8" height="15.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="79" y1="101.6" x2="79" y2="119.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="75.1" y="103" width="7.8" height="12.9" rx="1.5" fill="#D63A40"/>
+            <line x1="93" y1="115.1" x2="93" y2="136" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="89.1" y="115.9" width="7.8" height="11.5" rx="1.5" fill="#D63A40"/>
+            <line x1="107" y1="112.4" x2="107" y2="127.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="103.1" y="112.9" width="7.8" height="14.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="121" y1="103.6" x2="121" y2="113.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="117.1" y="104.8" width="7.8" height="8.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="135" y1="94.3" x2="135" y2="109.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="131.1" y="96.9" width="7.8" height="7.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="149" y1="78.7" x2="149" y2="99.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="145.1" y="81.1" width="7.8" height="15.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="163" y1="69.3" x2="163" y2="82.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="159.1" y="72.6" width="7.8" height="8.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="177" y1="58.4" x2="177" y2="73.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="173.1" y="60" width="7.8" height="12.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="191" y1="50.3" x2="191" y2="67.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="187.1" y="55.1" width="7.8" height="5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="205" y1="43.4" x2="205" y2="56" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="201.1" y="48.2" width="7.8" height="6.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="16" y1="90.8" x2="216" y2="90.8" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <text x="116" y="18" class="ex-k" fill="#3CCBB0" text-anchor="middle">Break that holds</text>
+            <text x="116" y="196" class="ex-l" fill="#9AA1AB" text-anchor="middle">closes above and keeps going</text>
+            <line x1="255" y1="151.1" x2="255" y2="152.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="251.1" y="151.7" width="7.8" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="269" y1="135" x2="269" y2="153.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="265.1" y="138.9" width="7.8" height="12.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="283" y1="119.8" x2="283" y2="141" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="279.1" y="121.7" width="7.8" height="17.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="297" y1="101.6" x2="297" y2="122" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="293.1" y="103" width="7.8" height="18.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="311" y1="99.2" x2="311" y2="117.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="307.1" y="103" width="7.8" height="13.5" rx="1.5" fill="#D63A40"/>
+            <line x1="325" y1="113.6" x2="325" y2="127.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="321.1" y="116.5" width="7.8" height="10.8" rx="1.5" fill="#D63A40"/>
+            <line x1="339" y1="112" x2="339" y2="129.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="335.1" y="119.8" width="7.8" height="7.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="353" y1="105.4" x2="353" y2="122.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="349.1" y="106.5" width="7.8" height="13.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="367" y1="95.8" x2="367" y2="109.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="363.1" y="96.9" width="7.8" height="9.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="381" y1="76.2" x2="381" y2="104.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="377.1" y="96.9" width="7.8" height="4.9" rx="1.5" fill="#D63A40"/>
+            <line x1="395" y1="80.1" x2="395" y2="103.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="391.1" y="100.6" width="7.8" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="409" y1="96.9" x2="409" y2="118.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="405.1" y="100.6" width="7.8" height="17.4" rx="1.5" fill="#D63A40"/>
+            <line x1="423" y1="114.9" x2="423" y2="134.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="419.1" y="118" width="7.8" height="12" rx="1.5" fill="#D63A40"/>
+            <line x1="437" y1="129.8" x2="437" y2="146.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="433.1" y="130" width="7.8" height="15.6" rx="1.5" fill="#D63A40"/>
+            <line x1="248" y1="90.8" x2="448" y2="90.8" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <text x="348" y="18" class="ex-k" fill="#FF7068" text-anchor="middle">Break that fails</text>
+            <text x="348" y="196" class="ex-l" fill="#9AA1AB" text-anchor="middle">closes back below and reverses</text>
+          </svg>
+          <figcaption><b>Example:</b> both charts break the same high. Left, the candle closes above it and the next ones keep going. Right, the candle pokes above, closes back below, and price turns down: the buyers of the break are now on the wrong side.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Retests</h3>
+        <p>After a clean break, price often comes back to the level it broke. In a healthy break, the old high now acts as support: buyers defend it and the move continues. If price falls back through it instead, the break has failed.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="After breaking a high, price comes back to it and the old high holds as support" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28.4" y1="168" x2="28.4" y2="174.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23.7" y="173.5" width="9.4" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="45.2" y1="155.9" x2="45.2" y2="174" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="40.5" y="156.5" width="9.4" height="17" rx="1.5" fill="#0E7F6C"/>
+            <line x1="62" y1="145.2" x2="62" y2="157.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="57.3" y="146" width="9.4" height="10.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="78.8" y1="125" x2="78.8" y2="146.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="74.1" y="125.5" width="9.4" height="20.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="95.6" y1="106" x2="95.6" y2="128.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="90.9" y="112.1" width="9.4" height="13.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="112.4" y1="111.1" x2="112.4" y2="128.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="107.7" y="112.1" width="9.4" height="10.3" rx="1.5" fill="#D63A40"/>
+            <line x1="129.2" y1="116" x2="129.2" y2="143.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="124.5" y="122.4" width="9.4" height="16.2" rx="1.5" fill="#D63A40"/>
+            <line x1="146" y1="137.3" x2="146" y2="142.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="141.3" y="138.6" width="9.4" height="2.8" rx="1.5" fill="#D63A40"/>
+            <line x1="162.8" y1="140.3" x2="162.8" y2="158.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="158.1" y="141.4" width="9.4" height="11.7" rx="1.5" fill="#D63A40"/>
+            <line x1="179.6" y1="142.2" x2="179.6" y2="153.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="174.9" y="142.8" width="9.4" height="10.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="196.4" y1="134.5" x2="196.4" y2="144.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="191.7" y="136.2" width="9.4" height="6.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="213.2" y1="118.4" x2="213.2" y2="146.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="208.5" y="122" width="9.4" height="14.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="230" y1="115.6" x2="230" y2="125.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="225.3" y="117.2" width="9.4" height="4.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="246.8" y1="94.6" x2="246.8" y2="123.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="242.1" y="97.3" width="9.4" height="20" rx="1.5" fill="#0E7F6C"/>
+            <line x1="263.6" y1="80.8" x2="263.6" y2="102.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="258.9" y="81.2" width="9.4" height="16.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="280.4" y1="60.9" x2="280.4" y2="85.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="275.7" y="66.1" width="9.4" height="15.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="297.2" y1="66.1" x2="297.2" y2="76.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="292.5" y="66.1" width="9.4" height="6.4" rx="1.5" fill="#D63A40"/>
+            <line x1="314" y1="70.8" x2="314" y2="93.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="309.3" y="72.4" width="9.4" height="13.6" rx="1.5" fill="#D63A40"/>
+            <line x1="330.8" y1="83.2" x2="330.8" y2="99.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="326.1" y="86" width="9.4" height="13.3" rx="1.5" fill="#D63A40"/>
+            <line x1="347.6" y1="98.7" x2="347.6" y2="110.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="342.9" y="99.3" width="9.4" height="6.6" rx="1.5" fill="#D63A40"/>
+            <line x1="364.4" y1="89.6" x2="364.4" y2="106" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="359.7" y="93.5" width="9.4" height="12.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="381.2" y1="78.8" x2="381.2" y2="96.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="376.5" y="81.9" width="9.4" height="11.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="398" y1="64.6" x2="398" y2="85.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="393.3" y="65.9" width="9.4" height="16" rx="1.5" fill="#0E7F6C"/>
+            <line x1="414.8" y1="47.9" x2="414.8" y2="67.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="410.1" y="50.1" width="9.4" height="15.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="431.6" y1="35.3" x2="431.6" y2="50.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="426.9" y="40.5" width="9.4" height="9.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="95.6" y1="106" x2="446" y2="106" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <text x="95.6" y="94" class="ex-l" fill="#ECEEF1" text-anchor="middle">old high</text>
+            <circle cx="347.6" cy="110.1" r="11" fill="none" stroke="#3CCBB0" stroke-width="2"/>
+            <text x="347.6" y="140.1" class="ex-k" fill="#3CCBB0" text-anchor="middle">retest holds</text>
+          </svg>
+          <figcaption><b>Example:</b> price breaks above the old high, runs, and then comes back to it. The old high now acts as support: buyers defend it, and the trend continues.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Closes vs. Wicks</h3>
+        <p>Decide what counts as a break before it happens. A wick through a level shows that price tried and was pushed back; a candle that closes beyond it shows the market accepted that price, at least for that candle. Many traders only count closes on their own timeframe, which filters out most of the probes.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 196" role="img" aria-label="A wick through a level compared with a candle that closes beyond it" xmlns="http://www.w3.org/2000/svg">
+            <text x="116" y="18" class="ex-k" fill="#FF7068" text-anchor="middle">Wick through</text>
+            <line x1="16" y1="80" x2="216" y2="80" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <line x1="116" y1="36" x2="116" y2="122" stroke="#D63A40" stroke-width="1.8"/>
+            <rect x="103" y="98" width="26" height="14" rx="2" fill="#D63A40"/>
+            <line x1="52" y1="106" x2="52" y2="134" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="44" y="112" width="16" height="16" rx="2" fill="#0E7F6C" fill-opacity="0.5"/>
+            <line x1="80" y1="98" x2="80" y2="122" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="72" y="104" width="16" height="12" rx="2" fill="#0E7F6C" fill-opacity="0.5"/>
+            <text x="116" y="186" class="ex-l" fill="#9AA1AB" text-anchor="middle">a probe: closed back below</text>
+            <text x="348" y="18" class="ex-k" fill="#3CCBB0" text-anchor="middle">Close beyond</text>
+            <line x1="248" y1="80" x2="448" y2="80" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+            <line x1="348" y1="50" x2="348" y2="120" stroke="#0E7F6C" stroke-width="1.8"/>
+            <rect x="335" y="58" width="26" height="54" rx="2" fill="#0E7F6C"/>
+            <line x1="284" y1="106" x2="284" y2="134" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="276" y="112" width="16" height="16" rx="2" fill="#0E7F6C" fill-opacity="0.5"/>
+            <line x1="312" y1="98" x2="312" y2="122" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="304" y="104" width="16" height="12" rx="2" fill="#0E7F6C" fill-opacity="0.5"/>
+            <text x="348" y="186" class="ex-l" fill="#9AA1AB" text-anchor="middle">a break: closed above</text>
+            <text x="18" y="74" class="ex-h" fill="#9AA1AB" text-anchor="start">level</text>
+          </svg>
+          <figcaption><b>Example:</b> left, the high goes through the level but the candle closes back below it: price tried and was pushed back. Right, the candle closes above the level: the market accepted that price, at least for now.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-range">
+    <div class="section-head">
+      <span class="tag-blue">Range</span>
+      <h2>When there's no trend.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Trend vs. Range</h3>
+        <p>Not every chart has a trend. When price stops making new highs and new lows and starts rotating between the same levels, structure is telling me the market is ranging — in auction terms, it's in balance. That changes how I trade it completely — and it's where Auction Market Theory and Volume Profile come in.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="An uptrend that turns into a range between a high and a low that keep holding" xmlns="http://www.w3.org/2000/svg">
+            <line x1="25.7" y1="163.5" x2="25.7" y2="173.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="22.5" y="170" width="6.4" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="37" y1="156.5" x2="37" y2="172.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="33.8" y="157.3" width="6.4" height="12.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="48.4" y1="145.7" x2="48.4" y2="157.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="45.2" y="147.3" width="6.4" height="10" rx="1.5" fill="#0E7F6C"/>
+            <line x1="59.7" y1="130.1" x2="59.7" y2="147.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="56.6" y="133.1" width="6.4" height="14.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="71.1" y1="118.4" x2="71.1" y2="133.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="67.9" y="119.6" width="6.4" height="13.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="82.4" y1="104" x2="82.4" y2="122.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="79.3" y="110" width="6.4" height="9.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="93.8" y1="109.6" x2="93.8" y2="122.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="90.6" y="110" width="6.4" height="11.9" rx="1.5" fill="#D63A40"/>
+            <line x1="105.1" y1="121.1" x2="105.1" y2="130" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="102" y="121.9" width="6.4" height="4.2" rx="1.5" fill="#D63A40"/>
+            <line x1="116.5" y1="123.8" x2="116.5" y2="140" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="113.3" y="126.1" width="6.4" height="8.9" rx="1.5" fill="#D63A40"/>
+            <line x1="127.8" y1="115.4" x2="127.8" y2="135" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="124.7" y="115.9" width="6.4" height="19.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="139.2" y1="99.1" x2="139.2" y2="117.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="136" y="103.1" width="6.4" height="12.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="150.5" y1="83.2" x2="150.5" y2="107.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="147.4" y="84.4" width="6.4" height="18.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="161.9" y1="63.7" x2="161.9" y2="86.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="158.7" y="66.4" width="6.4" height="17.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="173.2" y1="44" x2="173.2" y2="67.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="170.1" y="50" width="6.4" height="16.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="184.6" y1="49" x2="184.6" y2="60" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="181.4" y="50" width="6.4" height="9.2" rx="1.5" fill="#D63A40"/>
+            <line x1="195.9" y1="58.1" x2="195.9" y2="72.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="192.8" y="59.2" width="6.4" height="12.2" rx="1.5" fill="#D63A40"/>
+            <line x1="207.3" y1="70.7" x2="207.3" y2="83.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="204.1" y="71.3" width="6.4" height="7" rx="1.5" fill="#D63A40"/>
+            <line x1="218.6" y1="75.8" x2="218.6" y2="94" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="215.5" y="78.3" width="6.4" height="11.7" rx="1.5" fill="#D63A40"/>
+            <line x1="230" y1="77" x2="230" y2="90" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="226.8" y="77.7" width="6.4" height="12.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="241.4" y1="64.8" x2="241.4" y2="77.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="238.2" y="68.5" width="6.4" height="9.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="252.7" y1="56.5" x2="252.7" y2="73.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="249.5" y="57.5" width="6.4" height="11.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="264.1" y1="43" x2="264.1" y2="59.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="260.9" y="48" width="6.4" height="9.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="275.4" y1="48" x2="275.4" y2="69.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="272.2" y="48" width="6.4" height="15.7" rx="1.5" fill="#D63A40"/>
+            <line x1="286.8" y1="59.7" x2="286.8" y2="80" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="283.6" y="63.7" width="6.4" height="9.2" rx="1.5" fill="#D63A40"/>
+            <line x1="298.1" y1="71.8" x2="298.1" y2="84.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="294.9" y="72.9" width="6.4" height="5.9" rx="1.5" fill="#D63A40"/>
+            <line x1="309.5" y1="78.1" x2="309.5" y2="96" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="306.3" y="78.9" width="6.4" height="13.1" rx="1.5" fill="#D63A40"/>
+            <line x1="320.8" y1="84.3" x2="320.8" y2="92" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="317.6" y="86.7" width="6.4" height="5.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="332.2" y1="74.7" x2="332.2" y2="86.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="329" y="76.9" width="6.4" height="9.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="343.5" y1="58.9" x2="343.5" y2="77.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="340.3" y="61.8" width="6.4" height="15.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="354.9" y1="45" x2="354.9" y2="62.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="351.7" y="49" width="6.4" height="12.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="366.2" y1="49" x2="366.2" y2="66.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="363" y="49" width="6.4" height="11.2" rx="1.5" fill="#D63A40"/>
+            <line x1="377.6" y1="59.9" x2="377.6" y2="72.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="374.4" y="60.2" width="6.4" height="10.5" rx="1.5" fill="#D63A40"/>
+            <line x1="388.9" y1="70.4" x2="388.9" y2="84.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="385.7" y="70.7" width="6.4" height="8.9" rx="1.5" fill="#D63A40"/>
+            <line x1="400.3" y1="78.1" x2="400.3" y2="93" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="397.1" y="79.6" width="6.4" height="8.4" rx="1.5" fill="#D63A40"/>
+            <line x1="411.6" y1="77.1" x2="411.6" y2="88" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="408.4" y="79.7" width="6.4" height="8.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="423" y1="73.3" x2="423" y2="82.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="419.8" y="78.6" width="6.4" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="434.3" y1="64.1" x2="434.3" y2="79.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="431.1" y="70" width="6.4" height="8.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="167.2" y1="44" x2="446" y2="44" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+            <line x1="212.6" y1="96" x2="446" y2="96" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+            <text x="446" y="36" class="ex-l" fill="#9AA1AB" text-anchor="end">range high</text>
+            <text x="446" y="114" class="ex-l" fill="#9AA1AB" text-anchor="end">range low</text>
+            <text x="82.4" y="208" class="ex-k" fill="#3CCBB0" text-anchor="middle">trend</text>
+            <text x="309.5" y="208" class="ex-k" fill="#A8A4FF" text-anchor="middle">range</text>
+          </svg>
+          <figcaption><b>Example:</b> after an uptrend, price stops making new highs. The next highs and lows stop at roughly the same prices: the structure has turned into a range, and the auction is in balance.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Edges &amp; the Middle</h3>
+        <p>A range has two edges and a middle. Reactions happen at the edges, where one side has stepped in before. The middle is where trading is choppiest, with no advantage for either side. Most range trading comes down to waiting for the edges and staying out of the middle.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="A range with its two edges and the choppy middle between them" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="40.9" width="426" height="25.5" rx="3" fill="#FF7068" fill-opacity="0.08"/>
+            <rect x="20" y="152.2" width="426" height="25.5" rx="3" fill="#3CCBB0" fill-opacity="0.08"/>
+            <rect x="20" y="94.2" width="426" height="30.2" rx="3" fill="#7F8792" fill-opacity="0.08"/>
+            <line x1="25" y1="109.7" x2="25" y2="113.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="22.2" y="112.8" width="5.6" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="35" y1="94.3" x2="35" y2="116" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="32.2" y="96.7" width="5.6" height="16.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="45" y1="75.9" x2="45" y2="101.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="42.2" y="84" width="5.6" height="12.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="55" y1="64" x2="55" y2="84.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="52.2" y="66.3" width="5.6" height="17.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="65" y1="47.8" x2="65" y2="69.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="62.2" y="54.8" width="5.6" height="11.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="75" y1="53.6" x2="75" y2="84.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="72.2" y="54.8" width="5.6" height="27.6" rx="1.5" fill="#D63A40"/>
+            <line x1="85" y1="78.6" x2="85" y2="112.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="82.2" y="82.4" width="5.6" height="28" rx="1.5" fill="#D63A40"/>
+            <line x1="95" y1="105.2" x2="95" y2="137.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="92.2" y="110.4" width="5.6" height="23.8" rx="1.5" fill="#D63A40"/>
+            <line x1="105" y1="132.1" x2="105" y2="170.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="102.2" y="134.2" width="5.6" height="30.8" rx="1.5" fill="#D63A40"/>
+            <line x1="115" y1="136.8" x2="115" y2="165" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="112.2" y="139.4" width="5.6" height="25.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="125" y1="106.1" x2="125" y2="142.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="122.2" y="111.2" width="5.6" height="28.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="135" y1="89.3" x2="135" y2="111.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="132.2" y="89.9" width="5.6" height="21.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="145" y1="50.2" x2="145" y2="92" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="142.2" y="57.1" width="5.6" height="32.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="155" y1="56" x2="155" y2="89.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="152.2" y="57.1" width="5.6" height="28.3" rx="1.5" fill="#D63A40"/>
+            <line x1="165" y1="80.6" x2="165" y2="102.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="162.2" y="85.4" width="5.6" height="16.1" rx="1.5" fill="#D63A40"/>
+            <line x1="175" y1="99.6" x2="175" y2="134.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="172.2" y="101.5" width="5.6" height="30.8" rx="1.5" fill="#D63A40"/>
+            <line x1="185" y1="129.1" x2="185" y2="166.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="182.2" y="132.3" width="5.6" height="26.9" rx="1.5" fill="#D63A40"/>
+            <line x1="195" y1="134.3" x2="195" y2="160.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="192.2" y="136.9" width="5.6" height="22.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="205" y1="102.5" x2="205" y2="139.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="202.2" y="104.1" width="5.6" height="32.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="215" y1="71.5" x2="215" y2="109.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="212.2" y="75.3" width="5.6" height="28.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="225" y1="46.7" x2="225" y2="77.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="222.2" y="52.5" width="5.6" height="22.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="235" y1="52.5" x2="235" y2="89.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="232.2" y="52.5" width="5.6" height="27.8" rx="1.5" fill="#D63A40"/>
+            <line x1="245" y1="79.2" x2="245" y2="100.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="242.2" y="80.2" width="5.6" height="18.9" rx="1.5" fill="#D63A40"/>
+            <line x1="255" y1="94.7" x2="255" y2="141.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="252.2" y="99.2" width="5.6" height="36.1" rx="1.5" fill="#D63A40"/>
+            <line x1="265" y1="128.5" x2="265" y2="168.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="262.2" y="135.3" width="5.6" height="26.3" rx="1.5" fill="#D63A40"/>
+            <line x1="275" y1="131.4" x2="275" y2="161.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="272.2" y="137.2" width="5.6" height="24.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="285" y1="105.7" x2="285" y2="142.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="282.2" y="110.7" width="5.6" height="26.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="295" y1="80.5" x2="295" y2="112.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="292.2" y="81.9" width="5.6" height="28.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="305" y1="51.3" x2="305" y2="84.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="302.2" y="60.6" width="5.6" height="21.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="315" y1="58.4" x2="315" y2="77.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="312.2" y="60.6" width="5.6" height="16.6" rx="1.5" fill="#D63A40"/>
+            <line x1="325" y1="77.2" x2="325" y2="98.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="322.2" y="77.2" width="5.6" height="20" rx="1.5" fill="#D63A40"/>
+            <line x1="335" y1="95.9" x2="335" y2="118.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="332.2" y="97.2" width="5.6" height="15.6" rx="1.5" fill="#D63A40"/>
+            <text x="446" y="34.9" class="ex-l" fill="#FF7068" text-anchor="end">edge: sellers</text>
+            <text x="446" y="193.8" class="ex-l" fill="#3CCBB0" text-anchor="end">edge: buyers</text>
+            <text x="446" y="88.2" class="ex-l" fill="#9AA1AB" text-anchor="end">middle: chop</text>
+          </svg>
+          <figcaption><b>Example:</b> every reaction happens at the edges: sellers near the top, buyers near the bottom. In the middle, price chops back and forth with no edge for either side.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Leaving a Range</h3>
+        <p>A range ends with a break that holds: price closes outside it, stays there, and the old edge turns into support or resistance. A break that comes straight back inside is a failed break, and it often runs to the other side of the range: the same failed auction described on the Volume Profile &amp; AMT page.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="Price leaves a range: it closes above the range high, holds there and keeps going" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28.1" y1="146.3" x2="28.1" y2="152.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23.6" y="150.5" width="9" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="44.2" y1="131.1" x2="44.2" y2="154.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="39.7" y="133.5" width="9" height="17" rx="1.5" fill="#0E7F6C"/>
+            <line x1="60.4" y1="119.5" x2="60.4" y2="134.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="55.9" y="121.2" width="9" height="12.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="76.5" y1="96.1" x2="76.5" y2="124.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="72" y="101.6" width="9" height="19.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="92.7" y1="101.6" x2="92.7" y2="131.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="88.2" y="101.6" width="9" height="26.8" rx="1.5" fill="#D63A40"/>
+            <line x1="108.8" y1="124.1" x2="108.8" y2="147" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="104.3" y="128.4" width="9" height="17" rx="1.5" fill="#D63A40"/>
+            <line x1="125" y1="144.5" x2="125" y2="172.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="120.5" y="145.4" width="9" height="21.4" rx="1.5" fill="#D63A40"/>
+            <line x1="141.2" y1="146.4" x2="141.2" y2="166.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="136.6" y="146.4" width="9" height="20.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="157.3" y1="121.1" x2="157.3" y2="149.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="152.8" y="126.8" width="9" height="19.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="173.5" y1="95" x2="173.5" y2="128.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="168.9" y="103.7" width="9" height="23" rx="1.5" fill="#0E7F6C"/>
+            <line x1="189.6" y1="102.3" x2="189.6" y2="132.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="185.1" y="103.7" width="9" height="20.3" rx="1.5" fill="#D63A40"/>
+            <line x1="205.8" y1="123.6" x2="205.8" y2="143.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="201.2" y="124.1" width="9" height="17.6" rx="1.5" fill="#D63A40"/>
+            <line x1="221.9" y1="137.4" x2="221.9" y2="169" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="217.4" y="141.7" width="9" height="21.8" rx="1.5" fill="#D63A40"/>
+            <line x1="238.1" y1="142.9" x2="238.1" y2="163.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="233.6" y="144.9" width="9" height="18.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="254.2" y1="126.1" x2="254.2" y2="148.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="249.7" y="128.8" width="9" height="16.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="270.4" y1="113.4" x2="270.4" y2="131.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="265.9" y="114.5" width="9" height="14.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="286.5" y1="99.9" x2="286.5" y2="116" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="282" y="100.5" width="9" height="14" rx="1.5" fill="#0E7F6C"/>
+            <line x1="302.7" y1="82.2" x2="302.7" y2="100.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="298.2" y="83.5" width="9" height="16.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="318.8" y1="67.8" x2="318.8" y2="84.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="314.3" y="74.4" width="9" height="9.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="335" y1="73.3" x2="335" y2="81.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="330.5" y="74.4" width="9" height="5.4" rx="1.5" fill="#D63A40"/>
+            <line x1="351.2" y1="78.8" x2="351.2" y2="85.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="346.6" y="79.8" width="9" height="5.5" rx="1.5" fill="#D63A40"/>
+            <line x1="367.3" y1="83.2" x2="367.3" y2="98.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="362.8" y="85.2" width="9" height="7.6" rx="1.5" fill="#D63A40"/>
+            <line x1="383.5" y1="77.5" x2="383.5" y2="92.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="378.9" y="80.5" width="9" height="12.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="399.6" y1="66.5" x2="399.6" y2="81" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="395.1" y="67.9" width="9" height="12.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="415.8" y1="46.6" x2="415.8" y2="68.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="411.2" y="49.8" width="9" height="18.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="431.9" y1="36" x2="431.9" y2="51.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="427.4" y="36.3" width="9" height="13.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="20" y1="95" x2="446" y2="95" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+            <line x1="20" y1="172.2" x2="270.4" y2="172.2" stroke="#ECEEF1" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+            <text x="24" y="87" class="ex-l" fill="#9AA1AB" text-anchor="start">range high</text>
+            <circle cx="367.3" cy="98.3" r="11" fill="none" stroke="#3CCBB0" stroke-width="2"/>
+            <text x="367.3" y="128.3" class="ex-k" fill="#3CCBB0" text-anchor="middle">old high holds</text>
+          </svg>
+          <figcaption><b>Example:</b> price closes above the range high, pulls back to it and holds, and the old ceiling becomes a floor. Had it fallen straight back inside, it would have been a failed break, often followed by a run to the other side.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Ranges That Narrow</h3>
+        <p>Sometimes the highs inside a range keep getting lower while the lows keep getting higher. Both sides are giving ground and the range is squeezing. When price finally leaves a squeeze like that, the move is often fast, so the direction of the break matters more than usual.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="A range that narrows: lower highs and higher lows, then a fast break" xmlns="http://www.w3.org/2000/svg">
+            <line x1="26.8" y1="119.3" x2="26.8" y2="122.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="23" y="120.7" width="7.6" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="40.3" y1="92.1" x2="40.3" y2="124.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="36.5" y="97.3" width="7.6" height="23.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="53.9" y1="76.8" x2="53.9" y2="98.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="50.1" y="79.3" width="7.6" height="18" rx="1.5" fill="#0E7F6C"/>
+            <line x1="67.4" y1="51.1" x2="67.4" y2="82.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="63.6" y="56.6" width="7.6" height="22.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="81" y1="55.7" x2="81" y2="86.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="77.2" y="56.6" width="7.6" height="28.1" rx="1.5" fill="#D63A40"/>
+            <line x1="94.5" y1="83.8" x2="94.5" y2="116.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="90.7" y="84.7" width="7.6" height="30.8" rx="1.5" fill="#D63A40"/>
+            <line x1="108.1" y1="113.9" x2="108.1" y2="144.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="104.3" y="115.5" width="7.6" height="27.1" rx="1.5" fill="#D63A40"/>
+            <line x1="121.6" y1="139.5" x2="121.6" y2="175.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="117.8" y="142.7" width="7.6" height="28.4" rx="1.5" fill="#D63A40"/>
+            <line x1="135.2" y1="139.4" x2="135.2" y2="171.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="131.4" y="144.7" width="7.6" height="26.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="148.7" y1="118.4" x2="148.7" y2="145.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="144.9" y="120" width="7.6" height="24.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="162.3" y1="95.6" x2="162.3" y2="122.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="158.5" y="98.5" width="7.6" height="21.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="175.8" y1="67.6" x2="175.8" y2="102.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="172" y="71.3" width="7.6" height="27.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="189.4" y1="71.3" x2="189.4" y2="95.2" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="185.6" y="71.3" width="7.6" height="21.6" rx="1.5" fill="#D63A40"/>
+            <line x1="202.9" y1="90.2" x2="202.9" y2="113.6" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="199.1" y="92.9" width="7.6" height="18.2" rx="1.5" fill="#D63A40"/>
+            <line x1="216.5" y1="105.8" x2="216.5" y2="131.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="212.7" y="111.1" width="7.6" height="19.5" rx="1.5" fill="#D63A40"/>
+            <line x1="230" y1="128.7" x2="230" y2="157.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="226.2" y="130.6" width="7.6" height="22.2" rx="1.5" fill="#D63A40"/>
+            <line x1="243.5" y1="124.4" x2="243.5" y2="152.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="239.8" y="127.7" width="7.6" height="25.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="257.1" y1="108.7" x2="257.1" y2="129.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="253.3" y="108.8" width="7.6" height="18.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="270.6" y1="82.3" x2="270.6" y2="113.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="266.9" y="85.9" width="7.6" height="22.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="284.2" y1="85.9" x2="284.2" y2="103.1" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="280.4" y="85.9" width="7.6" height="15.1" rx="1.5" fill="#D63A40"/>
+            <line x1="297.7" y1="99.6" x2="297.7" y2="124.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="293.9" y="101" width="7.6" height="22.1" rx="1.5" fill="#D63A40"/>
+            <line x1="311.3" y1="121.2" x2="311.3" y2="140.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="307.5" y="123.2" width="7.6" height="14" rx="1.5" fill="#D63A40"/>
+            <line x1="324.8" y1="118" x2="324.8" y2="137.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="321" y="123.3" width="7.6" height="13.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="338.4" y1="105" x2="338.4" y2="126.4" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="334.6" y="108.2" width="7.6" height="15.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="351.9" y1="95.1" x2="351.9" y2="112.2" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="348.1" y="98.8" width="7.6" height="9.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="365.5" y1="98.8" x2="365.5" y2="109.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="361.7" y="98.8" width="7.6" height="7.3" rx="1.5" fill="#D63A40"/>
+            <line x1="379" y1="103.9" x2="379" y2="124.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="375.2" y="106.1" width="7.6" height="14.7" rx="1.5" fill="#D63A40"/>
+            <line x1="392.6" y1="91.7" x2="392.6" y2="120.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="388.8" y="97.4" width="7.6" height="23.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="406.1" y1="77.1" x2="406.1" y2="101.5" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="402.3" y="77.6" width="7.6" height="19.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="419.7" y1="59" x2="419.7" y2="79.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="415.9" y="60.6" width="7.6" height="16.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="433.2" y1="37.9" x2="433.2" y2="61.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="429.4" y="38.3" width="7.6" height="22.3" rx="1.5" fill="#0E7F6C"/>
+            <line x1="67.4" y1="51.1" x2="379" y2="106.1" stroke="#FF7068" stroke-width="1.4" stroke-opacity="0.7" stroke-dasharray="5 4"/>
+            <line x1="121.6" y1="175.7" x2="379" y2="124.4" stroke="#3CCBB0" stroke-width="1.4" stroke-opacity="0.7" stroke-dasharray="5 4"/>
+            <text x="386.6" y="52.1" class="ex-k" fill="#3CCBB0" text-anchor="end">fast break</text>
+          </svg>
+          <figcaption><b>Example:</b> the highs keep getting lower and the lows keep getting higher: both sides give ground and the range squeezes. When price finally leaves it, it leaves fast.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-tf">
+    <div class="section-head">
+      <span class="tag-blue">Timeframes</span>
+      <h2>Structure inside structure.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Higher Timeframe First</h3>
+        <p>The same market can be in an uptrend and a downtrend at once, depending on the timeframe. A downtrend on the 15-minute chart may be nothing more than a pullback inside an uptrend on the daily. Start with the higher timeframe to know which way the bigger auction is going, then use the lower one to time the trade.</p>
+        <figure class="ex">
+          <svg viewBox="0 0 460 214" role="img" aria-label="A pullback on the daily chart is a downtrend on the 15-minute chart" xmlns="http://www.w3.org/2000/svg">
+            <text x="110" y="16" class="ex-k" fill="#3CCBB0" text-anchor="middle">Daily: uptrend</text>
+            <polyline points="16,180 60,120 84,140 130,80 152,104 196,44" fill="none" stroke="#3CCBB0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <rect x="124" y="70" width="36" height="44" rx="4" fill="none" stroke="#ECEEF1" stroke-opacity="0.7" stroke-dasharray="4 3"/>
+            <line x1="158" y1="72" x2="250" y2="34" stroke="#ECEEF1" stroke-width="1" stroke-opacity="0.35"/>
+            <line x1="158" y1="112" x2="250" y2="196" stroke="#ECEEF1" stroke-width="1" stroke-opacity="0.35"/>
+            <rect x="250" y="34" width="196" height="162" rx="6" fill="#101214" stroke="#363C46"/>
+            <text x="348" y="26" class="ex-k" fill="#FF7068" text-anchor="middle">15-minute: that pullback</text>
+            <line x1="262.1" y1="58.9" x2="262.1" y2="64.3" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="259.8" y="63.2" width="4.6" height="1.5" rx="1.5" fill="#0E7F6C"/>
+            <line x1="270.3" y1="60.7" x2="270.3" y2="76.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="268" y="63.2" width="4.6" height="10.8" rx="1.5" fill="#D63A40"/>
+            <line x1="278.5" y1="70.8" x2="278.5" y2="90.9" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="276.2" y="74" width="4.6" height="15.9" rx="1.5" fill="#D63A40"/>
+            <line x1="286.6" y1="89.5" x2="286.6" y2="101.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="284.3" y="89.9" width="4.6" height="7.5" rx="1.5" fill="#D63A40"/>
+            <line x1="294.8" y1="93.3" x2="294.8" y2="117" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="292.5" y="97.4" width="4.6" height="13.8" rx="1.5" fill="#D63A40"/>
+            <line x1="303" y1="102.4" x2="303" y2="111.9" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="300.7" y="104" width="4.6" height="7.2" rx="1.5" fill="#0E7F6C"/>
+            <line x1="311.2" y1="89" x2="311.2" y2="105" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="308.9" y="93.3" width="4.6" height="10.7" rx="1.5" fill="#0E7F6C"/>
+            <line x1="319.4" y1="82.4" x2="319.4" y2="96.7" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="317.1" y="87.2" width="4.6" height="6.1" rx="1.5" fill="#0E7F6C"/>
+            <line x1="327.5" y1="87.2" x2="327.5" y2="104.4" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="325.3" y="87.2" width="4.6" height="13.4" rx="1.5" fill="#D63A40"/>
+            <line x1="335.7" y1="100.4" x2="335.7" y2="116.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="333.4" y="100.6" width="4.6" height="15.3" rx="1.5" fill="#D63A40"/>
+            <line x1="343.9" y1="109.5" x2="343.9" y2="129" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="341.6" y="115.9" width="4.6" height="10.6" rx="1.5" fill="#D63A40"/>
+            <line x1="352.1" y1="125.1" x2="352.1" y2="145.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="349.8" y="126.4" width="4.6" height="13.6" rx="1.5" fill="#D63A40"/>
+            <line x1="360.3" y1="128.1" x2="360.3" y2="141" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="358" y="130.4" width="4.6" height="9.6" rx="1.5" fill="#0E7F6C"/>
+            <line x1="368.5" y1="116.2" x2="368.5" y2="133.8" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="366.2" y="121.9" width="4.6" height="8.4" rx="1.5" fill="#0E7F6C"/>
+            <line x1="376.6" y1="111.2" x2="376.6" y2="123.1" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="374.3" y="116" width="4.6" height="5.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="384.8" y1="116" x2="384.8" y2="132.3" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="382.5" y="116" width="4.6" height="14.2" rx="1.5" fill="#D63A40"/>
+            <line x1="393" y1="125.8" x2="393" y2="141.7" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="390.7" y="130.2" width="4.6" height="10.7" rx="1.5" fill="#D63A40"/>
+            <line x1="401.2" y1="136.1" x2="401.2" y2="150.5" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="398.9" y="140.9" width="4.6" height="9.4" rx="1.5" fill="#D63A40"/>
+            <line x1="409.4" y1="149.4" x2="409.4" y2="168.8" stroke="#D63A40" stroke-width="1.4"/>
+            <rect x="407.1" y="150.3" width="4.6" height="13.7" rx="1.5" fill="#D63A40"/>
+            <line x1="417.5" y1="158.6" x2="417.5" y2="164" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="415.3" y="160.1" width="4.6" height="3.9" rx="1.5" fill="#0E7F6C"/>
+            <line x1="425.7" y1="151.5" x2="425.7" y2="162.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="423.4" y="152.3" width="4.6" height="7.8" rx="1.5" fill="#0E7F6C"/>
+            <line x1="433.9" y1="147.4" x2="433.9" y2="153.6" stroke="#0E7F6C" stroke-width="1.4"/>
+            <rect x="431.6" y="149.6" width="4.6" height="2.7" rx="1.5" fill="#0E7F6C"/>
+            <circle cx="319.4" cy="77.4" r="2.6" fill="#FF7068"/>
+            <text x="319.4" y="69.4" class="ex-d" fill="#FF7068" text-anchor="middle">LH</text>
+            <circle cx="352.1" cy="150.8" r="2.6" fill="#FF7068"/>
+            <text x="352.1" y="167.8" class="ex-d" fill="#FF7068" text-anchor="middle">LL</text>
+            <circle cx="376.6" cy="106.2" r="2.6" fill="#FF7068"/>
+            <text x="376.6" y="98.2" class="ex-d" fill="#FF7068" text-anchor="middle">LH</text>
+            <circle cx="409.4" cy="173.8" r="2.6" fill="#FF7068"/>
+            <text x="409.4" y="190.8" class="ex-d" fill="#FF7068" text-anchor="middle">LL</text>
+          </svg>
+          <figcaption><b>Example:</b> on the daily chart, the market is in an uptrend and the boxed part is just a pullback. Zoom into that pullback on the 15-minute chart and it's a clean downtrend, with lower highs and lower lows. Both are true; the daily tells you which one matters more.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Choosing Your Timeframes</h3>
+        <p>Three timeframes, each with one job, is a common way to work: the highest for direction, the middle one for the setup, the lowest for the entry. Keep the steps between them wide enough that each one shows something new, but not so wide that they stop relating to each other.</p>
+        <figure class="ex">
+          <table><thead><tr><th>Style</th><th>Direction</th><th>Setup</th><th>Entry</th></tr></thead><tbody><tr><td>Intraday</td><td>Daily</td><td>1 hour</td><td>5 minutes</td></tr><tr><td>Swing</td><td>Weekly</td><td>Daily</td><td>4 hours</td></tr></tbody></table>
+          <figcaption><b>Example:</b> two common setups. Each step is roughly four to six times the one below it.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>When Timeframes Disagree</h3>
+        <p>When the higher timeframe trends up and the lower one trends down, the lower one is usually just pulling back. The question is whether that pullback stays above the higher timeframe's last higher low. If it does, the bigger trend is intact; if it doesn't, the higher timeframe is changing too.</p>
+        <p class="ex-note"><b>For example:</b> the daily is in an uptrend and the 15-minute chart is making lower highs and lower lows. Until the daily's last higher low breaks, that's a pullback, not a new downtrend. Many traders wait for the 15-minute chart to make a higher low again before buying.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-practice">
+    <div class="section-head">
+      <span class="tag-blue">Putting it together</span>
+      <h2>Reading structure on a chart.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>A Structure Routine</h3>
+        <p>Read the structure the same way every time, before the session starts:</p>
+        <ol>
+          <li>Is the higher timeframe trending or ranging?</li>
+          <li>Which swing high and swing low matter right now?</li>
+          <li>Where is price: near one of them, or in the middle?</li>
+          <li>Which level would change the picture if it broke?</li>
+        </ol>
+        <figure class="ex">
+          <div class="ex-title">The daily chart, before the session</div><ol><li><b>Trend or range:</b> higher highs and higher lows for six weeks. Uptrend.</li><li><b>Swings that matter:</b> last higher low 101.20, last high 104.60.</li><li><b>Where price is:</b> 104.30, just under the high, not in the middle of nowhere.</li><li><b>What changes the picture:</b> a close above 104.60 continues the trend; a break below 101.20 puts it in question.</li></ol>
+          <figcaption>Four answers, written down before the open. Everything else during the session is measured against them.</figcaption>
+        </figure>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Structure, Value &amp; Order Flow</h3>
+        <p>Structure is the first layer, not the only one. It tells you which way the market is going. The profile tells you where the important prices are along the way, and order flow tells you whether someone is acting at those prices right now. Each answers a different question, and the best trades are where all three agree.</p>
+        <figure class="ex">
+          <table><thead><tr><th>Layer</th><th>The question it answers</th></tr></thead><tbody><tr><td>Market Structure</td><td>Which way is the market going?</td></tr><tr><td>Volume Profile &amp; AMT</td><td>Where are the important prices?</td></tr><tr><td>Order Flow</td><td>Is someone acting at those prices right now?</td></tr></tbody></table>
+          <figcaption><b>Example:</b> an uptrend (structure), a pullback into yesterday's value area low (profile), and sellers being absorbed there (order flow): three answers that agree.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Where the Idea Is Wrong</h3>
+        <p>Every structure trade comes with a level that proves it wrong. For a long in an uptrend, that's usually the last higher low: if price breaks it, the trend you were trading isn't there anymore. Knowing that level before you enter tells you where your risk is, and keeps you from holding on to an idea the chart has already rejected.</p>
+        <p class="ex-note"><b>For example:</b> a long at 103.80 in an uptrend whose last higher low is 102.90. If 102.90 breaks, the reason for the trade is gone, whatever happens next.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-mistakes">
+    <div class="section-head">
+      <span class="tag-blue">Common mistakes</span>
+      <h2>What trips people up.</h2>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Marking Every Wiggle</h3>
+        <p>If everything is a swing, nothing is. Too many marks hide the structure instead of showing it. Use one rule for what counts as a swing, and stick to the timeframe you trade.</p>
+        <p class="ex-note"><b>For example:</b> a three-candle dip inside a strong 1-hour uptrend isn't a lower low on the 1-hour chart. It's noise until it breaks a swing that matters.</p>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Calling the Turn Too Early</h3>
+        <p>One break against the trend is a warning, not a new trend. A new uptrend needs a higher low and a higher high after the break, and a new downtrend the opposite, before it's confirmed.</p>
+        <p class="ex-note"><b>For example:</b> a downtrend breaks its last lower high, then drops straight to a new low the next day. Anyone who called a new uptrend on the first break was early.</p>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Ignoring the Higher Timeframe</h3>
+        <p>A clean setup on a small timeframe can point straight against the bigger trend. If you don't know what the higher timeframe is doing, you don't know what you're trading against.</p>
+        <p class="ex-note"><b>For example:</b> selling a lower high on the 5-minute chart while the daily is pushing to new highs means fighting the bigger auction for a small move.</p>
+      </div>
+    </div>
+    <div>
+      <div class="concept-item h4-blue">
+        <h3>Trading the Middle of a Range</h3>
+        <p>The middle of a range has no edge: it's too far from either side for a clear reaction. Most bad range trades start there.</p>
+        <p class="ex-note"><b>For example:</b> buying in the middle of a range because it's going up often means buying just under the sellers waiting at the range high.</p>
+      </div>
+      <div class="concept-item h4-blue">
+        <h3>Treating a Wick as a Break</h3>
+        <p>A wick through a level is a test, not a break. Deciding in advance that only closes count saves a lot of trades that were never real breaks.</p>
+        <p class="ex-note"><b>For example:</b> a long wick above the range high that closes back inside is a failed break, not a breakout.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-body anchor" id="ms-glossary">
+    <div class="section-head">
+      <span class="tag-blue">Glossary</span>
+      <h2>Structure terms.</h2>
+    </div>
+    <dl class="glossary">
+      <div><dt>Breakout</dt><dd>Price moving beyond a swing high or low, or beyond the edge of a range.</dd></div>
+      <div><dt>Compression</dt><dd>A range whose highs keep getting lower and lows keep getting higher.</dd></div>
+      <div><dt>Downtrend</dt><dd>A sequence of lower highs and lower lows.</dd></div>
+      <div><dt>Failed breakout</dt><dd>A break of a level that can't hold and closes back inside.</dd></div>
+      <div><dt>Higher high (HH)</dt><dd>A swing high above the previous swing high.</dd></div>
+      <div><dt>Higher low (HL)</dt><dd>A swing low above the previous swing low.</dd></div>
+      <div><dt>Higher timeframe</dt><dd>The bigger timeframe that sets the direction.</dd></div>
+      <div><dt>Impulse</dt><dd>A strong leg in the direction of the trend.</dd></div>
+      <div><dt>Invalidation</dt><dd>The level where a trade idea is proven wrong.</dd></div>
+      <div><dt>Lower high (LH)</dt><dd>A swing high below the previous swing high.</dd></div>
+      <div><dt>Lower low (LL)</dt><dd>A swing low below the previous swing low.</dd></div>
+      <div><dt>Lower timeframe</dt><dd>The smaller timeframe used to time entries.</dd></div>
+      <div><dt>Pullback</dt><dd>A leg against the trend, between two impulses.</dd></div>
+      <div><dt>Range</dt><dd>Sideways price action between a high and a low that keep holding.</dd></div>
+      <div><dt>Range high / range low</dt><dd>The two edges of a range.</dd></div>
+      <div><dt>Retest</dt><dd>Price returning to a level it has just broken.</dd></div>
+      <div><dt>Swing high</dt><dd>A high with lower highs on both sides of it.</dd></div>
+      <div><dt>Swing low</dt><dd>A low with higher lows on both sides of it.</dd></div>
+      <div><dt>Trend change</dt><dd>The sequence of highs and lows turning the other way.</dd></div>
+      <div><dt>Uptrend</dt><dd>A sequence of higher highs and higher lows.</dd></div>
+    </dl>
+  </div>
+
+  <div class="page-cta">
+    <h2>More topics</h2>
+    <div class="cta-row">
+      <a class="btn btn-ghost" href="../volume-profile-amt/">Volume Profile &amp; AMT</a>
+      <a class="btn btn-ghost" href="../order-flow/">Order Flow</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../" class="logo">Trader<span>Benny</span></a>
+        <p>Trading education and in-person mentorship in Prague.</p>
+      </div>
+      <div class="footer-nav" role="navigation" aria-label="Footer">
+        <a href="../market-structure/">Market Structure</a>
+        <a href="../volume-profile-amt/">Volume Profile &amp; AMT</a>
+        <a href="../order-flow/">Order Flow</a>
+        <a href="../my-story/">My Story</a>
+        <a href="../mentorship/">Mentorship</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TraderBenny <span class="footer-legal"><a href="../privacy/">Privacy</a><button type="button" class="linklike" onclick="tbShowConsent()">Cookie settings</button></span></p>
+      <p class="footer-disc">Educational content only. Trading involves substantial risk of loss. Nothing on this site is financial advice.</p>
+    </div>
+  </footer>
+</div>
+</main>
+<div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
+  <p>This site uses Google Analytics cookies to see which pages are useful. They are only set if you accept. <a href="../privacy/">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="btn btn-ghost" onclick="tbConsent('denied')">Decline</button>
+    <button type="button" class="btn btn-ghost" onclick="tbConsent('granted')">Accept</button>
+  </div>
+</div>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

@@ -10,11 +10,11 @@ This is the official website for TraderBenny — a professional trading educatio
 
 - Pure HTML, CSS, and vanilla JavaScript
 - No build process required
-- Single-file site: all pages, styles, scripts and illustrations live in `index.html`; the only separate assets are the self-hosted fonts in `fonts/` and `og-image.png`, the link-preview image
+- One HTML page per topic, each in its own folder: `order-flow/index.html` is served at `traderbenny.com/order-flow/`. All pages share one stylesheet and one script in `assets/`. Charts and illustrations are inline SVG inside each page
 - Privacy: fonts are self-hosted (no requests to Google Fonts), and Google Analytics loads only after a visitor accepts the cookie banner; the Privacy Policy page and the "Cookie settings" link are in every footer
 - Mobile-responsive design
-- SEO: canonical URL `https://traderbenny.com/`, Open Graph and Twitter Cards with a preview image, Schema.org structured data, sitemap and robots.txt
-- Each page has its own address (see Page links), its own title, and works with the browser's Back/Forward buttons; Google Analytics counts each page view
+- SEO: every page has its own address (see Page links), title, description and canonical URL; Open Graph and Twitter Cards with a preview image, Schema.org structured data on the home page, a sitemap listing every page, and robots.txt
+- Links from the earlier single-page version (`/#order-flow`, `/#apply`, `/#ms-trend` and so on) are forwarded to the matching page
 
 ## Deployment
 
@@ -35,11 +35,27 @@ This site is deployed via **GitHub Pages**.
    - A records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - Or CNAME: `<username>.github.io`
 
+## Editing
+
+- Styles live in `assets/site.css` and scripts (menu, application form, cookie banner) in `assets/site.js`; every page uses both.
+- The navigation, footer and cookie banner are repeated in every page. When you change one of them, change it in all seven pages: `index.html` and the `index.html` in each page folder.
+- When you add a page, add it to the menu in every page and to `sitemap.xml`.
+
 ## File Structure
 
 ```
 TraderBenny/
-├── index.html          # Main site (all pages, all assets)
+├── index.html                      # Home
+├── market-structure/index.html     # Market Structure
+├── volume-profile-amt/index.html   # Volume Profile & AMT
+├── order-flow/index.html           # Order Flow
+├── my-story/index.html             # My Story
+├── mentorship/index.html           # Mentorship and the application form
+├── privacy/index.html              # Privacy Policy
+├── assets/
+│   ├── site.css        # Styles shared by every page
+│   ├── site.js         # Menu, application form, cookie banner
+│   └── my-story.jpg    # Photo on the My Story page
 ├── 404.html            # Not-found page
 ├── og-image.png        # Preview image for shared links (1200 × 630)
 ├── favicon.svg / favicon.ico / apple-touch-icon.png   # Site icon (browser tab, Google results, iPhone home screen)
@@ -67,17 +83,17 @@ TraderBenny/
 Every page can be linked to directly:
 
 - Home: https://traderbenny.com/
-- Market Structure: https://traderbenny.com/#market-structure
-- Volume Profile & AMT: https://traderbenny.com/#volume-profile-amt
-- Order Flow: https://traderbenny.com/#order-flow
-- My Story: https://traderbenny.com/#my-story
-- Mentorship: https://traderbenny.com/#mentorship
-- Mentorship application form: https://traderbenny.com/#apply
-- Privacy Policy: https://traderbenny.com/#privacy
+- Market Structure: https://traderbenny.com/market-structure/
+- Volume Profile & AMT: https://traderbenny.com/volume-profile-amt/
+- Order Flow: https://traderbenny.com/order-flow/
+- My Story: https://traderbenny.com/my-story/
+- Mentorship: https://traderbenny.com/mentorship/
+- Mentorship application form: https://traderbenny.com/mentorship/#apply
+- Privacy Policy: https://traderbenny.com/privacy/
 
 ## Notes
 
-- The application form on the Mentorship page sends submissions through [Formspree](https://formspree.io/). It is the only contact channel on the site.
+- The application form on the Mentorship page sends submissions through [Formspree](https://formspree.io/); the code is in `assets/site.js`. It is the only contact channel on the site.
 
 ## License
 
